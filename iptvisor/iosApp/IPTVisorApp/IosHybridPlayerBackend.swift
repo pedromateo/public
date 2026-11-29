@@ -2,7 +2,7 @@ import UIKit
 import AVFoundation
 import AVKit
 import ComposeApp
-import MobileVLCKit
+import VLCKitSPM
 
 final class PlayerContainerView: UIView {
     var playerLayer: AVPlayerLayer? {
