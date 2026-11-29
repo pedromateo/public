@@ -2,6 +2,7 @@
 .gradle/
 build/
 app/build/
+composeApp/build/
 
 # IntelliJ / Android Studio
 .idea/
@@ -11,9 +12,19 @@ captures/
 .cxx/
 .kotlin/
 
+# Xcode / iOS
+iosApp/*.xcodeproj/
+iosApp/xcuserdata/
+iosApp/build/
+iosApp/DerivedData/
+*.ipa
+*.xcarchive
+
 # Signing keys
 *.jks
 *.keystore
+*.p12
+*.mobileprovision
 
 # OS / Misc
 .DS_Store

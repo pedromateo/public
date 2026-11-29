@@ -21,4 +21,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "IPTVisor"
-include(":app")
+include(":composeApp")

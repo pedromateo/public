@@ -1,0 +1,46 @@
+name: IPTVisor
+options:
+  bundleIdPrefix: com.iptvisor
+  deploymentTarget:
+    iOS: "16.0"
+  xcodeVersion: "16.0"
+
+packages:
+  MobileVLCKit:
+    url: https://github.com/tylerjonesio/vlckit-spm.git
+    from: 3.6.0
+
+targets:
+  IPTVisor:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - path: IPTVisorApp
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.iptvisor.app
+        PRODUCT_NAME: IPTVisor
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.9"
+        INFOPLIST_FILE: IPTVisorApp/Info.plist
+        ENABLE_BITCODE: NO
+        OTHER_LDFLAGS:
+          - "$(inherited)"
+          - "-ObjC"
+    dependencies:
+      - package: MobileVLCKit
+        product: MobileVLCKit
+      - framework: ../composeApp/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)/ComposeApp.framework
+        embed: false
+    preBuildScripts:
+      - name: Compile Compose Multiplatform Framework
+        basedOnDependencyAnalysis: false
+        script: |
+          cd "$SRCROOT/.."
+          if [ -x "./gradlew" ]; then
+            ./gradlew :composeApp:embedAndSignAppleFrameworkForXcode
+          else
+            gradle :composeApp:embedAndSignAppleFrameworkForXcode
+          fi
