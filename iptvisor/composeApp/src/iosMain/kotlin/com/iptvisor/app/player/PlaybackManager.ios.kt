@@ -43,7 +43,7 @@ interface IosPlaybackBackend {
     fun enterPip()
     fun canEnterPip(): Boolean
     fun stop()
-    fun release()
+    fun releasePlayer()
 }
 
 actual class PlaybackManager(
@@ -143,7 +143,7 @@ actual class PlaybackManager(
     }
 
     actual fun release() {
-        backend.release()
+        backend.releasePlayer()
         _isPlayingFlow.value = false
         _isBufferingFlow.value = false
     }

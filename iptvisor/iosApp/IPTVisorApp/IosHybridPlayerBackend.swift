@@ -297,7 +297,7 @@ final class IosHybridPlayerBackend: NSObject, IosPlaybackBackend, AVPictureInPic
         onBufferingChanged?(KotlinBoolean(bool: false))
     }
 
-    func release() {
+    func releasePlayer() {
         stop()
     }
 
