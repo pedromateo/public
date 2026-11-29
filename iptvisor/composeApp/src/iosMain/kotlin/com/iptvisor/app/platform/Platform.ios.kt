@@ -11,21 +11,19 @@ import kotlinx.coroutines.IO
 import kotlinx.coroutines.withContext
 import platform.CoreCrypto.CC_SHA256
 import platform.CoreCrypto.CC_SHA256_DIGEST_LENGTH
-import platform.Foundation.NSCharacterSet
 import platform.Foundation.NSDate
 import platform.Foundation.NSDateFormatter
 import platform.Foundation.NSDateFormatterShortStyle
 import platform.Foundation.NSDocumentDirectory
 import platform.Foundation.NSFileManager
 import platform.Foundation.NSString
+import platform.Foundation.NSTemporaryDirectory
 import platform.Foundation.NSURL
 import platform.Foundation.NSUTF8StringEncoding
 import platform.Foundation.NSUserDomainMask
 import platform.Foundation.URLByAppendingPathComponent
 import platform.Foundation.create
 import platform.Foundation.dateWithTimeIntervalSince1970
-import platform.Foundation.stringByAddingPercentEncodingWithAllowedCharacters
-import platform.Foundation.stringByRemovingPercentEncoding
 import platform.Foundation.stringWithContentsOfURL
 import platform.Foundation.timeIntervalSince1970
 import platform.Foundation.writeToURL
@@ -56,14 +54,42 @@ actual fun sha256Hex(input: String): String {
 }
 
 actual fun urlEncode(value: String): String {
-    val allowed = NSCharacterSet.URLPathAllowedCharacterSet
-    val ns = NSString.create(string = value)
-    return ns.stringByAddingPercentEncodingWithAllowedCharacters(allowed) ?: value
+    val bytes = value.encodeToByteArray()
+    val sb = StringBuilder(bytes.size)
+    for (b in bytes) {
+        val c = b.toInt() and 0xFF
+        val ch = c.toChar()
+        if (ch in 'A'..'Z' || ch in 'a'..'z' || ch in '0'..'9' || ch == '-' || ch == '_' || ch == '.' || ch == '~') {
+            sb.append(ch)
+        } else {
+            val hex = c.toString(16).uppercase()
+            sb.append('%')
+            if (hex.length == 1) sb.append('0')
+            sb.append(hex)
+        }
+    }
+    return sb.toString()
 }
 
 actual fun urlDecode(value: String): String {
-    val ns = NSString.create(string = value)
-    return ns.stringByRemovingPercentEncoding ?: value
+    val out = ArrayList<Byte>(value.length)
+    var i = 0
+    while (i < value.length) {
+        val ch = value[i]
+        if (ch == '%' && i + 2 < value.length) {
+            val hex = value.substring(i + 1, i + 3).toIntOrNull(16)
+            if (hex != null) {
+                out.add(hex.toByte())
+                i += 3
+                continue
+            }
+        }
+        for (b in ch.toString().encodeToByteArray()) {
+            out.add(b)
+        }
+        i++
+    }
+    return out.toByteArray().decodeToString()
 }
 
 actual fun formatTimestamp(epochMillis: Long): String {
@@ -177,8 +203,8 @@ actual fun rememberCreateFileLauncher(
 ): () -> Unit {
     return remember(suggestedFilename) {
         {
-            val fm = NSFileManager.defaultManager
-            val tempUrl = fm.temporaryDirectory.URLByAppendingPathComponent(suggestedFilename)
+            val tempDirUrl = NSURL.fileURLWithPath(NSTemporaryDirectory())
+            val tempUrl = tempDirUrl.URLByAppendingPathComponent(suggestedFilename)
             if (tempUrl != null) {
                 NSString.create(string = "{}").writeToURL(
                     tempUrl,

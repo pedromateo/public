@@ -310,7 +310,7 @@ private fun SearchSection(
                             modifier = Modifier.fillMaxWidth()
                         )
                         val formattedCount = remember(indexingProgress) {
-                            java.text.NumberFormat.getIntegerInstance().format(indexingProgress)
+                            indexingProgress.toString().reversed().chunked(3).joinToString(".").reversed()
                         }
                         Text(
                             text = "Indexando catálogo: $formattedCount elementos...",
