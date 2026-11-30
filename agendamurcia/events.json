@@ -1,6 +1,6 @@
 {
   "generado": "2026-11-30",
-  "total": 342,
+  "total": 343,
   "web": {
     "titulo_negrita": "agenda",
     "titulo_resto": ".murcia",
@@ -890,6 +890,26 @@
       "categorias": [
         "Conferencias",
         "Infantil"
+      ]
+    },
+    {
+      "titulo": "Visita didáctica al entorno Palacio de ibn Mardanis con degustación andalusí.",
+      "subtitulo": null,
+      "descripcion": "Un paseo por la historia y los sabores de la Murcia andalusí El proyecto estratégico “Las Fortalezas del Rey Lobo” continúa su programación cultural con una propuesta que une patrimonio, historia y gastronomía en uno de los espacios más singulares de la Murcia andalusí. Los participantes podrán disfrutar de una visita didáctica por el entorno del Palacio de ibn Mardanis , acompañados por un intérprete de patrimonio que les explicará la historia del monumento, las recientes intervenciones arqueológicas y el papel de este espacio como residencia palaciega y lugar de recreo de la corte del Rey Lobo. Durante el recorrido se abordarán aspectos relacionados con la vida cotidiana en la Murcia del siglo XII, el ambiente cultural de la corte mardanisí, las antiguas rutas de comunicación y la importancia de la gastronomía y el ocio en las almunias reales andalusíes. La experiencia finalizará en el Centro de Visitantes de Monteagudo, donde los asistentes disfrutarán de una pequeña degustación inspirada en la gastronomía andalusí, compuesta por una elaboración salada, una dulce y té moruno o limonada natural, en un espacio ambientado con iluminación y música andalusí. Desarrollo * Recepción del grupo en el punto de encuentro y presentación de la actividad. * Paseo interpretativo hasta el Palacio de ibn Mardanis. * Visita didáctica por el entorno del monumento. * Paseo interpretativo hasta el Centro de Visitantes de Monteagudo. * Degustación andalusí ambientada en el patio del Centro de Visitantes. Detalles del evento * Horario: De 11:00 a 13:00 horas * Actividad gratuita con inscripción previa en esta web Proyecto estratégico \"Las Fortalezas del Rey Lobo\" El ciclo de visitas con degustación es una iniciativa promovida por el Ayuntamiento de Murcia dentro del proyecto estratégico \"Las Fortalezas del Rey Lobo\", que tiene como objetivo la recuperación del patrimonio histórico y cultural del municipio de Murcia.",
+      "fecha_inicio": "2026-12-05",
+      "fecha_fin": "2026-12-05",
+      "fecha_texto": "2026-12-05",
+      "horario": "11:00",
+      "lugar": "Plaza de la Constitución Monteagudo, Murcia",
+      "localidad": "Plaza de la Consitución",
+      "precio": "Gratuito",
+      "enlace_entradas": null,
+      "enlace": "https://eventos.murcia.es/163693/detail/visita-didactica-al-entorno-palacio-de-ibn-mardanis-con-degustacion-andalusi-.html",
+      "fuente": "eventos.murcia.es",
+      "fecha_orden": "2026-12-05",
+      "categorias": [
+        "Visitas",
+        "Gastronomía"
       ]
     },
     {
