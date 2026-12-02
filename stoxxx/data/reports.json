@@ -1,5 +1,76 @@
 [
   {
+    "date": "2026-12-02",
+    "sentimiento_general": "Neutral",
+    "summary_snippet": "• Sentimiento de mercado mixto tras el reciente susto tecnológico y el periodo de alta volatilidad, evolucionando desde el pesimismo extremo hacia una neutralidad constructiva y de estricta selectividad.\n• Los analistas ...",
+    "top_stocks": [
+      "Inditex (3)",
+      "Puig Brands (3)",
+      "Logista (3)",
+      "Nvidia (3)"
+    ],
+    "detail_url": "reports/html/report-2026-12-02.html",
+    "pdf_url": "reports/pdf/informe-2026-12-02.pdf",
+    "audio_url": "reports/audio/podcast-2026-12-02.mp3",
+    "videos_count": 6,
+    "fuentes_consultadas": [
+      {
+        "id": "eDuNtRK6Nzg",
+        "title": "#Consultorio | Inditex firma un tercer trimestre de récord, ¿es tarde para entrar?",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-02",
+        "url": "https://www.youtube.com/watch?v=eDuNtRK6Nzg",
+        "char_count": 23951,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "PPqTD5_l-kI",
+        "title": "Consultorio | Las mejores oportunidades en la bolsa española con R. Moro",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-02",
+        "url": "https://www.youtube.com/watch?v=PPqTD5_l-kI",
+        "char_count": 16831,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "gc5VOmK6TWE",
+        "title": "#Consultorio | Amadeus en racha alcista: por qué conviene esperar para entrar, según D. Galán",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-01",
+        "url": "https://www.youtube.com/watch?v=gc5VOmK6TWE",
+        "char_count": 23932,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "NQIdBqeqXmM",
+        "title": "Consultorio | Oro y bonos en cartera, ¿mejor fondos o ETFs? Con M. Barrero",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-01",
+        "url": "https://www.youtube.com/watch?v=NQIdBqeqXmM",
+        "char_count": 22191,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "Ngs2GlIW_Ho",
+        "title": "#Consultorio | Iturralde descarta estar en #Inditex, pero ve aún margen en la banca española",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-11-30",
+        "url": "https://www.youtube.com/watch?v=Ngs2GlIW_Ho",
+        "char_count": 22123,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "GZHXBegB8QE",
+        "title": "Invertir en Ciber Monday: cuatro fondos de gestión activa y de calidad, con J. M. Luna",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-11-30",
+        "url": "https://www.youtube.com/watch?v=GZHXBegB8QE",
+        "char_count": 19895,
+        "status": "Transcrito completo"
+      }
+    ]
+  },
+  {
     "date": "2026-11-27",
     "sentimiento_general": "Cautela",
     "summary_snippet": "• El sentimiento predominante en los parqués oscila entre una severa cautela y la búsqueda táctica de rebotes tras jornadas marcadas por una volatilidad extrema y sacudidas en los índices globales.\n• Analistas como R. Mo...",
