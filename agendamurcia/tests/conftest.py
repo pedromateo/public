@@ -80,8 +80,6 @@ def app(page, site):
     page.on("pageerror", lambda e: errors.append(str(e)))
     page.on("console", lambda m: errors.append(m.text) if m.type == "error" else None)
     page.goto(site["url"] + "/index.html")
-    page.evaluate("localStorage.clear()")
-    page.reload()
     page.wait_for_selector(".card")
     page.errors = errors
     return page

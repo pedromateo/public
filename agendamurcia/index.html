@@ -20,7 +20,8 @@
   html { -webkit-text-size-adjust:100%; }
   body { margin:0; font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); }
   header { background:var(--card); border-bottom:1px solid var(--line); position:sticky; top:0; z-index:10;
-           padding-top:calc(12px + env(safe-area-inset-top)); }
+           padding-top:calc(12px + env(safe-area-inset-top)); transition:transform .22s ease; }
+  header.hide { transform:translateY(calc(-100% - 1px)); }
   .wrap { max-width:1100px; margin:0 auto; padding:0 max(14px, env(safe-area-inset-left)); }
   h1 { font:400 1.2rem/1.2 ui-monospace,"SF Mono",Menlo,Consolas,monospace; letter-spacing:-.02em; margin:0; }
   h1 { display:flex; align-items:center; gap:10px; }
@@ -266,6 +267,13 @@ function updateWhenApply() {
   $("when-apply").disabled = !$("when-from").value && !$("when-to").value;
 }
 $("when-from").addEventListener("input", updateWhenApply);
+$("when-from").addEventListener("change", () => {
+  updateWhenApply();
+  if (!$("when-from").value) return;
+  const to = $("when-to");
+  to.focus();
+  try { to.showPicker?.(); } catch {}
+});
 $("when-to").addEventListener("input", updateWhenApply);
 $("when-apply").addEventListener("click", () => {
   let a = $("when-from").value || $("when-to").value;
@@ -354,22 +362,40 @@ $("active").addEventListener("click", ev => {
   changed();
 });
 const isDesktop = () => window.matchMedia("(min-width: 640px)").matches;
-if (isDesktop()) {
-  $("panel").hidden = false;
-  $("toggle").setAttribute("aria-expanded", "true");
-}
-$("toggle").addEventListener("click", () => {
-  const open = $("panel").hidden;
+let openScrollY = 0;
+function setPanel(open) {
   $("panel").hidden = !open;
-  $("toggle").setAttribute("aria-expanded", open);
-});
+  $("toggle").setAttribute("aria-expanded", String(open));
+  if (open) openScrollY = window.scrollY;
+}
+if (isDesktop()) setPanel(true);
+$("toggle").addEventListener("click", () => setPanel($("panel").hidden));
 document.addEventListener("click", ev => {
   if (isDesktop()) return;
   // composedPath: al pulsar una etiqueta «×» el botón ya no está en el DOM cuando llega el evento
   if ($("panel").hidden || ev.composedPath().some(n => ["panel", "toggle", "active"].includes(n.id))) return;
-  $("panel").hidden = true;
-  $("toggle").setAttribute("aria-expanded", "false");
+  setPanel(false);
 });
+const header = document.querySelector("header");
+let lastY = window.scrollY;
+window.addEventListener("scroll", () => {
+  const y = window.scrollY;
+  if (!$("panel").hidden) {
+    if (y < openScrollY) openScrollY = y;
+    else if (y - openScrollY > 15) setPanel(false);
+  }
+  const dy = y - lastY;
+  if (!$("panel").hidden || y <= header.offsetHeight) {
+    header.classList.remove("hide");
+    lastY = y;
+  } else if (dy > 6) {
+    header.classList.add("hide");
+    lastY = y;
+  } else if (dy < -6) {
+    header.classList.remove("hide");
+    lastY = y;
+  }
+}, { passive: true });
 $("clear").addEventListener("click", () => {
   sel.when.clear();
   sel.cat.clear();
