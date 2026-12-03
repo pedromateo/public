@@ -105,7 +105,7 @@ def refine_simple(e):
 
 STREET_RE = re.compile(
     r"^(calle|c/|c\.|avenida|avda\.?|av\.|paseo|glorieta|ronda|camino|carretera|gran v[ií]a|"
-    r"travesía|callejón|esquina|s/n|\d{5}\b)", re.I)
+    r"travesía|callejón|esquina|s/n|\d{5}\b|\d+[a-z]?$)", re.I)
 STREET_CUT = re.compile(
     r"\s+(calle|c/|avenida|avda\.?|plaza|paseo|glorieta|ronda|camino|carretera|gran v[ií]a)\b.*$", re.I)
 SMALL_WORDS = {"de", "del", "la", "las", "el", "los", "y", "en"}

@@ -31,6 +31,7 @@ def test_trim_text_sin_frases_anade_elipsis():
     ("Centro Cultural, Calle Mayor 3, Beniaján", "", "Centro Cultural, Beniaján"),
     ("", "", "Murcia"),
     ("C/ Mayor 4", "Sala X", "Sala X, Murcia"),
+    ("Av. Primero de Mayo, 16, 30003, 30003 Murcia", "Murcia", "Murcia"),
 ])
 def test_clean_place(lugar, loc, esperado):
     assert clean_place(lugar, loc) == esperado
