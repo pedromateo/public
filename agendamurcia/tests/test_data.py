@@ -58,6 +58,12 @@ def test_lugares_sin_calle_ni_numeros():
         assert not re.search(r"\b(c/|calle|avda|avenida)\b", e["lugar"], re.I), (e["titulo"], e["lugar"])
 
 
+def test_precios_gratuitos_normalizados():
+    for e in EVENTS:
+        p = e.get("precio") or ""
+        assert not re.search(r"gratuit", p, re.I), (e["titulo"], p)
+
+
 def test_enlaces_http():
     assert all(e["enlace"].startswith("http") for e in EVENTS)
 

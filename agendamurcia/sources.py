@@ -213,7 +213,7 @@ def mc_price(t):
     if not t or re.search(r"agotad|por determinar|sin determinar", t, re.I):
         return None
     if re.search(r"libre|gratuit", t, re.I):
-        return "Gratuito"
+        return "Gratis"
     return t
 
 
@@ -329,7 +329,7 @@ def tc_event(ev_id, today):
     price = clean(price.get_text()).replace("Precio:", "").strip() if price else None
     price = re.sub(r"\s*/?\s*ESPECT[ÁA]CULO DE CALLE", "", price or "", flags=re.I).strip(" /") or None
     if price and re.search(r"gratuit", price, re.I):
-        price = "Gratuito"
+        price = "Gratis"
     buy = soup.select_one("a.bcompra")
     sub_txt = clean(" ".join(x.get_text(" ") for x in (sub, autor) if x)) or None
     desc = soup.select_one(".texto, .BoxContentText")

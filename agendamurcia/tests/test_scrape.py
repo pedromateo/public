@@ -4,7 +4,7 @@ from datetime import date
 import pytest
 
 import scrape
-from scrape import clean_place, etiquetas, merge_with_existing, only_past_dates, simplify_type, trim_text, within_horizon
+from scrape import clean_place, clean_price, etiquetas, merge_with_existing, only_past_dates, simplify_type, trim_text, within_horizon
 
 TODAY = date(2026, 11, 26)
 
@@ -39,6 +39,22 @@ def test_clean_place(lugar, loc, esperado):
 
 def test_clean_place_calle_con_prefijo_c_barra_no_deja_numero():
     assert not clean_place("C/ Santa Quiteria 22", "").isdigit()
+
+
+@pytest.mark.parametrize("precio,esperado", [
+    (None, None),
+    ("", None),
+    ("Gratuito", "Gratis"),
+    ("Entrada gratuita", "Gratis"),
+    ("Entrada libre", "Gratis"),
+    ("Acceso libre", "Gratis"),
+    ("0 €", "Gratis"),
+    ("Gratuita para pasear por los puestos.", "Gratis"),
+    ("Gratuito; 10 €", "Gratis; 10 €"),
+    ("10€", "10€"),
+])
+def test_clean_price(precio, esperado):
+    assert clean_price(precio) == esperado
 
 
 def test_simplify_type():

@@ -350,7 +350,7 @@ else fetch("events.json", { cache: "no-store" })
   .then(init)
   .catch(() => { $("grid").innerHTML = `<div class="empty">No se pudieron cargar los eventos.</div>`; });
 
-const HINTS = ["Sala REM", "Tributo", "Filmoteca", "Exposición", "Cuento", "Mamba"];
+const HINTS = ["Sala REM", "Tributo", "Filmoteca", "Exposición", "Cuento", "Mamba", "Monólogo", "Gratis"];
 let hintIdx = 0;
 function updatePlaceholder() {
   $("q").placeholder = $("q").value ? "" : `Escribe "${HINTS[hintIdx]}"...`;

@@ -324,13 +324,30 @@ EM_EXCLUDE = re.compile(r"\bf[uú]tbol|baloncesto|balonmano|voleibol|rugby|atlet
                         r"campeonato|liga\b|nataci[oó]n|ciclismo|marcha|triatl|\bpadel\b|\bp[aá]del", re.I)
 
 
+FREE_PRICE_RE = re.compile(r"gratuit[oa]s?|gratis|entrada\s+libre|acceso\s+libre|entrada\s+liberada", re.I)
+
+
+def clean_price(precio):
+    """Normaliza las variantes de evento gratuito a 'Gratis'."""
+    if not precio:
+        return None
+    p = clean(precio)
+    if not p:
+        return None
+    if re.fullmatch(r"0+(?:[.,]0+)?\s*(?:€|euros?)?", p, re.I):
+        return "Gratis"
+    if not re.search(r"\d", p) and FREE_PRICE_RE.search(p):
+        return "Gratis"
+    return FREE_PRICE_RE.sub("Gratis", p)
+
+
 def em_prices(text):
     m = re.search(r"Precios?:\s*([^\n]*?)\s*(?:COMPRAR|VENTA DE|ENTRADAS|\(http|$)", text, re.I | re.M)
     if m and re.search(r"\d|gratuit|libre", m.group(1), re.I):
-        return clean(m.group(1))
+        return clean_price(m.group(1))
     t = re.sub(r"\s+", " ", text)
-    if re.search(r"gratuit[oa]|entrada libre|acceso libre|entrada gratuita|entrada liberada", t, re.I):
-        free = "Gratuito"
+    if FREE_PRICE_RE.search(t):
+        free = "Gratis"
     else:
         free = None
     amounts = re.findall(r"[^.\n]{0,40}?\d+(?:[.,]\d+)?\s?(?:€|euros)[^.\n]{0,25}", t)
@@ -525,6 +542,7 @@ def finalize_and_write(events, out_path, today):
     """Limpia lugares, consolida, aplica etiquetas, exclusiones y horizontes y escribe .json y .js."""
     for e in events:
         e["lugar"] = clean_place(e["lugar"], e.get("localidad", ""))
+        e["precio"] = clean_price(e.get("precio"))
         e["tipo"] = refine_simple({**e, "tipo": simplify_type(e["tipo"])})
     events = consolidate(events)
     events = [e for e in events if not any(e["titulo"].lower().startswith(t) for t in MANUAL_EXCLUDE)]
