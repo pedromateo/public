@@ -16,6 +16,7 @@ VENUES = [  # (clave, patrón sobre el lugar normalizado)
     ("bernal", r"teatro bernal"), ("carcel", r"carcel vieja"), ("neocine", r"neocine"),
 ]
 STOP = set("de del la el los las y en con a al un una por para the of".split())
+ACRONYMS = {"osrm": ("orquesta", "sinfonica", "region", "murcia")}
 
 
 def norm(s):
@@ -31,7 +32,13 @@ def venue_key(e):
 
 
 def tokens(title):
-    return {t for t in re.findall(r"[a-z0-9]+", norm(title)) if t not in STOP and len(t) > 1}
+    out = set()
+    for t in re.findall(r"[a-z0-9]+", norm(title)):
+        if t in ACRONYMS:
+            out.update(ACRONYMS[t])
+        elif t not in STOP and len(t) > 1:
+            out.add(t)
+    return out
 
 
 def related_titles(a, b):
@@ -80,7 +87,11 @@ def same_event(a, b):
     if same_day and a.get("horario") and a["horario"] == b.get("horario"):
         return True
     ta, tb = tokens(a["titulo"]), tokens(b["titulo"])
-    if same_day and (ta & tb) and ("tributo" in ta or "tributo" in tb):
+    if set(ACRONYMS["osrm"]) <= (ta & tb):
+        return True
+    tributo_a = "tributo" in ta or "tribute" in ta or "homenaje" in norm(a.get("subtitulo"))
+    tributo_b = "tributo" in tb or "tribute" in tb or "homenaje" in norm(b.get("subtitulo"))
+    if same_day and ((tributo_a and tributo_b) or ((ta & tb) and ("tributo" in ta or "tributo" in tb))):
         return True
     # Eventos genéricos en "Murcia" con mismo emplazamiento en la descripción (p. ej. Paseo Alfonso X)
     if va == "murcia":
