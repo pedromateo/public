@@ -1,6 +1,6 @@
 {
   "generado": "2026-12-03",
-  "total": 406,
+  "total": 407,
   "web": {
     "titulo_negrita": "agenda",
     "titulo_resto": ".murcia",
@@ -10,6 +10,7 @@
     "clave_almacenamiento": "agenda.murcia.filtros.v2",
     "ancho_minimo_tarjeta_px": 300,
     "orden_categorias": [
+      "Navidad",
       "Música",
       "Teatro",
       "Comedia",
@@ -30,160 +31,6 @@
   },
   "eventos": [
     {
-      "titulo": "Exposición 'Fuensanta. Arte y coronación'",
-      "subtitulo": null,
-      "descripcion": "En 2027 se celebrará el centenario de la coronación canónica de la patrona de Murcia y desde este año 2026 se están desarrollando todo tipo de actividades relacionadas con dicha conmemoración. El Museo ha preparado, en colaboración con el Museo de la Ciudad, una exposición temporal que recoge varias de las obras que atesora el Ayuntamiento de Murcia en su colección artística, así como algunos documentos inéditos que conserva el museo en sus fondos bibliográficos. La sala alta del Museo Casa del Belén será el lugar elegido para mostrar obras de Pedro Flores, Pina Nortes, Tatiana Abellán o piezas tan desconocidas como la fotografía coloreada que Damián Rebel realizara con motivo de la coronación de la Virgen. EXPOSICIÓN Fuensanta. Arte y coronación La Casa del Belén Hasta el 24 de enero de 2027 Puente Tocinos Calle Olivo, Nº2 30008, Puente Tocinos (Murcia). (+34) 968 30 11 26 casadelbelen@ayto-murcia.es",
-      "fecha_inicio": "2026-09-16",
-      "fecha_fin": "2027-01-24",
-      "fecha_texto": "2027-01-24",
-      "horario": "10:00",
-      "lugar": "La Casa del Belén, Puente Tocinos",
-      "localidad": "Murcia",
-      "precio": null,
-      "enlace_entradas": null,
-      "enlace": "https://eventos.murcia.es/157855/detail/exposicion-fuensanta-arte-y-coronacion.html",
-      "fuente": "eventos.murcia.es",
-      "fecha_orden": "2026-12-03",
-      "categorias": [
-        "Exposiciones"
-      ]
-    },
-    {
-      "titulo": "Exposición 'Había una vez un principito...'. Traducción del texto e ilustraciones, Carmen Artigas",
-      "subtitulo": null,
-      "descripcion": "La Sala Glorieta presenta la exposición Había una vez un Principito..., una propuesta artística que reúne más de 30 obras de la pintora murciana Carmen Artigas inspiradas en el célebre relato de Antoine de Saint-Exupéry. La muestra ofrece un recorrido visual por algunos de los pasajes, escenarios y personajes más emblemáticos de la obra, a través de la mirada personal de una artista que ha dedicado buena parte de su trayectoria al estudio y divulgación del universo del autor francés. La exposición está compuesta por acrílicos sobre papel, cuatro acrílicos sobre lienzo y dos bocetos a lápiz, piezas que permiten acercarse tanto a la interpretación artística del relato como al proceso creativo que hay detrás de cada obra. Bajo el título Había una vez un Principito..., la muestra invita al visitante a redescubrir una historia universal que continúa emocionando a generaciones de lectores por sus mensajes sobre la amistad, la imaginación, el cuidado de los demás y la capacidad de asombro. Entre las obras expuestas figuran composiciones inspiradas en algunas de las escenas más conocidas del libro, como Dibújame un cordero, Mi rosa, Puesta de sol I y Puesta de sol II, Principito y el zorro o El Principito mirando las estrellas» El recorrido incorpora también elementos icónicos de la narración, como los baobabs, el jardín de rosas, los volcanes o el pozo en el desierto, convertidos en protagonistas de un lenguaje pictórico cargado de sensibilidad y simbolismo. La muestra reúne fondos procedentes de la colección Jiménez Godoy, que aporta 23 de las obras expuestas, y de la propia artista, que contribuye con otras ocho piezas, incluidos los dos bocetos preparatorios. Esta combinación permite contemplar tanto las obras terminadas como algunos estudios previos que ayudan a comprender el proceso de creación de la autora.",
-      "fecha_inicio": "2026-11-20",
-      "fecha_fin": "2027-01-10",
-      "fecha_texto": "2027-01-10",
-      "horario": "11:00",
-      "lugar": "Ayuntamiento de Murcia, Murcia",
-      "localidad": "Murcia",
-      "precio": null,
-      "enlace_entradas": null,
-      "enlace": "https://eventos.murcia.es/163307/detail/exposicion-habia-una-vez-un-principito-traduccion-del-texto-e-ilustraciones-carmen-artigas.html",
-      "fuente": "eventos.murcia.es",
-      "fecha_orden": "2026-12-03",
-      "categorias": [
-        "Exposiciones"
-      ]
-    },
-    {
-      "titulo": "'Pasión, Natura, Liberto. Los nombres prohibidos'. Un reportaje de Gloria Nicolás",
-      "subtitulo": null,
-      "descripcion": "Este proyecto nace de forma casual en una pedanía de Murcia en 2019. Al rellenar un formulario de inscripción para un curso, una mujer me rectifica al escribir su nombre y me dice que debo escribir su nombre «oficial», que es otro. Me cuenta que nació a finales de 1936 y que, aunque fue inscrita en el Registro Civil con un nombre, al acabar la Guerra Civil Española su familia se vio obligada a modificarlo y esto cambió para siempre su identidad en todos sus documentos oficiales. Como fotógrafa, comienzo una investigación a partir de su relato en busca de otras personas a las que les hubiera ocurrido lo mismo. La idea es hacer una serie de retratos fotográficos y un perfil, pero dada la dificultad para encontrar casos, el proyecto se transforma en un reportaje fotoperiodístico que permite utilizar más materiales de contexto como documentos o fotografías antiguas, entre otros. Durante el proceso contacto con algunas personas dentro de la Región de Murcia gracias a las Asociaciones de Memoria Histórica de Murcia, Cartagena, Mazarrón y Águilas, y en 2023 el proyecto sale de nuestras fronteras siguiendo las huellas de los exiliados. En concreto, los que tuvieron que huir al sur de Francia. Allí, junto con otros, aparece el testimonio de Natura, uno de los nombres prohibidos que da título también a este trabajo. Actualmente el proyecto reúne los testimonios de 14 familias, algunas con varios miembros afectados. Como en el caso incluido más recientemente, con los hermanos Servet, Pasionaria y Liberto, originarios de Jimena de la Frontera, Cádiz. Mediante este reportaje fotoperiodístico, aún abierto, se pretende hacer una reflexión sobre cómo también el control del discurso, del lenguaje y de los nombres supuso una forma de violencia hacia las víctimas del franquismo más sutil, pero muy simbólica para entender hasta qué punto llegó la represión en la dictadura. Gloria Nicolás ---- HOY ENSEÑAMOS. Del 17 de noviembre al 20 de diciembre Pasión, Natura, Liberto.",
-      "fecha_inicio": "2026-11-17",
-      "fecha_fin": "2026-12-20",
-      "fecha_texto": "2026-12-20",
-      "horario": "12:00",
-      "lugar": "Museo de la Ciudad, Murcia",
-      "localidad": "Murcia",
-      "precio": null,
-      "enlace_entradas": null,
-      "enlace": "https://eventos.murcia.es/162542/detail/pasion-natura-liberto-los-nombres-prohibidos-un-reportaje-de-gloria-nicolas.html",
-      "fuente": "eventos.murcia.es",
-      "fecha_orden": "2026-12-03",
-      "categorias": [
-        "Talleres"
-      ]
-    },
-    {
-      "titulo": "Exposición 'De la mina al vapor: los ingenios de Gerónimo de Ayanz y Beaumont'",
-      "subtitulo": null,
-      "descripcion": "Gerónimo de Ayanz y Beaumont nació en 1553 en el señorío de Guenduláin, cerca de Pamplona, en el seno de una destacada familia de la alta nobleza navarra. Desde muy joven recibió una formación excepcional que integraba las armas, las letras y los saberes técnicos, encarnando de forma ejemplar el ideal renacentista del hombre universal. Con solo catorce años entró al servicio del rey Felipe II como paje, iniciando una sólida carrera militar al servicio de la Monarquía. Participó en campañas en Lombardía, Flandes y Portugal y su trayectoria fue recompensada con el nombramiento como Caballero y comendador de la Orden de Calatrava, una de las distinciones más prestigiosas de la época. Su experiencia y prestigio le valieron asimismo el cargo de administrador general de las minas del reino, una responsabilidad de enorme importancia estratégica y económica. Este puesto marcaría decisivamente el rumbo de su actividad científica y técnica, situándolo entre las figuras más innovadoras del Siglo de Oro español. La relación de Gerónimo de Ayanz con Murcia fue profunda y determinante. Gracias a su tío Francisco de Ayanz, inquisidor de la ciudad, entró en contacto con la influyente familia Dávalos y Pagán, con la que acabaría emparentando. Tras un primer matrimonio con Blanca Dávalos, fallecida sin descendencia, contrajo segundas nupcias con Luisa Dávalos, con quien tuvo cuatro hijos, consolidando así su integración en la élite murciana. En 1587 fue nombrado regidor perpetuo del Ayuntamiento de Murcia, cargo desde el que participó activamente en el gobierno y la gestión de la ciudad. Paralelamente, su labor como administrador de las minas, especialmente en la Sierra de Cartagena, le enfrentó a graves problemas técnicos que estimularon su ingenio como inventor. En 1606 registró más de cincuenta privilegios de invención, considerados hoy entre las primeras patentes industriales de la historia.",
-      "fecha_inicio": "2026-09-22",
-      "fecha_fin": "2027-01-10",
-      "fecha_texto": "2027-01-10",
-      "horario": "12:00",
-      "lugar": "Museo de la Ciencia y el Agua, Murcia",
-      "localidad": "Murcia",
-      "precio": null,
-      "enlace_entradas": null,
-      "enlace": "https://eventos.murcia.es/159254/detail/exposicion-de-la-mina-al-vapor-los-ingenios-de-geronimo-de-ayanz-y-beaumont.html",
-      "fuente": "eventos.murcia.es",
-      "fecha_orden": "2026-12-03",
-      "categorias": [
-        "Exposiciones"
-      ]
-    },
-    {
-      "titulo": "Programa de Navidad y Reyes",
-      "subtitulo": null,
-      "descripcion": "La programación de Navidad 2026-2027 ofrece más de 350 actividades durante cerca de 40 días y vuelve a transformar las calles, plazas y jardines del municipio en espacios de encuentro y convivencia para vecinos y visitantes. Bajo el lema ‘La luz que compartimos', la Navidad de Murcia tendrá este año como símbolo una gran estrella que representa la esperanza, la ilusión, la unión y la generosidad propias de estas fechas. Descarga el programa de NAVIDAD Y REYES MAGOS 2026-2027 El Gran Árbol celebra su décimo aniversario Uno de los grandes protagonistas será el Gran Árbol de Navidad, que desde hace una década convierte la Plaza Circular en punto de encuentro para miles de familias, que será encendido por el joven piloto murciano Máximo Quiles, reciente campeón del mundo de Moto3. Con motivo de su décimo aniversario, el árbol incorporará una estrella monumental de cinco metros de diámetro y veinte puntas. Se trata de una réplica de la estrella de Gaudí que corona la Sagrada Familia y que, en Murcia, se situará sobre una estructura de más de 35 metros de altura. El Gran Árbol se encenderá el domingo 6 de diciembre y volverá a ser uno de los principales escenarios de la Navidad murciana. A su alrededor se desarrollarán cerca de 500 propuestas para todos los públicos, entre talleres, conciertos, espectáculos infantiles y audiovisuales, degustaciones gastronómicas y actividades especiales. Un gran puente de diciembre en Murcia El puente de diciembre concentrará algunas de las primeras grandes citas. La programación comenzará el viernes 4 de diciembre, a las 19:30 horas, con la inauguración en la Glorieta de España del videomapping ‘Cuento de Navidad 2026' y la apertura oficial del Mercado de Navidad. Ese mismo día abrirá sus puertas Navilandia, en el recinto de La Fica, con talleres infantiles, atracciones y espectáculos para disfrutar en familia. El domingo 6 de diciembre tendrá lugar el encendido del Gran Árbol de la Plaza Circular.",
-      "fecha_inicio": "2026-12-02",
-      "fecha_fin": "2026-12-06",
-      "fecha_texto": "2026-12-06",
-      "horario": "12:00",
-      "lugar": "Gta. de España, Murcia",
-      "localidad": "Murcia",
-      "precio": null,
-      "enlace_entradas": null,
-      "enlace": "https://eventos.murcia.es/163962/detail/programa-de-navidad-y-reyes.html",
-      "fuente": "eventos.murcia.es",
-      "fecha_orden": "2026-12-03",
-      "categorias": [
-        "Visitas"
-      ]
-    },
-    {
-      "titulo": "Espectáculo de Cortylandia",
-      "subtitulo": null,
-      "descripcion": "De lunes a domingo, pases a las 12:30 y 13:30h y a las 17:30, 18:30, 19:30 y 20:30h. Días 24 y 31 de diciembre y 5 de enero: pases a las 12:30, 13:30, 17:30, 18:30 y 19:30h. Cerrado los días 25 de diciembre y 1 de enero. NAVIDAD Y REYES(https://navidadmurcia.es/downloads/Programa-navidad-2026.pdf) Cortylandia Espectáculo de Cortylandia. Desde 01/12/2026 hasta 05/01/2027 · Avenida Libertad Murcia",
-      "fecha_inicio": "2026-12-01",
-      "fecha_fin": "2027-01-05",
-      "fecha_texto": "2027-01-05",
-      "horario": "12:30",
-      "lugar": "Murcia",
-      "localidad": "Murcia",
-      "precio": null,
-      "enlace_entradas": null,
-      "enlace": "https://eventos.murcia.es/164051/detail/espectaculo-de-cortylandia.html",
-      "fuente": "eventos.murcia.es",
-      "fecha_orden": "2026-12-03",
-      "categorias": [
-        "Infantil",
-        "Fiestas"
-      ]
-    },
-    {
-      "titulo": "Exposición Jaume Plensa 'Materia Interior'",
-      "subtitulo": null,
-      "descripcion": "El Centro de Cultura Contemporánea Cárcel Vieja de Murcia presenta Materia Interior, de Fundación Telefónica, exposición del artista internacional Jaume Plensa, que reúne una selección esencial de obras realizadas desde los años noventa hasta la actualidad. La muestra se articula como una aproximación rigurosa al universo conceptual de Plensa, uno de los escultores más influyentes del panorama contemporáneo. Su investigación constante sobre la condición humana se materializa en un lenguaje escultórico propio en el que confluyen cuerpo, palabra y espacio.Cabezas monumentales, figuras suspendidas y estructuras construidas a partir de alfabetos de distintas tradiciones conforman un conjunto que no se limita a representar, sino que propone una experiencia consciente al espectador. Lejos de cualquier planteamiento retrospectivo, Materia interior ofrece una lectura intensiva de los ejes que atraviesan la trayectoria del artista: la identidad, el silencio, la escucha y la dimensión interior del individuo. La exposición invita a detener el ritmo y a situarse en un espacio de percepción expandida, donde la obra activa una relación directa entre presencia, pensamiento y emoción. Guía de la exposición ) Nuevo espacio para albergar importantes exposiciones La arquitectura del Centro de Cultura Contemporánea Cárcel Vieja acompaña este recorrido desde una escala que potencia la intensidad de las piezas. La relación entre volumen, vacío y recorrido refuerza el diálogo entre obra y espectador, permitiendo que cada intervención se despliegue con una cadencia específica. Con Materia interior, la ciudad acoge una experiencia artística que invita a la contemplación y a la reflexión, consolidando su presencia en el mapa cultural a través de una exposición que dialoga con algunas de las preocupaciones esenciales de nuestro tiempo.",
-      "fecha_inicio": "2026-08-03",
-      "fecha_fin": "2027-01-17",
-      "fecha_texto": "2027-01-17",
-      "horario": "14:00",
-      "lugar": "La Cárcel Vieja - Centro de Cultura Contemporánea, Murcia",
-      "localidad": "Murcia",
-      "precio": null,
-      "enlace_entradas": null,
-      "enlace": "https://eventos.murcia.es/151487/detail/exposicion-jaume-plensa-materia-interior.html",
-      "fuente": "eventos.murcia.es",
-      "fecha_orden": "2026-12-03",
-      "categorias": [
-        "Exposiciones"
-      ]
-    },
-    {
-      "titulo": "Taller de Dulces Navideños Huertanos",
-      "subtitulo": null,
-      "descripcion": "Esta Navidad, descubre los sabores más tradicionales de la Huerta de Murcia y aprende a elaborar sus dulces navideños más característicos en un taller que combina tradición y creatividad. Una experiencia para disfrutar de la gastronomía huertana, recuperar sus recetas de siempre y compartir el espíritu más dulce de estas fiestas. NAVIDAD Y REYES MAGOS 2026-2027 Taller de dulces navideños huertanos - Cuándo: 1, 2, 3, 8 y 9 de diciembre, de 18:15 h a 20:15 h. - Dónde: Restaurante Polea @somospolea calle Almojajar, n.º 2, Murcia. - Inscripciones: gratuitas, enviando un correo a hola@polearestaurante.es. - Plazas limitadas: 15 personas por taller. Anímate a vivir una Navidad con sabor a Huerta.",
-      "fecha_inicio": "2026-12-02",
-      "fecha_fin": "2026-12-03",
-      "fecha_texto": "2026-12-03",
-      "horario": "18:15",
-      "lugar": "Restaurante Polea, Murcia",
-      "localidad": "Restaurante Polea",
-      "precio": "Gratuito",
-      "enlace_entradas": null,
-      "enlace": "https://eventos.murcia.es/163493/detail/taller-de-dulces-navidenos-huertanos.html",
-      "fuente": "eventos.murcia.es",
-      "fecha_orden": "2026-12-03",
-      "categorias": [
-        "Talleres",
-        "Gastronomía"
-      ]
-    },
-    {
       "titulo": "ESTACIÓN CENTRAL - Centenario Youssef Chahine - CA",
       "subtitulo": null,
       "descripcion": null,
@@ -203,25 +50,6 @@
       ]
     },
     {
-      "titulo": "Viernes Spritz en La Cárcel Vieja",
-      "subtitulo": null,
-      "descripcion": "La Cárcel Vieja continúa con el ciclo VIERNES SPRITZ, una propuesta que combina coctelería y música cada viernes, de 18:30 a 20:30 horas, en la cafetería Luis Miguel Cultural. La iniciativa ofrece una reinterpretación del spritz a partir de ingredientes de proximidad y técnicas actuales, acompañada de sesiones de DJ que crean un ambiente tranquilo y propicio para la conversación. La programación de NOVIEMBRE Y DICIEMBRE incluye nuevas combinaciones de cócteles, ya que cada semana la propuesta incorpora nuevas recetas que permiten explorar diferentes sabores y formas de preparar algunos cócteles clásicos: 13 de noviembre: maracuyá and basil Smash & mango Fire 20 de noviembre: Daiquiri de Marasquino & Elderflower Collins 27 de noviembre: Passionfruit Mezcal & Golden Apple Sour 4 diciembre: Clover Club & French Martini Con BARTENDER JAMES MATTHEWS - DJ NICKY.O Luis Migue Cultural, Cárcel Vieja Viernes, de 18:30 a 20:30 h.",
-      "fecha_inicio": "2026-11-27",
-      "fecha_fin": "2026-12-04",
-      "fecha_texto": "2026-11-27 · 2026-12-04",
-      "horario": "18:30",
-      "lugar": "Luis Miguel Cultural, Murcia",
-      "localidad": "Murcia",
-      "precio": null,
-      "enlace_entradas": null,
-      "enlace": "https://eventos.murcia.es/163150/detail/viernes-spritz-en-la-carcel-vieja.html",
-      "fuente": "eventos.murcia.es",
-      "fecha_orden": "2026-12-03",
-      "categorias": [
-        "Música"
-      ]
-    },
-    {
       "titulo": "SUEÑOS DE SEDUCTOR - Diane Keaton por Woody Allen",
       "subtitulo": null,
       "descripcion": null,
@@ -238,83 +66,6 @@
       "fecha_orden": "2026-12-03",
       "categorias": [
         "Cine"
-      ]
-    },
-    {
-      "titulo": "EL CÍRCULO VICIOSO. Encuentros de dramaturgos y lectores",
-      "subtitulo": null,
-      "descripcion": null,
-      "fecha_inicio": "2026-12-03",
-      "fecha_fin": "2026-12-16",
-      "fecha_texto": "2026-12-03",
-      "horario": "19:00",
-      "lugar": "Centro Párraga, Murcia",
-      "localidad": "Murcia",
-      "precio": null,
-      "enlace_entradas": null,
-      "enlace": "https://www.centroparraga.es/servlet/s.Sl?sit=c,914,m,3898,i,1&r=Portal-52755-DETALLE_EVENTO",
-      "fuente": "centroparraga.es",
-      "fecha_orden": "2026-12-03",
-      "categorias": [
-        "Literatura",
-        "Teatro"
-      ]
-    },
-    {
-      "titulo": "Exposición 'Elisa Séiquer. La escultora'",
-      "subtitulo": null,
-      "descripcion": "Murcia rendirá homenaje a la escultora Elisa Séiquer coincidiendo con el 30 aniversario de su fallecimiento a través de una gran exposición que se convierte en una de las principales propuestas del ciclo expositivo organizado por el Ayuntamiento con motivo de la Feria de Septiembre. Séiquer era una artista especializada en el cuerpo humano y su anatomía, y realizó retratos de personalidades destacadas del municipio. Así, la muestra, comisariada por Tomás Ruiz Planes, recoge más de un centenar de obras, de las que unas 40 son inéditas, que llegan a Murcia desde Bélgica o las ciudades de Madrid y Alicante, incluyendo dibujos, retratos y bustos, entre otras piezas. EXPOSICIÓN ELISA SÉIQUER. LA ESCULTORA Centro de Arte Palacio Almudí Inauguración: Viernes 4 de septiembre, 9 horas. Hasta el 3 de enero de 2027",
-      "fecha_inicio": "2026-09-04",
-      "fecha_fin": "2027-01-03",
-      "fecha_texto": "2027-01-03",
-      "horario": "19:00",
-      "lugar": "Palacio Almudí, Murcia",
-      "localidad": "Murcia",
-      "precio": null,
-      "enlace_entradas": null,
-      "enlace": "https://eventos.murcia.es/157716/detail/exposicion-elisa-seiquer-la-escultora.html",
-      "fuente": "eventos.murcia.es",
-      "fecha_orden": "2026-12-03",
-      "categorias": [
-        "Exposiciones"
-      ]
-    },
-    {
-      "titulo": "Exposición 'Ellas son la revolución'",
-      "subtitulo": null,
-      "descripcion": "Con motivo del Día Internacional para la eliminación de la Violencia contra la Mujer, el Centro Municipal La Raya recibe este martes 24 la exposición \"Ellas son la revolución\". La muestra retrata a 16 mujeres afganas que han destacado en su ámbito laboral pese a las inmensas dificultades y la amenaza omnipresente de la violencia de género. Esta propuesta cultural invita a reflexionar sobre los derechos humanos, la igualdad y la situación de las mujeres en diferentes partes del mundo. Una oportunidad para conocer estas historias y comprender mejor las realidades que viven muchas mujeres. Exposición: 'Ellas son la revolución' Por Amnistía Internacional – C.M. LaRaya Martes 24 de noviembre - 03 de diciembre. Entrada libre.",
-      "fecha_inicio": "2026-11-24",
-      "fecha_fin": "2026-12-03",
-      "fecha_texto": "2026-12-03",
-      "horario": "19:00",
-      "lugar": "Centro Municipal de La Raya, La Raya",
-      "localidad": "Murcia",
-      "precio": "Gratuito",
-      "enlace_entradas": null,
-      "enlace": "https://eventos.murcia.es/163513/detail/exposicion-ellas-son-la-revolucion.html",
-      "fuente": "eventos.murcia.es",
-      "fecha_orden": "2026-12-03",
-      "categorias": [
-        "Exposiciones"
-      ]
-    },
-    {
-      "titulo": "Exposición 'La vida nueva. Ritos de tránsito en la infancia’",
-      "subtitulo": null,
-      "descripcion": "La muestra reúne una amplia muestra de calendarios, recordatorios y objetos diversos relacionados con el bautizo y la comunión, ese tránsito vital entre la infancia y la incipiente pubertad. La colección de Tomás García Martínez y María Luján Ortega supone un recorrido nostálgico y kitsch por los recuerdos de una vida, más o menos lejana, que nos recuerda esa liturgia católica. ------- Los ritos de paso, marcados por la evolución del ciclo vital, otorgan un valor de pertenencia, garantizan la continuidad y la actualización de la costumbre, preservando lo esencial, fortalecen la vinculación emocional entre el individuo y la comunidad. Las ceremonias de tránsito incluyen una visión diacrónica de las tradiciones que se suceden para dar sentido a nuestra conducta, dotando de significado a la forma de vivir. La exposición temporal La vida nueva. Los ritos de tránsito en la infancia se concibe en estrecha relación con la publicación de Papeles de Cultura, dedicada a Canciones de cuna y arrullo en la vida nueva, ambas de la misma autoría. Estas iniciativas constituyen proyectos complementarios que exploran el patrimonio cultural asociado a los ritos en la primera infancia. María Luján Ortega Tomás García Martínez Exposición ‘La vida nueva. Ritos de tránsito en la infancia’. María Luján Ortega y Tomás García Martínez. Del 1 diciembre al 28 de febrero | Sala exposiciones temporales MUSEO DE LA CIUDAD. INAUGURACIÓN 19 HORAS. HASTA EL 7 DE FEBRERO DE 2027",
-      "fecha_inicio": "2026-12-01",
-      "fecha_fin": "2027-02-07",
-      "fecha_texto": "2027-02-07",
-      "horario": "19:00",
-      "lugar": "Museo de la Ciudad, Murcia",
-      "localidad": "Murcia",
-      "precio": null,
-      "enlace_entradas": null,
-      "enlace": "https://eventos.murcia.es/163338/detail/exposicion-la-vida-nueva-ritos-de-transito-en-la-infanciar.html",
-      "fuente": "eventos.murcia.es",
-      "fecha_orden": "2026-12-03",
-      "categorias": [
-        "Exposiciones"
       ]
     },
     {
@@ -377,44 +128,6 @@
       ]
     },
     {
-      "titulo": "Acuarelas de Gelen Hernández Cerezo",
-      "subtitulo": null,
-      "descripcion": "La asociación de vecinos de Puente Tocinos ha propuesto una exposición temporal de la artista Gelen Hernández Cerezo, ligada familiarmente con la pedanía en la que se expondrá una serie de acuarelas de inspiración huertana. Las acuarelas de Hernández Cerezo exploran la vida cotidiana, la naturaleza, la arquitectura, el retrato y las estampas costumbristas y festivas de la Región de Murcia. En 2026 expuso en la Galería La Consentida junto a la artista Sonia Marlo, con obras centradas en la identidad local, la Semana Santa y tradiciones murcianas. Ha participado en muestras colectivas como Mares de Murcia en el Auditorio de Águilas, además de exposiciones históricas en el Museo de la Ciudad de Murcia (2001) y la Galería Chys (2002). Ha colaborado en la ilustración de libros, como la obra El vuelo de la Esfinge junto a Rosa Castro Picón, así como en diseños de carteles. NAVIDAD Y REYES MAGOS 2026-2027(https://eventos.murcia.es/getFiles/hash/ZyYmMxETYmljY3YTOiJDOlJTZ1ITY5Q2MMjYjVDOkZD:YWZaeUlNUHpYeVUvVnd0N1lHTjRhK0JXclpJZFZ1ZEhqMjZXY3dpOW02OS84TWYzaDdpNDB6cnFRbkhEUjIrYTl6NW92b1h5bXJGQitNMTJrRVNlS3h3TFg1UUFjSFUrb0hyeVhnMTV6SlMvL0lVZjJUZUIrMnhyazBoM0wxWndjNFBmTDhidFdTOTVENEdnclFnMC8wTFlsL245enFHTDF1VGZ4aExqT2ZQZCtQOHZwWWZXeHF2NFNhaGFOQzJ5VW5LWXZSVFdPVjRwaFc1RzhZVE8vYnowUVRDcWU0QUtjWDZLUkUvS2ZyMD0=) Acuarelas de Gelen Hernández Cerezo Del 12 noviembre al 9 enero A las 20 horas, inauguración de la muestra en el nuevo espacio expositivo en la sala alta del museo. CASA DEL BELÉN. PUENTE TOCINOS Calle Olivo, Nº2 (Esquina Calle Torre) 30008, Puente Tocinos (Murcia). (+34) 968 30 11 26 casadelbelen@ayto-murcia.es Horario de invierno, De martes a viernes: De 10 a 14 y de 17 a 20h Sábado de 10 a 14h Domingo, lunes y festivos cerrado",
-      "fecha_inicio": "2026-11-12",
-      "fecha_fin": "2027-01-09",
-      "fecha_texto": "2027-01-09",
-      "horario": "20:00",
-      "lugar": "La Casa del Belén, Puente Tocinos",
-      "localidad": "Murcia",
-      "precio": null,
-      "enlace_entradas": null,
-      "enlace": "https://eventos.murcia.es/162069/detail/acuarelas-de-gelen-hernandez-cerezo.html",
-      "fuente": "eventos.murcia.es",
-      "fecha_orden": "2026-12-03",
-      "categorias": [
-        "Exposiciones"
-      ]
-    },
-    {
-      "titulo": "Belén Monumental. Colección Nacimiento Tradicional Peña Martín",
-      "subtitulo": null,
-      "descripcion": "El belén realizado por Ángel Peña Martín rememora los nacimientos tradicionales, empleando para la construcción del paisaje materiales como el corcho, musgo y arena, en el que se disponen las diferentes construcciones que conforman la escenografía del pueblo de Belén. El nacimiento se puebla con figuras de la serie infantil del industrial belenista murciano Manuel Ortigas Méndez , pertenecientes a la Colección Nacimiento Tradicional Peña Martín. Estas figuras están inspiradas en los christmas del ilustrador Juan Ferrándiz Castells (1917-1997), que marcaron las Navidades españolas de los años 60-70 del siglo XX, convirtiéndose en un auténtico símbolo. NAVIDAD Y REYES MAGOS 2026-2027(https://eventos.murcia.es/getFiles/hash/ZyYmMxETYmljY3YTOiJDOlJTZ1ITY5Q2MMjYjVDOkZD:YWZaeUlNUHpYeVUvVnd0N1lHTjRhK0JXclpJZFZ1ZEhqMjZXY3dpOW02OS84TWYzaDdpNDB6cnFRbkhEUjIrYTl6NW92b1h5bXJGQitNMTJrRVNlS3h3TFg1UUFjSFUrb0hyeVhnMTV6SlMvL0lVZjJUZUIrMnhyazBoM0wxWndjNFBmTDhidFdTOTVENEdnclFnMC8wTFlsL245enFHTDF1VGZ4aExqT2ZQZCtQOHZwWWZXeHF2NFNhaGFOQzJ5VW5LWXZSVFdPVjRwaFc1RzhZVE8vYnowUVRDcWU0QUtjWDZLUkUvS2ZyMD0=) Belén Monumental Del 18 de noviembre de 2026 al 30 de octubre de 2027 Colección Nacimiento Tradicional Peña Martín Museo Casa del Belén. Puente Tocinos Calle Olivo, Nº2 (Esquina Calle Torre). 30008, Puente Tocinos (Murcia). (+34) 968 30 11 26 casadelbelen@ayto-murcia.es Horario de invierno, De martes a viernes: De 10 a 14 y de 17 a 20h Sábado de 10 a 14h Domingo, lunes y festivos cerrado",
-      "fecha_inicio": "2026-11-18",
-      "fecha_fin": "2027-10-30",
-      "fecha_texto": "2027-01-10, 2027-10-30",
-      "horario": "20:00",
-      "lugar": "La Casa del Belén, Puente Tocinos",
-      "localidad": "Murcia",
-      "precio": null,
-      "enlace_entradas": null,
-      "enlace": "https://eventos.murcia.es/162068/detail/belen-monumental-coleccion-nacimiento-tradicional-pena-martin.html",
-      "fuente": "eventos.murcia.es",
-      "fecha_orden": "2026-12-03",
-      "categorias": [
-        "Exposiciones"
-      ]
-    },
-    {
       "titulo": "Érase una vez un 'tabanko' en Murcia",
       "subtitulo": null,
       "descripcion": "La Cárcel Vieja se convierte en escenario de un nuevo ciclo de encuentros que nace del cruce entre gastronomía, pensamiento y cultura. RAÍZ es una propuesta que no pretende celebrar la cocina como espectáculo, sino como una forma de conocimiento y una herramienta para entender el presente. Durante el año, algunos de los nombres más relevantes de la cocina actual en la región compartirán su trabajo, su manera de mirar el producto, su forma de transformar lo cercano en lenguaje. Participarán desde sus espacios concretos —la barra, la panadería, la bodega o el restaurante— pero con una vocación común: compartir una cocina pensada desde el oficio, la responsabilidad y el territorio. RAÍZ reúne proyectos diversos, unidos por el respeto a la materia prima, el cuidado en el gesto y la voluntad de contribuir a un relato gastronómico murciano que no imita ni reproduce modelos externos, sino que construye desde lo que se tiene cerca, desde lo que se conoce y se trabaja a diario. 12.11 | 20:00 | MESTIZAJE: HABLAR CON VARIOS IDIOMAS EN UN MISMO PLATO. Intervienen: Jie Lin Wu, David Zapata y José Miguel Peñalver | Madre Tigre × Calibre Corp — Dirección creativa y gastronomía 26.11 | 20:00 | ELEGANCIA SALVAJE: GASTRONOMÍA CREATIVA Intervienen: Sebastián López – Hannibal y Mr. Piro | Hannibal 03.12 | 20:00 | ÉRASE UNA VEZ UN TABANKO EN MURCIA Intervienen: Juan manuel Vargas Conde y Alejando Rosa Belando | Tabanko 825 PLAZAS AGOTADAS(https://lacarcelvieja.es/portfolio/raiz/)",
@@ -454,41 +167,23 @@
       ]
     },
     {
-      "titulo": "ORNAMENTAL. Fernando Clemente",
-      "subtitulo": "Exposición",
-      "descripcion": null,
-      "fecha_inicio": "2026-12-03",
-      "fecha_fin": "2027-01-02",
+      "titulo": "Taller de Dulces Navideños Huertanos",
+      "subtitulo": null,
+      "descripcion": "Esta Navidad, descubre los sabores más tradicionales de la Huerta de Murcia y aprende a elaborar sus dulces navideños más característicos en un taller que combina tradición y creatividad. Una experiencia para disfrutar de la gastronomía huertana, recuperar sus recetas de siempre y compartir el espíritu más dulce de estas fiestas. NAVIDAD Y REYES MAGOS 2026-2027 Taller de dulces navideños huertanos - Cuándo: 1, 2, 3, 8 y 9 de diciembre, de 18:15 h a 20:15 h. - Dónde: Restaurante Polea @somospolea calle Almojajar, n.º 2, Murcia. - Inscripciones: gratuitas, enviando un correo a hola@polearestaurante.es. - Plazas limitadas: 15 personas por taller. Anímate a vivir una Navidad con sabor a Huerta.",
+      "fecha_inicio": "2026-12-02",
+      "fecha_fin": "2026-12-03",
       "fecha_texto": "2026-12-03",
-      "horario": "20:30",
-      "lugar": "Centro Párraga, Murcia",
-      "localidad": "Murcia",
-      "precio": null,
+      "horario": "18:15",
+      "lugar": "Restaurante Polea, Murcia",
+      "localidad": "Restaurante Polea",
+      "precio": "Gratuito",
       "enlace_entradas": null,
-      "enlace": "https://www.centroparraga.es/servlet/s.Sl?sit=c,914,m,3898,i,1&r=Portal-53637-DETALLE_EVENTO",
-      "fuente": "centroparraga.es",
+      "enlace": "https://eventos.murcia.es/163493/detail/taller-de-dulces-navidenos-huertanos.html",
+      "fuente": "eventos.murcia.es",
       "fecha_orden": "2026-12-03",
       "categorias": [
-        "Exposiciones"
-      ]
-    },
-    {
-      "titulo": "PALÁN PALÁN. Alberto Feijóo Rodríguez",
-      "subtitulo": "Exposición",
-      "descripcion": null,
-      "fecha_inicio": "2026-12-03",
-      "fecha_fin": "2026-12-16",
-      "fecha_texto": "2026-12-03",
-      "horario": "20:30",
-      "lugar": "Centro Párraga, Murcia",
-      "localidad": "Murcia",
-      "precio": null,
-      "enlace_entradas": null,
-      "enlace": "https://www.centroparraga.es/servlet/s.Sl?sit=c,914,m,3898,i,1&r=Portal-53549-DETALLE_EVENTO",
-      "fuente": "centroparraga.es",
-      "fecha_orden": "2026-12-03",
-      "categorias": [
-        "Exposiciones"
+        "Talleres",
+        "Gastronomía"
       ]
     },
     {
@@ -511,6 +206,200 @@
       ]
     },
     {
+      "titulo": "Programa de Navidad y Reyes",
+      "subtitulo": null,
+      "descripcion": "La programación de Navidad 2026-2027 ofrece más de 350 actividades durante cerca de 40 días y vuelve a transformar las calles, plazas y jardines del municipio en espacios de encuentro y convivencia para vecinos y visitantes. Bajo el lema ‘La luz que compartimos', la Navidad de Murcia tendrá este año como símbolo una gran estrella que representa la esperanza, la ilusión, la unión y la generosidad propias de estas fechas. Descarga el programa de NAVIDAD Y REYES MAGOS 2026-2027 El Gran Árbol celebra su décimo aniversario Uno de los grandes protagonistas será el Gran Árbol de Navidad, que desde hace una década convierte la Plaza Circular en punto de encuentro para miles de familias, que será encendido por el joven piloto murciano Máximo Quiles, reciente campeón del mundo de Moto3. Con motivo de su décimo aniversario, el árbol incorporará una estrella monumental de cinco metros de diámetro y veinte puntas. Se trata de una réplica de la estrella de Gaudí que corona la Sagrada Familia y que, en Murcia, se situará sobre una estructura de más de 35 metros de altura. El Gran Árbol se encenderá el domingo 6 de diciembre y volverá a ser uno de los principales escenarios de la Navidad murciana. A su alrededor se desarrollarán cerca de 500 propuestas para todos los públicos, entre talleres, conciertos, espectáculos infantiles y audiovisuales, degustaciones gastronómicas y actividades especiales. Un gran puente de diciembre en Murcia El puente de diciembre concentrará algunas de las primeras grandes citas. La programación comenzará el viernes 4 de diciembre, a las 19:30 horas, con la inauguración en la Glorieta de España del videomapping ‘Cuento de Navidad 2026' y la apertura oficial del Mercado de Navidad. Ese mismo día abrirá sus puertas Navilandia, en el recinto de La Fica, con talleres infantiles, atracciones y espectáculos para disfrutar en familia. El domingo 6 de diciembre tendrá lugar el encendido del Gran Árbol de la Plaza Circular.",
+      "fecha_inicio": "2026-12-02",
+      "fecha_fin": "2026-12-06",
+      "fecha_texto": "2026-12-06",
+      "horario": "12:00",
+      "lugar": "Gta. de España, Murcia",
+      "localidad": "Murcia",
+      "precio": null,
+      "enlace_entradas": null,
+      "enlace": "https://eventos.murcia.es/163962/detail/programa-de-navidad-y-reyes.html",
+      "fuente": "eventos.murcia.es",
+      "fecha_orden": "2026-12-03",
+      "categorias": [
+        "Visitas",
+        "Navidad"
+      ]
+    },
+    {
+      "titulo": "Viernes Spritz en La Cárcel Vieja",
+      "subtitulo": null,
+      "descripcion": "La Cárcel Vieja continúa con el ciclo VIERNES SPRITZ, una propuesta que combina coctelería y música cada viernes, de 18:30 a 20:30 horas, en la cafetería Luis Miguel Cultural. La iniciativa ofrece una reinterpretación del spritz a partir de ingredientes de proximidad y técnicas actuales, acompañada de sesiones de DJ que crean un ambiente tranquilo y propicio para la conversación. La programación de NOVIEMBRE Y DICIEMBRE incluye nuevas combinaciones de cócteles, ya que cada semana la propuesta incorpora nuevas recetas que permiten explorar diferentes sabores y formas de preparar algunos cócteles clásicos: 13 de noviembre: maracuyá and basil Smash & mango Fire 20 de noviembre: Daiquiri de Marasquino & Elderflower Collins 27 de noviembre: Passionfruit Mezcal & Golden Apple Sour 4 diciembre: Clover Club & French Martini Con BARTENDER JAMES MATTHEWS - DJ NICKY.O Luis Migue Cultural, Cárcel Vieja Viernes, de 18:30 a 20:30 h.",
+      "fecha_inicio": "2026-11-27",
+      "fecha_fin": "2026-12-04",
+      "fecha_texto": "2026-11-27 · 2026-12-04",
+      "horario": "18:30",
+      "lugar": "Luis Miguel Cultural, Murcia",
+      "localidad": "Murcia",
+      "precio": null,
+      "enlace_entradas": null,
+      "enlace": "https://eventos.murcia.es/163150/detail/viernes-spritz-en-la-carcel-vieja.html",
+      "fuente": "eventos.murcia.es",
+      "fecha_orden": "2026-12-03",
+      "categorias": [
+        "Música"
+      ]
+    },
+    {
+      "titulo": "Exposición 'Ellas son la revolución'",
+      "subtitulo": null,
+      "descripcion": "Con motivo del Día Internacional para la eliminación de la Violencia contra la Mujer, el Centro Municipal La Raya recibe este martes 24 la exposición \"Ellas son la revolución\". La muestra retrata a 16 mujeres afganas que han destacado en su ámbito laboral pese a las inmensas dificultades y la amenaza omnipresente de la violencia de género. Esta propuesta cultural invita a reflexionar sobre los derechos humanos, la igualdad y la situación de las mujeres en diferentes partes del mundo. Una oportunidad para conocer estas historias y comprender mejor las realidades que viven muchas mujeres. Exposición: 'Ellas son la revolución' Por Amnistía Internacional – C.M. LaRaya Martes 24 de noviembre - 03 de diciembre. Entrada libre.",
+      "fecha_inicio": "2026-11-24",
+      "fecha_fin": "2026-12-03",
+      "fecha_texto": "2026-12-03",
+      "horario": "19:00",
+      "lugar": "Centro Municipal de La Raya, La Raya",
+      "localidad": "Murcia",
+      "precio": "Gratuito",
+      "enlace_entradas": null,
+      "enlace": "https://eventos.murcia.es/163513/detail/exposicion-ellas-son-la-revolucion.html",
+      "fuente": "eventos.murcia.es",
+      "fecha_orden": "2026-12-03",
+      "categorias": [
+        "Exposiciones"
+      ]
+    },
+    {
+      "titulo": "EL CÍRCULO VICIOSO. Encuentros de dramaturgos y lectores",
+      "subtitulo": null,
+      "descripcion": null,
+      "fecha_inicio": "2026-12-03",
+      "fecha_fin": "2026-12-16",
+      "fecha_texto": "2026-12-03",
+      "horario": "19:00",
+      "lugar": "Centro Párraga, Murcia",
+      "localidad": "Murcia",
+      "precio": null,
+      "enlace_entradas": null,
+      "enlace": "https://www.centroparraga.es/servlet/s.Sl?sit=c,914,m,3898,i,1&r=Portal-52755-DETALLE_EVENTO",
+      "fuente": "centroparraga.es",
+      "fecha_orden": "2026-12-03",
+      "categorias": [
+        "Literatura",
+        "Teatro"
+      ]
+    },
+    {
+      "titulo": "PALÁN PALÁN. Alberto Feijóo Rodríguez",
+      "subtitulo": "Exposición",
+      "descripcion": null,
+      "fecha_inicio": "2026-12-03",
+      "fecha_fin": "2026-12-16",
+      "fecha_texto": "2026-12-03",
+      "horario": "20:30",
+      "lugar": "Centro Párraga, Murcia",
+      "localidad": "Murcia",
+      "precio": null,
+      "enlace_entradas": null,
+      "enlace": "https://www.centroparraga.es/servlet/s.Sl?sit=c,914,m,3898,i,1&r=Portal-53549-DETALLE_EVENTO",
+      "fuente": "centroparraga.es",
+      "fecha_orden": "2026-12-03",
+      "categorias": [
+        "Exposiciones"
+      ]
+    },
+    {
+      "titulo": "ORNAMENTAL. Fernando Clemente",
+      "subtitulo": "Exposición",
+      "descripcion": null,
+      "fecha_inicio": "2026-12-03",
+      "fecha_fin": "2027-01-02",
+      "fecha_texto": "2026-12-03",
+      "horario": "20:30",
+      "lugar": "Centro Párraga, Murcia",
+      "localidad": "Murcia",
+      "precio": null,
+      "enlace_entradas": null,
+      "enlace": "https://www.centroparraga.es/servlet/s.Sl?sit=c,914,m,3898,i,1&r=Portal-53637-DETALLE_EVENTO",
+      "fuente": "centroparraga.es",
+      "fecha_orden": "2026-12-03",
+      "categorias": [
+        "Exposiciones"
+      ]
+    },
+    {
+      "titulo": "'Pasión, Natura, Liberto. Los nombres prohibidos'. Un reportaje de Gloria Nicolás",
+      "subtitulo": null,
+      "descripcion": "Este proyecto nace de forma casual en una pedanía de Murcia en 2019. Al rellenar un formulario de inscripción para un curso, una mujer me rectifica al escribir su nombre y me dice que debo escribir su nombre «oficial», que es otro. Me cuenta que nació a finales de 1936 y que, aunque fue inscrita en el Registro Civil con un nombre, al acabar la Guerra Civil Española su familia se vio obligada a modificarlo y esto cambió para siempre su identidad en todos sus documentos oficiales. Como fotógrafa, comienzo una investigación a partir de su relato en busca de otras personas a las que les hubiera ocurrido lo mismo. La idea es hacer una serie de retratos fotográficos y un perfil, pero dada la dificultad para encontrar casos, el proyecto se transforma en un reportaje fotoperiodístico que permite utilizar más materiales de contexto como documentos o fotografías antiguas, entre otros. Durante el proceso contacto con algunas personas dentro de la Región de Murcia gracias a las Asociaciones de Memoria Histórica de Murcia, Cartagena, Mazarrón y Águilas, y en 2023 el proyecto sale de nuestras fronteras siguiendo las huellas de los exiliados. En concreto, los que tuvieron que huir al sur de Francia. Allí, junto con otros, aparece el testimonio de Natura, uno de los nombres prohibidos que da título también a este trabajo. Actualmente el proyecto reúne los testimonios de 14 familias, algunas con varios miembros afectados. Como en el caso incluido más recientemente, con los hermanos Servet, Pasionaria y Liberto, originarios de Jimena de la Frontera, Cádiz. Mediante este reportaje fotoperiodístico, aún abierto, se pretende hacer una reflexión sobre cómo también el control del discurso, del lenguaje y de los nombres supuso una forma de violencia hacia las víctimas del franquismo más sutil, pero muy simbólica para entender hasta qué punto llegó la represión en la dictadura. Gloria Nicolás ---- HOY ENSEÑAMOS. Del 17 de noviembre al 20 de diciembre Pasión, Natura, Liberto.",
+      "fecha_inicio": "2026-11-17",
+      "fecha_fin": "2026-12-20",
+      "fecha_texto": "2026-12-20",
+      "horario": "12:00",
+      "lugar": "Museo de la Ciudad, Murcia",
+      "localidad": "Murcia",
+      "precio": null,
+      "enlace_entradas": null,
+      "enlace": "https://eventos.murcia.es/162542/detail/pasion-natura-liberto-los-nombres-prohibidos-un-reportaje-de-gloria-nicolas.html",
+      "fuente": "eventos.murcia.es",
+      "fecha_orden": "2026-12-03",
+      "categorias": [
+        "Talleres"
+      ]
+    },
+    {
+      "titulo": "Espectáculo de Cortylandia",
+      "subtitulo": null,
+      "descripcion": "De lunes a domingo, pases a las 12:30 y 13:30h y a las 17:30, 18:30, 19:30 y 20:30h. Días 24 y 31 de diciembre y 5 de enero: pases a las 12:30, 13:30, 17:30, 18:30 y 19:30h. Cerrado los días 25 de diciembre y 1 de enero. NAVIDAD Y REYES(https://navidadmurcia.es/downloads/Programa-navidad-2026.pdf) Cortylandia Espectáculo de Cortylandia. Desde 01/12/2026 hasta 05/01/2027 · Avenida Libertad Murcia",
+      "fecha_inicio": "2026-12-01",
+      "fecha_fin": "2027-01-05",
+      "fecha_texto": "2027-01-05",
+      "horario": "12:30",
+      "lugar": "Murcia",
+      "localidad": "Murcia",
+      "precio": null,
+      "enlace_entradas": null,
+      "enlace": "https://eventos.murcia.es/164051/detail/espectaculo-de-cortylandia.html",
+      "fuente": "eventos.murcia.es",
+      "fecha_orden": "2026-12-03",
+      "categorias": [
+        "Infantil",
+        "Fiestas",
+        "Navidad"
+      ]
+    },
+    {
+      "titulo": "Exposición 'Había una vez un principito...'. Traducción del texto e ilustraciones, Carmen Artigas",
+      "subtitulo": null,
+      "descripcion": "La Sala Glorieta presenta la exposición Había una vez un Principito..., una propuesta artística que reúne más de 30 obras de la pintora murciana Carmen Artigas inspiradas en el célebre relato de Antoine de Saint-Exupéry. La muestra ofrece un recorrido visual por algunos de los pasajes, escenarios y personajes más emblemáticos de la obra, a través de la mirada personal de una artista que ha dedicado buena parte de su trayectoria al estudio y divulgación del universo del autor francés. La exposición está compuesta por acrílicos sobre papel, cuatro acrílicos sobre lienzo y dos bocetos a lápiz, piezas que permiten acercarse tanto a la interpretación artística del relato como al proceso creativo que hay detrás de cada obra. Bajo el título Había una vez un Principito..., la muestra invita al visitante a redescubrir una historia universal que continúa emocionando a generaciones de lectores por sus mensajes sobre la amistad, la imaginación, el cuidado de los demás y la capacidad de asombro. Entre las obras expuestas figuran composiciones inspiradas en algunas de las escenas más conocidas del libro, como Dibújame un cordero, Mi rosa, Puesta de sol I y Puesta de sol II, Principito y el zorro o El Principito mirando las estrellas» El recorrido incorpora también elementos icónicos de la narración, como los baobabs, el jardín de rosas, los volcanes o el pozo en el desierto, convertidos en protagonistas de un lenguaje pictórico cargado de sensibilidad y simbolismo. La muestra reúne fondos procedentes de la colección Jiménez Godoy, que aporta 23 de las obras expuestas, y de la propia artista, que contribuye con otras ocho piezas, incluidos los dos bocetos preparatorios. Esta combinación permite contemplar tanto las obras terminadas como algunos estudios previos que ayudan a comprender el proceso de creación de la autora.",
+      "fecha_inicio": "2026-11-20",
+      "fecha_fin": "2027-01-10",
+      "fecha_texto": "2027-01-10",
+      "horario": "11:00",
+      "lugar": "Ayuntamiento de Murcia, Murcia",
+      "localidad": "Murcia",
+      "precio": null,
+      "enlace_entradas": null,
+      "enlace": "https://eventos.murcia.es/163307/detail/exposicion-habia-una-vez-un-principito-traduccion-del-texto-e-ilustraciones-carmen-artigas.html",
+      "fuente": "eventos.murcia.es",
+      "fecha_orden": "2026-12-03",
+      "categorias": [
+        "Exposiciones"
+      ]
+    },
+    {
+      "titulo": "Acuarelas de Gelen Hernández Cerezo",
+      "subtitulo": null,
+      "descripcion": "La asociación de vecinos de Puente Tocinos ha propuesto una exposición temporal de la artista Gelen Hernández Cerezo, ligada familiarmente con la pedanía en la que se expondrá una serie de acuarelas de inspiración huertana. Las acuarelas de Hernández Cerezo exploran la vida cotidiana, la naturaleza, la arquitectura, el retrato y las estampas costumbristas y festivas de la Región de Murcia. En 2026 expuso en la Galería La Consentida junto a la artista Sonia Marlo, con obras centradas en la identidad local, la Semana Santa y tradiciones murcianas. Ha participado en muestras colectivas como Mares de Murcia en el Auditorio de Águilas, además de exposiciones históricas en el Museo de la Ciudad de Murcia (2001) y la Galería Chys (2002). Ha colaborado en la ilustración de libros, como la obra El vuelo de la Esfinge junto a Rosa Castro Picón, así como en diseños de carteles. NAVIDAD Y REYES MAGOS 2026-2027(https://eventos.murcia.es/getFiles/hash/ZyYmMxETYmljY3YTOiJDOlJTZ1ITY5Q2MMjYjVDOkZD:YWZaeUlNUHpYeVUvVnd0N1lHTjRhK0JXclpJZFZ1ZEhqMjZXY3dpOW02OS84TWYzaDdpNDB6cnFRbkhEUjIrYTl6NW92b1h5bXJGQitNMTJrRVNlS3h3TFg1UUFjSFUrb0hyeVhnMTV6SlMvL0lVZjJUZUIrMnhyazBoM0wxWndjNFBmTDhidFdTOTVENEdnclFnMC8wTFlsL245enFHTDF1VGZ4aExqT2ZQZCtQOHZwWWZXeHF2NFNhaGFOQzJ5VW5LWXZSVFdPVjRwaFc1RzhZVE8vYnowUVRDcWU0QUtjWDZLUkUvS2ZyMD0=) Acuarelas de Gelen Hernández Cerezo Del 12 noviembre al 9 enero A las 20 horas, inauguración de la muestra en el nuevo espacio expositivo en la sala alta del museo. CASA DEL BELÉN. PUENTE TOCINOS Calle Olivo, Nº2 (Esquina Calle Torre) 30008, Puente Tocinos (Murcia). (+34) 968 30 11 26 casadelbelen@ayto-murcia.es Horario de invierno, De martes a viernes: De 10 a 14 y de 17 a 20h Sábado de 10 a 14h Domingo, lunes y festivos cerrado",
+      "fecha_inicio": "2026-11-12",
+      "fecha_fin": "2027-01-09",
+      "fecha_texto": "2027-01-09",
+      "horario": "20:00",
+      "lugar": "La Casa del Belén, Puente Tocinos",
+      "localidad": "Murcia",
+      "precio": null,
+      "enlace_entradas": null,
+      "enlace": "https://eventos.murcia.es/162069/detail/acuarelas-de-gelen-hernandez-cerezo.html",
+      "fuente": "eventos.murcia.es",
+      "fecha_orden": "2026-12-03",
+      "categorias": [
+        "Exposiciones"
+      ]
+    },
+    {
       "titulo": "VISITA AL CENTRO DE RECUPERACION DE FAUNA",
       "subtitulo": "ACTIVIDADES EN LA NATURALEZA / NIÑOS / RUTAS Y VISITAS",
       "descripcion": "Descubre la fauna silvestre de la Región de Murcia a través de los animales del Área de Educación Ambiental. Conoce sus historias, los retos a los que se enfrentan y cómo puedes ayudar a proteger el patrimonio natural FECHAS DE LAS VISITAS: SABADO 17 DE OCTUBRE DOMINGO 18 DE OCTUBRE SABADO 31 DE OCTUBRE SABADO 14 DE NOVIEMBRE DOMINGO 15 DE NOVIEMBRE SABADO 12 DE DICIEMBRE DOMINGO 13 DE DICIEMBRE SABADO 19 DE DICIEMBRE REQUIERE INSCRIPCIÓN PREVIA",
@@ -530,22 +419,118 @@
       ]
     },
     {
-      "titulo": "XLII Muestra de Artesanía de Navidad",
-      "subtitulo": "42.ª MUESTRA DE ARTESANÍA DE NAVIDAD",
-      "descripcion": "El Mercado de Navidad de Glorieta reúne 18 conciertos de talento joven en una programación musical para todos los públicos. La inauguración será este viernes a las 19:30 horas con la presentación del Cuento de Navidad y la actuación de Sobrezero. Inauguración. Gran espectáculo inaugural del videomapping. ‘Cuento de Navidad’ y concierto inaugural. Plaza Glorieta de España. 19.30h. Mercado de Navidad. NAVIDAD Y REYES MAGOS 2026-2027 Viernes 4 de diciembre XLII Muestra de Artesanía de Navidad en Murcia 2026. Hasta el 5 de enero. Más información en www.artesaniaregiondemurcia.es. Paseo Alfonso X El Sabio. 18h. Navilandia. Apertura. Hasta el 6 de enero. Día 5: Todas las atracciones a 2 €. Día 6 de enero ‘Día del niño’ todas las atracciones al 50 %. Recinto Ferial La Fica. 18 h. Encuentro de música tradicional del Campo de Murcia. Participan: Gea y Truyols, Sucina. Avileses, Los Martínez del Puerto, Lobosillo, Corvera, Baños y Mendigo, La Murta y Valladolises. Valladolises y Lo Jurado. Centro Municipal 19 h. Espectáculo y encendido del Monumental Árbol Navideño La Alberca. Plaza del Casino 19h. Teatro ‘Yo nací en un surco de judías’. Venta de entradas en taquilla. Teatro Bernal. 20 h. Gran encendido de la Navidad. Encuentro con los muñecos Disney y reparto de obsequios. Valladolises y Lo Jurado. 20h. Teatro “Algas. Una comedia de negros y blancos”. Venta de entradas: www.teatroromea.es y taquillas del teatro. Teatro Romea.",
-      "fecha_inicio": "2026-12-04",
-      "fecha_fin": "2027-01-05",
-      "fecha_texto": "2026-12-04, 2027-01-05",
-      "horario": "12:00",
-      "lugar": "Murcia",
+      "titulo": "Exposición 'La vida nueva. Ritos de tránsito en la infancia’",
+      "subtitulo": null,
+      "descripcion": "La muestra reúne una amplia muestra de calendarios, recordatorios y objetos diversos relacionados con el bautizo y la comunión, ese tránsito vital entre la infancia y la incipiente pubertad. La colección de Tomás García Martínez y María Luján Ortega supone un recorrido nostálgico y kitsch por los recuerdos de una vida, más o menos lejana, que nos recuerda esa liturgia católica. ------- Los ritos de paso, marcados por la evolución del ciclo vital, otorgan un valor de pertenencia, garantizan la continuidad y la actualización de la costumbre, preservando lo esencial, fortalecen la vinculación emocional entre el individuo y la comunidad. Las ceremonias de tránsito incluyen una visión diacrónica de las tradiciones que se suceden para dar sentido a nuestra conducta, dotando de significado a la forma de vivir. La exposición temporal La vida nueva. Los ritos de tránsito en la infancia se concibe en estrecha relación con la publicación de Papeles de Cultura, dedicada a Canciones de cuna y arrullo en la vida nueva, ambas de la misma autoría. Estas iniciativas constituyen proyectos complementarios que exploran el patrimonio cultural asociado a los ritos en la primera infancia. María Luján Ortega Tomás García Martínez Exposición ‘La vida nueva. Ritos de tránsito en la infancia’. María Luján Ortega y Tomás García Martínez. Del 1 diciembre al 28 de febrero | Sala exposiciones temporales MUSEO DE LA CIUDAD. INAUGURACIÓN 19 HORAS. HASTA EL 7 DE FEBRERO DE 2027",
+      "fecha_inicio": "2026-12-01",
+      "fecha_fin": "2027-02-07",
+      "fecha_texto": "2027-02-07",
+      "horario": "19:00",
+      "lugar": "Museo de la Ciudad, Murcia",
       "localidad": "Murcia",
-      "precio": "Gratuita para pasear por los puestos (los talleres o compras van aparte).",
+      "precio": null,
       "enlace_entradas": null,
-      "enlace": "https://eventos.murcia.es/163572/detail/xlii-muestra-de-artesania-de-navidad.html",
+      "enlace": "https://eventos.murcia.es/163338/detail/exposicion-la-vida-nueva-ritos-de-transito-en-la-infanciar.html",
       "fuente": "eventos.murcia.es",
-      "fecha_orden": "2026-12-04",
+      "fecha_orden": "2026-12-03",
       "categorias": [
-        "Fiestas"
+        "Exposiciones"
+      ]
+    },
+    {
+      "titulo": "Exposición 'De la mina al vapor: los ingenios de Gerónimo de Ayanz y Beaumont'",
+      "subtitulo": null,
+      "descripcion": "Gerónimo de Ayanz y Beaumont nació en 1553 en el señorío de Guenduláin, cerca de Pamplona, en el seno de una destacada familia de la alta nobleza navarra. Desde muy joven recibió una formación excepcional que integraba las armas, las letras y los saberes técnicos, encarnando de forma ejemplar el ideal renacentista del hombre universal. Con solo catorce años entró al servicio del rey Felipe II como paje, iniciando una sólida carrera militar al servicio de la Monarquía. Participó en campañas en Lombardía, Flandes y Portugal y su trayectoria fue recompensada con el nombramiento como Caballero y comendador de la Orden de Calatrava, una de las distinciones más prestigiosas de la época. Su experiencia y prestigio le valieron asimismo el cargo de administrador general de las minas del reino, una responsabilidad de enorme importancia estratégica y económica. Este puesto marcaría decisivamente el rumbo de su actividad científica y técnica, situándolo entre las figuras más innovadoras del Siglo de Oro español. La relación de Gerónimo de Ayanz con Murcia fue profunda y determinante. Gracias a su tío Francisco de Ayanz, inquisidor de la ciudad, entró en contacto con la influyente familia Dávalos y Pagán, con la que acabaría emparentando. Tras un primer matrimonio con Blanca Dávalos, fallecida sin descendencia, contrajo segundas nupcias con Luisa Dávalos, con quien tuvo cuatro hijos, consolidando así su integración en la élite murciana. En 1587 fue nombrado regidor perpetuo del Ayuntamiento de Murcia, cargo desde el que participó activamente en el gobierno y la gestión de la ciudad. Paralelamente, su labor como administrador de las minas, especialmente en la Sierra de Cartagena, le enfrentó a graves problemas técnicos que estimularon su ingenio como inventor. En 1606 registró más de cincuenta privilegios de invención, considerados hoy entre las primeras patentes industriales de la historia.",
+      "fecha_inicio": "2026-09-22",
+      "fecha_fin": "2027-01-10",
+      "fecha_texto": "2027-01-10",
+      "horario": "12:00",
+      "lugar": "Museo de la Ciencia y el Agua, Murcia",
+      "localidad": "Murcia",
+      "precio": null,
+      "enlace_entradas": null,
+      "enlace": "https://eventos.murcia.es/159254/detail/exposicion-de-la-mina-al-vapor-los-ingenios-de-geronimo-de-ayanz-y-beaumont.html",
+      "fuente": "eventos.murcia.es",
+      "fecha_orden": "2026-12-03",
+      "categorias": [
+        "Exposiciones"
+      ]
+    },
+    {
+      "titulo": "Exposición 'Elisa Séiquer. La escultora'",
+      "subtitulo": null,
+      "descripcion": "Murcia rendirá homenaje a la escultora Elisa Séiquer coincidiendo con el 30 aniversario de su fallecimiento a través de una gran exposición que se convierte en una de las principales propuestas del ciclo expositivo organizado por el Ayuntamiento con motivo de la Feria de Septiembre. Séiquer era una artista especializada en el cuerpo humano y su anatomía, y realizó retratos de personalidades destacadas del municipio. Así, la muestra, comisariada por Tomás Ruiz Planes, recoge más de un centenar de obras, de las que unas 40 son inéditas, que llegan a Murcia desde Bélgica o las ciudades de Madrid y Alicante, incluyendo dibujos, retratos y bustos, entre otras piezas. EXPOSICIÓN ELISA SÉIQUER. LA ESCULTORA Centro de Arte Palacio Almudí Inauguración: Viernes 4 de septiembre, 9 horas. Hasta el 3 de enero de 2027",
+      "fecha_inicio": "2026-09-04",
+      "fecha_fin": "2027-01-03",
+      "fecha_texto": "2027-01-03",
+      "horario": "19:00",
+      "lugar": "Palacio Almudí, Murcia",
+      "localidad": "Murcia",
+      "precio": null,
+      "enlace_entradas": null,
+      "enlace": "https://eventos.murcia.es/157716/detail/exposicion-elisa-seiquer-la-escultora.html",
+      "fuente": "eventos.murcia.es",
+      "fecha_orden": "2026-12-03",
+      "categorias": [
+        "Exposiciones"
+      ]
+    },
+    {
+      "titulo": "Exposición 'Fuensanta. Arte y coronación'",
+      "subtitulo": null,
+      "descripcion": "En 2027 se celebrará el centenario de la coronación canónica de la patrona de Murcia y desde este año 2026 se están desarrollando todo tipo de actividades relacionadas con dicha conmemoración. El Museo ha preparado, en colaboración con el Museo de la Ciudad, una exposición temporal que recoge varias de las obras que atesora el Ayuntamiento de Murcia en su colección artística, así como algunos documentos inéditos que conserva el museo en sus fondos bibliográficos. La sala alta del Museo Casa del Belén será el lugar elegido para mostrar obras de Pedro Flores, Pina Nortes, Tatiana Abellán o piezas tan desconocidas como la fotografía coloreada que Damián Rebel realizara con motivo de la coronación de la Virgen. EXPOSICIÓN Fuensanta. Arte y coronación La Casa del Belén Hasta el 24 de enero de 2027 Puente Tocinos Calle Olivo, Nº2 30008, Puente Tocinos (Murcia). (+34) 968 30 11 26 casadelbelen@ayto-murcia.es",
+      "fecha_inicio": "2026-09-16",
+      "fecha_fin": "2027-01-24",
+      "fecha_texto": "2027-01-24",
+      "horario": "10:00",
+      "lugar": "La Casa del Belén, Puente Tocinos",
+      "localidad": "Murcia",
+      "precio": null,
+      "enlace_entradas": null,
+      "enlace": "https://eventos.murcia.es/157855/detail/exposicion-fuensanta-arte-y-coronacion.html",
+      "fuente": "eventos.murcia.es",
+      "fecha_orden": "2026-12-03",
+      "categorias": [
+        "Exposiciones"
+      ]
+    },
+    {
+      "titulo": "Exposición Jaume Plensa 'Materia Interior'",
+      "subtitulo": null,
+      "descripcion": "El Centro de Cultura Contemporánea Cárcel Vieja de Murcia presenta Materia Interior, de Fundación Telefónica, exposición del artista internacional Jaume Plensa, que reúne una selección esencial de obras realizadas desde los años noventa hasta la actualidad. La muestra se articula como una aproximación rigurosa al universo conceptual de Plensa, uno de los escultores más influyentes del panorama contemporáneo. Su investigación constante sobre la condición humana se materializa en un lenguaje escultórico propio en el que confluyen cuerpo, palabra y espacio.Cabezas monumentales, figuras suspendidas y estructuras construidas a partir de alfabetos de distintas tradiciones conforman un conjunto que no se limita a representar, sino que propone una experiencia consciente al espectador. Lejos de cualquier planteamiento retrospectivo, Materia interior ofrece una lectura intensiva de los ejes que atraviesan la trayectoria del artista: la identidad, el silencio, la escucha y la dimensión interior del individuo. La exposición invita a detener el ritmo y a situarse en un espacio de percepción expandida, donde la obra activa una relación directa entre presencia, pensamiento y emoción. Guía de la exposición ) Nuevo espacio para albergar importantes exposiciones La arquitectura del Centro de Cultura Contemporánea Cárcel Vieja acompaña este recorrido desde una escala que potencia la intensidad de las piezas. La relación entre volumen, vacío y recorrido refuerza el diálogo entre obra y espectador, permitiendo que cada intervención se despliegue con una cadencia específica. Con Materia interior, la ciudad acoge una experiencia artística que invita a la contemplación y a la reflexión, consolidando su presencia en el mapa cultural a través de una exposición que dialoga con algunas de las preocupaciones esenciales de nuestro tiempo.",
+      "fecha_inicio": "2026-08-03",
+      "fecha_fin": "2027-01-17",
+      "fecha_texto": "2027-01-17",
+      "horario": "14:00",
+      "lugar": "La Cárcel Vieja - Centro de Cultura Contemporánea, Murcia",
+      "localidad": "Murcia",
+      "precio": null,
+      "enlace_entradas": null,
+      "enlace": "https://eventos.murcia.es/151487/detail/exposicion-jaume-plensa-materia-interior.html",
+      "fuente": "eventos.murcia.es",
+      "fecha_orden": "2026-12-03",
+      "categorias": [
+        "Exposiciones"
+      ]
+    },
+    {
+      "titulo": "Belén Monumental. Colección Nacimiento Tradicional Peña Martín",
+      "subtitulo": null,
+      "descripcion": "El belén realizado por Ángel Peña Martín rememora los nacimientos tradicionales, empleando para la construcción del paisaje materiales como el corcho, musgo y arena, en el que se disponen las diferentes construcciones que conforman la escenografía del pueblo de Belén. El nacimiento se puebla con figuras de la serie infantil del industrial belenista murciano Manuel Ortigas Méndez , pertenecientes a la Colección Nacimiento Tradicional Peña Martín. Estas figuras están inspiradas en los christmas del ilustrador Juan Ferrándiz Castells (1917-1997), que marcaron las Navidades españolas de los años 60-70 del siglo XX, convirtiéndose en un auténtico símbolo. NAVIDAD Y REYES MAGOS 2026-2027(https://eventos.murcia.es/getFiles/hash/ZyYmMxETYmljY3YTOiJDOlJTZ1ITY5Q2MMjYjVDOkZD:YWZaeUlNUHpYeVUvVnd0N1lHTjRhK0JXclpJZFZ1ZEhqMjZXY3dpOW02OS84TWYzaDdpNDB6cnFRbkhEUjIrYTl6NW92b1h5bXJGQitNMTJrRVNlS3h3TFg1UUFjSFUrb0hyeVhnMTV6SlMvL0lVZjJUZUIrMnhyazBoM0wxWndjNFBmTDhidFdTOTVENEdnclFnMC8wTFlsL245enFHTDF1VGZ4aExqT2ZQZCtQOHZwWWZXeHF2NFNhaGFOQzJ5VW5LWXZSVFdPVjRwaFc1RzhZVE8vYnowUVRDcWU0QUtjWDZLUkUvS2ZyMD0=) Belén Monumental Del 18 de noviembre de 2026 al 30 de octubre de 2027 Colección Nacimiento Tradicional Peña Martín Museo Casa del Belén. Puente Tocinos Calle Olivo, Nº2 (Esquina Calle Torre). 30008, Puente Tocinos (Murcia). (+34) 968 30 11 26 casadelbelen@ayto-murcia.es Horario de invierno, De martes a viernes: De 10 a 14 y de 17 a 20h Sábado de 10 a 14h Domingo, lunes y festivos cerrado",
+      "fecha_inicio": "2026-11-18",
+      "fecha_fin": "2027-10-30",
+      "fecha_texto": "2027-01-10, 2027-10-30",
+      "horario": "20:00",
+      "lugar": "La Casa del Belén, Puente Tocinos",
+      "localidad": "Murcia",
+      "precio": null,
+      "enlace_entradas": null,
+      "enlace": "https://eventos.murcia.es/162068/detail/belen-monumental-coleccion-nacimiento-tradicional-pena-martin.html",
+      "fuente": "eventos.murcia.es",
+      "fecha_orden": "2026-12-03",
+      "categorias": [
+        "Exposiciones",
+        "Navidad"
       ]
     },
     {
@@ -875,6 +860,44 @@
       ]
     },
     {
+      "titulo": "Videomapping 'El Gran Cuento de la Navidad'",
+      "subtitulo": "Inauguración de la Navidad en Murcia",
+      "descripcion": "Proyección de videomapping sobre la fachada del Ayuntamiento de Murcia y apertura del mercado navideño en la Glorieta.",
+      "fecha_inicio": "2026-12-04",
+      "fecha_fin": "2026-12-04",
+      "horario": null,
+      "lugar": "Ayuntamiento de Murcia, Murcia",
+      "localidad": "Murcia",
+      "precio": "Gratis",
+      "enlace": "https://navidadmurcia.es",
+      "enlace_entradas": null,
+      "fuente": "manual",
+      "categorias": [
+        "Fiestas",
+        "Navidad"
+      ],
+      "fecha_orden": "2026-12-04"
+    },
+    {
+      "titulo": "XLII Muestra de Artesanía de Navidad",
+      "subtitulo": "42.ª MUESTRA DE ARTESANÍA DE NAVIDAD",
+      "descripcion": "El Mercado de Navidad de Glorieta reúne 18 conciertos de talento joven en una programación musical para todos los públicos. La inauguración será este viernes a las 19:30 horas con la presentación del Cuento de Navidad y la actuación de Sobrezero. Inauguración. Gran espectáculo inaugural del videomapping. ‘Cuento de Navidad’ y concierto inaugural. Plaza Glorieta de España. 19.30h. Mercado de Navidad. NAVIDAD Y REYES MAGOS 2026-2027 Viernes 4 de diciembre XLII Muestra de Artesanía de Navidad en Murcia 2026. Hasta el 5 de enero. Más información en www.artesaniaregiondemurcia.es. Paseo Alfonso X El Sabio. 18h. Navilandia. Apertura. Hasta el 6 de enero. Día 5: Todas las atracciones a 2 €. Día 6 de enero ‘Día del niño’ todas las atracciones al 50 %. Recinto Ferial La Fica. 18 h. Encuentro de música tradicional del Campo de Murcia. Participan: Gea y Truyols, Sucina. Avileses, Los Martínez del Puerto, Lobosillo, Corvera, Baños y Mendigo, La Murta y Valladolises. Valladolises y Lo Jurado. Centro Municipal 19 h. Espectáculo y encendido del Monumental Árbol Navideño La Alberca. Plaza del Casino 19h. Teatro ‘Yo nací en un surco de judías’. Venta de entradas en taquilla. Teatro Bernal. 20 h. Gran encendido de la Navidad. Encuentro con los muñecos Disney y reparto de obsequios. Valladolises y Lo Jurado. 20h. Teatro “Algas. Una comedia de negros y blancos”. Venta de entradas: www.teatroromea.es y taquillas del teatro. Teatro Romea.",
+      "fecha_inicio": "2026-12-04",
+      "fecha_fin": "2027-01-05",
+      "fecha_texto": "2026-12-04, 2027-01-05",
+      "horario": "12:00",
+      "lugar": "Murcia",
+      "localidad": "Murcia",
+      "precio": "Gratuita para pasear por los puestos (los talleres o compras van aparte).",
+      "enlace_entradas": null,
+      "enlace": "https://eventos.murcia.es/163572/detail/xlii-muestra-de-artesania-de-navidad.html",
+      "fuente": "eventos.murcia.es",
+      "fecha_orden": "2026-12-04",
+      "categorias": [
+        "Fiestas"
+      ]
+    },
+    {
       "titulo": "Visita didáctica al entorno Palacio de ibn Mardanis con degustación andalusí.",
       "subtitulo": null,
       "descripcion": "Un paseo por la historia y los sabores de la Murcia andalusí El proyecto estratégico “Las Fortalezas del Rey Lobo” continúa su programación cultural con una propuesta que une patrimonio, historia y gastronomía en uno de los espacios más singulares de la Murcia andalusí. Los participantes podrán disfrutar de una visita didáctica por el entorno del Palacio de ibn Mardanis , acompañados por un intérprete de patrimonio que les explicará la historia del monumento, las recientes intervenciones arqueológicas y el papel de este espacio como residencia palaciega y lugar de recreo de la corte del Rey Lobo. Durante el recorrido se abordarán aspectos relacionados con la vida cotidiana en la Murcia del siglo XII, el ambiente cultural de la corte mardanisí, las antiguas rutas de comunicación y la importancia de la gastronomía y el ocio en las almunias reales andalusíes. La experiencia finalizará en el Centro de Visitantes de Monteagudo, donde los asistentes disfrutarán de una pequeña degustación inspirada en la gastronomía andalusí, compuesta por una elaboración salada, una dulce y té moruno o limonada natural, en un espacio ambientado con iluminación y música andalusí. Desarrollo * Recepción del grupo en el punto de encuentro y presentación de la actividad. * Paseo interpretativo hasta el Palacio de ibn Mardanis. * Visita didáctica por el entorno del monumento. * Paseo interpretativo hasta el Centro de Visitantes de Monteagudo. * Degustación andalusí ambientada en el patio del Centro de Visitantes. Detalles del evento * Horario: De 11:00 a 13:00 horas * Actividad gratuita con inscripción previa en esta web Proyecto estratégico \"Las Fortalezas del Rey Lobo\" El ciclo de visitas con degustación es una iniciativa promovida por el Ayuntamiento de Murcia dentro del proyecto estratégico \"Las Fortalezas del Rey Lobo\", que tiene como objetivo la recuperación del patrimonio histórico y cultural del municipio de Murcia.",
@@ -911,25 +934,6 @@
       "fecha_orden": "2026-12-05",
       "categorias": [
         "Visitas"
-      ]
-    },
-    {
-      "titulo": "Talleres creativos en Centro Comercial Thader",
-      "subtitulo": null,
-      "descripcion": "La programación de Navidad 2026-2027 ofrece más de 350 actividades y vuelve a transformar las calles, plazas y jardines del municipio en espacios de encuentro y convivencia para vecinos y visitantes. Sábado 5 de diciembre: 17 a 19.30 h. Talleres creativos. Hasta el 8 de diciembre. Centro Comercial Thader. NAVIDAD Y REYES MAGOS 2026-2027 OTRAS ACTIVIDADES. Sábado 5 de diciembre 9.30 a 13.30h. Bibliotecas Sábados Corresponsables. Espacios de juego y actividades educativas. De 3 a 12 años. Bibliotecas de Santiago el Mayor y El Carmen. 10 h. Bienvenida a la Navidad. Degustación de productos típicos y reparto de flores de pascua. Venta de los Pinos. Centro Municipal. 12.45 h. Actuación La Pandilla de Drilo. Glorieta de España. Mercadillo de Navidad 17 a 20 h. Ludoteca Sábados Corresponsables: Educación audiovisual y corresponsabilidad en los cuidados. De 9 a 16 años. Espacio Joven El Palmar. 18 h. Obra ‘Só’ de la Cía Xampatito Pato. Duración: 50 min. Público familiar. Información: www.pupaclown.org. Centro Escénico Pupaclown. 19 h. Navilandia. Actuación. Mickey. Recinto Ferial La Fica. 19 h. Espectáculo piromusical con la actuación de ASSIDO. Ágape para los asistentes (20h) Elección de la Corte de Honor Juvenil e Infantil 2027 (22h). Valladolises y Lo Jurado. 20h. Música. ‘Yo soy Eliseo’ Orfeón Arte y Lírica de Callosa de Segura. Venta de entradas en taquilla. Auditorio Algezares. 21h. Inauguración del Belén. Alquerías. 22h. Concierto de El Raspa. Acceso libre. Glorieta de España. Escenario Talento Joven.",
-      "fecha_inicio": "2026-12-05",
-      "fecha_fin": "2026-12-08",
-      "fecha_texto": "2026-12-05 · 2026-12-08",
-      "horario": "17:00",
-      "lugar": "Centro Comercial Thader, Murcia",
-      "localidad": "Murcia",
-      "precio": "Gratuito",
-      "enlace_entradas": null,
-      "enlace": "https://eventos.murcia.es/163956/detail/talleres-creativos-en-centro-comercial-thader.html",
-      "fuente": "eventos.murcia.es",
-      "fecha_orden": "2026-12-05",
-      "categorias": [
-        "Talleres"
       ]
     },
     {
@@ -1002,25 +1006,6 @@
       "precio": null,
       "enlace_entradas": null,
       "enlace": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53640-DETALLE_EVENTO",
-      "fuente": "filmotecamurcia.carm.es",
-      "fecha_orden": "2026-12-05",
-      "categorias": [
-        "Cine"
-      ]
-    },
-    {
-      "titulo": "AKIRA - Buzón de sugerencias",
-      "subtitulo": null,
-      "descripcion": null,
-      "fecha_inicio": "2026-12-05",
-      "fecha_fin": "2026-12-06",
-      "fecha_texto": "2026-12-05 · 2026-12-06",
-      "horario": "19:45; 21:30",
-      "lugar": "Filmoteca Regional, Murcia",
-      "localidad": "Murcia",
-      "precio": null,
-      "enlace_entradas": null,
-      "enlace": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53641-DETALLE_EVENTO",
       "fuente": "filmotecamurcia.carm.es",
       "fecha_orden": "2026-12-05",
       "categorias": [
@@ -1124,6 +1109,44 @@
       ]
     },
     {
+      "titulo": "AKIRA - Buzón de sugerencias",
+      "subtitulo": null,
+      "descripcion": null,
+      "fecha_inicio": "2026-12-05",
+      "fecha_fin": "2026-12-06",
+      "fecha_texto": "2026-12-05 · 2026-12-06",
+      "horario": "19:45; 21:30",
+      "lugar": "Filmoteca Regional, Murcia",
+      "localidad": "Murcia",
+      "precio": null,
+      "enlace_entradas": null,
+      "enlace": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53641-DETALLE_EVENTO",
+      "fuente": "filmotecamurcia.carm.es",
+      "fecha_orden": "2026-12-05",
+      "categorias": [
+        "Cine"
+      ]
+    },
+    {
+      "titulo": "Talleres creativos en Centro Comercial Thader",
+      "subtitulo": null,
+      "descripcion": "La programación de Navidad 2026-2027 ofrece más de 350 actividades y vuelve a transformar las calles, plazas y jardines del municipio en espacios de encuentro y convivencia para vecinos y visitantes. Sábado 5 de diciembre: 17 a 19.30 h. Talleres creativos. Hasta el 8 de diciembre. Centro Comercial Thader. NAVIDAD Y REYES MAGOS 2026-2027 OTRAS ACTIVIDADES. Sábado 5 de diciembre 9.30 a 13.30h. Bibliotecas Sábados Corresponsables. Espacios de juego y actividades educativas. De 3 a 12 años. Bibliotecas de Santiago el Mayor y El Carmen. 10 h. Bienvenida a la Navidad. Degustación de productos típicos y reparto de flores de pascua. Venta de los Pinos. Centro Municipal. 12.45 h. Actuación La Pandilla de Drilo. Glorieta de España. Mercadillo de Navidad 17 a 20 h. Ludoteca Sábados Corresponsables: Educación audiovisual y corresponsabilidad en los cuidados. De 9 a 16 años. Espacio Joven El Palmar. 18 h. Obra ‘Só’ de la Cía Xampatito Pato. Duración: 50 min. Público familiar. Información: www.pupaclown.org. Centro Escénico Pupaclown. 19 h. Navilandia. Actuación. Mickey. Recinto Ferial La Fica. 19 h. Espectáculo piromusical con la actuación de ASSIDO. Ágape para los asistentes (20h) Elección de la Corte de Honor Juvenil e Infantil 2027 (22h). Valladolises y Lo Jurado. 20h. Música. ‘Yo soy Eliseo’ Orfeón Arte y Lírica de Callosa de Segura. Venta de entradas en taquilla. Auditorio Algezares. 21h. Inauguración del Belén. Alquerías. 22h. Concierto de El Raspa. Acceso libre. Glorieta de España. Escenario Talento Joven.",
+      "fecha_inicio": "2026-12-05",
+      "fecha_fin": "2026-12-08",
+      "fecha_texto": "2026-12-05 · 2026-12-08",
+      "horario": "17:00",
+      "lugar": "Centro Comercial Thader, Murcia",
+      "localidad": "Murcia",
+      "precio": "Gratuito",
+      "enlace_entradas": null,
+      "enlace": "https://eventos.murcia.es/163956/detail/talleres-creativos-en-centro-comercial-thader.html",
+      "fuente": "eventos.murcia.es",
+      "fecha_orden": "2026-12-05",
+      "categorias": [
+        "Talleres"
+      ]
+    },
+    {
       "titulo": "Visita 'Gymkana cultural navideña'",
       "subtitulo": null,
       "descripcion": "Recorrido participativo por el centro histórico que permitirá descubrir la historia, el patrimonio, las leyendas y las tradiciones navideñas de la ciudad. Duración aproximada 2h. Inscripciones: turismodemurcia@aldabacongresos.com 11 h. Visita ‘Gymkana cultural navideña’. NAVIDAD Y REYES MAGOS 2026-2027 Domingo 6 de diciembre 11 a 14 y 17 a 20 h. Gran Árbol de Navidad. Talleres en familia y Ludoteca baby (2 a 6 años). Plaza Circular. 12 h. Concierto “Al son que la repetía”. Cantos tradicionales de Navidad. Museo de la Ciudad. Patio del museo. 12 h. Acordes de Navidad. Concierto de la Asociación Musical de El Palmar. Plaza Apóstoles. 13 h. Gran Árbol de Navidad. Espectáculo ‘Magia en el árbol’. Plaza Circular. 17 h. Bienvenida a la Navidad. Talleres navideños y encendido del Árbol de Navidad. Santa Cruz. Plaza de la Iglesia. 19 h. Inauguración del Gran Árbol de Navidad. Encendido especial. Show piromusical. Plaza Circular. 19 h. Navilandia. Actuación. Pasacalles con duendes y zancudos. Recinto Ferial La Fica. 20 h. Concierto de Airin Wav. Acceso libre. Glorieta de España. Escenario Talento Joven. 20.15 h. Gran Árbol de Navidad. Teatro de títeres: “Elisa y la noche sin estrellas”. Plaza Circular.",
@@ -1140,6 +1163,7 @@
       "fecha_orden": "2026-12-06",
       "categorias": [
         "Circo y magia",
+        "Navidad",
         "Música"
       ]
     },
@@ -1178,7 +1202,8 @@
       "fuente": "eventos.murcia.es",
       "fecha_orden": "2026-12-06",
       "categorias": [
-        "Música"
+        "Música",
+        "Navidad"
       ]
     },
     {
@@ -1216,7 +1241,8 @@
       "fuente": "eventos.murcia.es",
       "fecha_orden": "2026-12-06",
       "categorias": [
-        "Música"
+        "Música",
+        "Navidad"
       ]
     },
     {
@@ -1254,7 +1280,8 @@
       "fuente": "eventos.murcia.es",
       "fecha_orden": "2026-12-06",
       "categorias": [
-        "Música"
+        "Música",
+        "Navidad"
       ]
     },
     {
@@ -1296,6 +1323,26 @@
       ]
     },
     {
+      "titulo": "Concierto 'Navidad flamenca' de Maribel Castillo",
+      "subtitulo": null,
+      "descripcion": "La programación de Navidad 2026-2027 ofrece más de 350 actividades y vuelve a transformar las calles, plazas y jardines del municipio en espacios de encuentro y convivencia para vecinos y visitantes. 20.15h. Gran Árbol de Navidad. Concierto ‘Navidad flamenca’ de Maribel Castillo. Plaza Circular. NAVIDAD Y REYES MAGOS 2026-2027 Lunes 7 de diciembre Gran Árbol de Navidad. Talleres en familia y Ludoteca baby (2 a 6 años). De 11 a 14h y 17 a 20h. Plaza Circular. 13h. Gran Árbol de Navidad. Cuentacuentos: ‘Historias junto a la lumbre’. Plaza Circular. 18h. Inauguración del Belén Municipal. Palacio Episcopal. Realizado por la Peña Sociocultural La Pava. Con la actuación de la Coral Discantus. Hasta el 6 de enero.",
+      "fecha_inicio": "2026-12-07",
+      "fecha_fin": "2026-12-07",
+      "fecha_texto": "2026-12-07",
+      "horario": "20:15",
+      "lugar": "Plaza Circular, Murcia",
+      "localidad": "Murcia",
+      "precio": null,
+      "enlace_entradas": null,
+      "enlace": "https://eventos.murcia.es/164104/detail/concierto-navidad-flamenca-de-maribel-castillo.html",
+      "fuente": "eventos.murcia.es",
+      "fecha_orden": "2026-12-07",
+      "categorias": [
+        "Música",
+        "Navidad"
+      ]
+    },
+    {
       "titulo": "Inauguración del Belén Municipal",
       "subtitulo": null,
       "descripcion": "La programación de Navidad 2026-2027 ofrece más de 350 actividades y vuelve a transformar las calles, plazas y jardines del municipio en espacios de encuentro y convivencia para vecinos y visitantes. 20.30h. Actuación de la Coral CSM de Cabezo de Torres y de la Coral CSM Santa Eulalia, San Juan, San Lorenzo, Universidad. Belén Municipal. Palacio Episcopal. NAVIDAD Y REYES MAGOS 2026-2027 Martes 15 de diciembre 17 a 20h. Gran Árbol de Navidad. Talleres en familia y Ludoteca baby (2 a 6 años). Plaza Circular. 18h Fiesta de Navidad, exposición de talleres. Espacio Joven El Palmar. 18.30h. Gran Árbol de Navidad. Concierto Coro de Villa Pilar ‘Villancicos con Estrella’. Plaza Circular. 19h. Jornadas de Guitarra. Homenaje al maestro Manuel Díaz Cano. Mesa redonda. Conciertos de Tno Clemente, Salvador Martínez y alumnos del Conservatorio Superior de Música de Murcia Manuel Massotti Littel. Museo Ramón Gaya. 20 h La Peña La Zaranda canta a la Navidad Centro de Mayores de San Andrés. Distrito Norte 20.15h. Gran Árbol de Navidad. Concierto del Coro de Castañuelas de Murcia: ‘Repiques bajo el Árbol’ Plaza Circular.",
@@ -1312,25 +1359,7 @@
       "fecha_orden": "2026-12-07",
       "categorias": [
         "Circo y magia",
-        "Música"
-      ]
-    },
-    {
-      "titulo": "Concierto 'Navidad flamenca' de Maribel Castillo",
-      "subtitulo": null,
-      "descripcion": "La programación de Navidad 2026-2027 ofrece más de 350 actividades y vuelve a transformar las calles, plazas y jardines del municipio en espacios de encuentro y convivencia para vecinos y visitantes. 20.15h. Gran Árbol de Navidad. Concierto ‘Navidad flamenca’ de Maribel Castillo. Plaza Circular. NAVIDAD Y REYES MAGOS 2026-2027 Lunes 7 de diciembre Gran Árbol de Navidad. Talleres en familia y Ludoteca baby (2 a 6 años). De 11 a 14h y 17 a 20h. Plaza Circular. 13h. Gran Árbol de Navidad. Cuentacuentos: ‘Historias junto a la lumbre’. Plaza Circular. 18h. Inauguración del Belén Municipal. Palacio Episcopal. Realizado por la Peña Sociocultural La Pava. Con la actuación de la Coral Discantus. Hasta el 6 de enero.",
-      "fecha_inicio": "2026-12-07",
-      "fecha_fin": "2026-12-07",
-      "fecha_texto": "2026-12-07",
-      "horario": "20:15",
-      "lugar": "Plaza Circular, Murcia",
-      "localidad": "Murcia",
-      "precio": null,
-      "enlace_entradas": null,
-      "enlace": "https://eventos.murcia.es/164104/detail/concierto-navidad-flamenca-de-maribel-castillo.html",
-      "fuente": "eventos.murcia.es",
-      "fecha_orden": "2026-12-07",
-      "categorias": [
+        "Navidad",
         "Música"
       ]
     },
@@ -1389,6 +1418,7 @@
       "fecha_orden": "2026-12-08",
       "categorias": [
         "Talleres",
+        "Navidad",
         "Infantil"
       ]
     },
@@ -1427,7 +1457,8 @@
       "fuente": "eventos.murcia.es",
       "fecha_orden": "2026-12-08",
       "categorias": [
-        "Visitas"
+        "Visitas",
+        "Navidad"
       ]
     },
     {
@@ -1446,7 +1477,8 @@
       "fuente": "auditoriomurcia.org",
       "fecha_orden": "2026-12-08",
       "categorias": [
-        "Música"
+        "Música",
+        "Navidad"
       ]
     },
     {
@@ -1485,7 +1517,8 @@
       "fuente": "eventos.murcia.es",
       "fecha_orden": "2026-12-09",
       "categorias": [
-        "Circo y magia"
+        "Circo y magia",
+        "Navidad"
       ]
     },
     {
@@ -1504,27 +1537,8 @@
       "fuente": "eventos.murcia.es",
       "fecha_orden": "2026-12-09",
       "categorias": [
-        "Circo y magia"
-      ]
-    },
-    {
-      "titulo": "Ciclo de conferencias 'La vida nueva: una revisión histórico artística de la infancia'",
-      "subtitulo": null,
-      "descripcion": "El Museo de la Ciudad completa el círculo temático con el que cierra el año con un ciclo de conferencias que lleva por título 'La vida nueva: una revisión histórico artística de la infancia'. Durante dos jornadas, cuatro ponentes nos hablarán sobre la infancia desde diferentes puntos de vista. MUSEO DE LA CIUDAD Ciclo de Conferencias: Días 9 y 10 de diciembre. La vida nueva: una revisión histórico artística de la infancia. Miércoles 9 diciembre 18:30 h. Pasión, Natura, Libertad. Los nombres prohibidos. Gloria Nicolás Melgar. 19:30 h. 90 años de inicio de la Guerra Civil española: la mirada infantil. Magdalena Garrido Caballero. Jueves 10 diciembre 18:30 h. Los niños invisibles de la Prehistoria: una historia que también fue suya. María Haber Uriarte. 19:30 h. Infancia y vulnerabilidad en época Antigua. Helena Jiménez Vialás.",
-      "fecha_inicio": "2026-12-09",
-      "fecha_fin": "2026-12-10",
-      "fecha_texto": "2026-12-09 · 2026-12-10",
-      "horario": "18:30",
-      "lugar": "Museo de la Ciudad, Murcia",
-      "localidad": "Murcia",
-      "precio": null,
-      "enlace_entradas": null,
-      "enlace": "https://eventos.murcia.es/163323/detail/ciclo-de-conferencias-la-vida-nueva-una-revision-historico-artistica-de-la-infancia.html",
-      "fuente": "eventos.murcia.es",
-      "fecha_orden": "2026-12-09",
-      "categorias": [
-        "Literatura",
-        "Conferencias"
+        "Circo y magia",
+        "Navidad"
       ]
     },
     {
@@ -1563,6 +1577,26 @@
       "fecha_orden": "2026-12-09",
       "categorias": [
         "Música"
+      ]
+    },
+    {
+      "titulo": "Ciclo de conferencias 'La vida nueva: una revisión histórico artística de la infancia'",
+      "subtitulo": null,
+      "descripcion": "El Museo de la Ciudad completa el círculo temático con el que cierra el año con un ciclo de conferencias que lleva por título 'La vida nueva: una revisión histórico artística de la infancia'. Durante dos jornadas, cuatro ponentes nos hablarán sobre la infancia desde diferentes puntos de vista. MUSEO DE LA CIUDAD Ciclo de Conferencias: Días 9 y 10 de diciembre. La vida nueva: una revisión histórico artística de la infancia. Miércoles 9 diciembre 18:30 h. Pasión, Natura, Libertad. Los nombres prohibidos. Gloria Nicolás Melgar. 19:30 h. 90 años de inicio de la Guerra Civil española: la mirada infantil. Magdalena Garrido Caballero. Jueves 10 diciembre 18:30 h. Los niños invisibles de la Prehistoria: una historia que también fue suya. María Haber Uriarte. 19:30 h. Infancia y vulnerabilidad en época Antigua. Helena Jiménez Vialás.",
+      "fecha_inicio": "2026-12-09",
+      "fecha_fin": "2026-12-10",
+      "fecha_texto": "2026-12-09 · 2026-12-10",
+      "horario": "18:30",
+      "lugar": "Museo de la Ciudad, Murcia",
+      "localidad": "Murcia",
+      "precio": null,
+      "enlace_entradas": null,
+      "enlace": "https://eventos.murcia.es/163323/detail/ciclo-de-conferencias-la-vida-nueva-una-revision-historico-artistica-de-la-infancia.html",
+      "fuente": "eventos.murcia.es",
+      "fecha_orden": "2026-12-09",
+      "categorias": [
+        "Literatura",
+        "Conferencias"
       ]
     },
     {
@@ -1678,7 +1712,8 @@
       "fuente": "compralaentrada.com",
       "fecha_orden": "2026-12-11",
       "categorias": [
-        "Música"
+        "Música",
+        "Navidad"
       ]
     },
     {
@@ -1797,6 +1832,7 @@
       "fecha_orden": "2026-12-11",
       "categorias": [
         "Circo y magia",
+        "Navidad",
         "Música"
       ]
     },
@@ -2065,27 +2101,9 @@
       "fuente": "eventos.murcia.es",
       "fecha_orden": "2026-12-12",
       "categorias": [
-        "Circo y magia",
-        "Música"
-      ]
-    },
-    {
-      "titulo": "Camino a la Meca",
-      "subtitulo": "Athol Fugard",
-      "descripcion": "\"Una de las principales razones que encuentro para sumarme a un proyecto es saber, o intuir, que será la oportunidad de conocer y compartir experiencias con personas que me conmuevan para siempre. Fui muy afortunado en mi vida en contar con el cariño y la complicidad de artistas inmensos. Fuentes de inspiración. Me enamoré de Lola Herrera encuentro tras encuentro. Fascinado con su carisma. conmovido por su lucidez, alucinado por su curiosidad y su deseo. Se trataba entonces de encontrar un material que estuviera a la altura de semejante mujer, que representara de alguna manera todo aquello de lo que ella deseaba hablar. Y yo con ella. \"El camino a La Meca\", de Athol Fugard, se inspira en una mujer real, Helen Martins, que se rebeló contra todos los estamentos de su época. Un ser que persigue el deseo, la luz de la inspiración que no corresponde a ninguna edad ni a ninguna generación. Alguien que prefiere las preguntas a las certezas, que valora su libertad y su autonomía enfrentando a su tiempo y al mundo que la rodea. Al leerla escuche la voz de Lola latiendo en cada texto. Sin trascendencias flota en el aire las ganas de vivir con libertad y de hacerlo intensamente. Deseábamos conformar un elenco con el que el viaje fuera enriquecedor y placentero, porque todos sentimos que esta será una experiencia del todo transformadora. Honrado y entusiasmado por este nuevo proyecto que creo que va a quedar en la mente y en los corazones de los que lo hacemos y en cada uno de los espectadores que nos acompañen\". Claudio Tolcachir CAMINO A LA MECA. Athol Fugard Dirección: Claudio Tolcachir Compañía: Pentación Espectáculos Reparto: Lola Herrera, Natalia Dicenta, Carlos Olalla Horarios y precios Sábado 12 de diciembre de 2026 - 20 h. Domingo 13 de diciembre de 2026 - 19 h.",
-      "fecha_inicio": "2026-12-12",
-      "fecha_fin": "2026-12-13",
-      "fecha_texto": "2026-12-12 · 2026-12-13",
-      "horario": "19:00; 20:00",
-      "lugar": "Teatro Romea, Murcia",
-      "localidad": "Murcia",
-      "precio": "18/20/25 €",
-      "enlace_entradas": "https://www.teatroromea.es/Evento.aspx?frmid=1754",
-      "enlace": "https://www.teatroromea.es/Evento.aspx?frmid=1754",
-      "fuente": "teatroromea.es",
-      "fecha_orden": "2026-12-12",
-      "categorias": [
-        "Teatro"
+        "Fiestas",
+        "Infantil",
+        "Navidad"
       ]
     },
     {
@@ -2222,6 +2240,25 @@
       ]
     },
     {
+      "titulo": "Camino a la Meca",
+      "subtitulo": "Athol Fugard",
+      "descripcion": "\"Una de las principales razones que encuentro para sumarme a un proyecto es saber, o intuir, que será la oportunidad de conocer y compartir experiencias con personas que me conmuevan para siempre. Fui muy afortunado en mi vida en contar con el cariño y la complicidad de artistas inmensos. Fuentes de inspiración. Me enamoré de Lola Herrera encuentro tras encuentro. Fascinado con su carisma. conmovido por su lucidez, alucinado por su curiosidad y su deseo. Se trataba entonces de encontrar un material que estuviera a la altura de semejante mujer, que representara de alguna manera todo aquello de lo que ella deseaba hablar. Y yo con ella. \"El camino a La Meca\", de Athol Fugard, se inspira en una mujer real, Helen Martins, que se rebeló contra todos los estamentos de su época. Un ser que persigue el deseo, la luz de la inspiración que no corresponde a ninguna edad ni a ninguna generación. Alguien que prefiere las preguntas a las certezas, que valora su libertad y su autonomía enfrentando a su tiempo y al mundo que la rodea. Al leerla escuche la voz de Lola latiendo en cada texto. Sin trascendencias flota en el aire las ganas de vivir con libertad y de hacerlo intensamente. Deseábamos conformar un elenco con el que el viaje fuera enriquecedor y placentero, porque todos sentimos que esta será una experiencia del todo transformadora. Honrado y entusiasmado por este nuevo proyecto que creo que va a quedar en la mente y en los corazones de los que lo hacemos y en cada uno de los espectadores que nos acompañen\". Claudio Tolcachir CAMINO A LA MECA. Athol Fugard Dirección: Claudio Tolcachir Compañía: Pentación Espectáculos Reparto: Lola Herrera, Natalia Dicenta, Carlos Olalla Horarios y precios Sábado 12 de diciembre de 2026 - 20 h. Domingo 13 de diciembre de 2026 - 19 h.",
+      "fecha_inicio": "2026-12-12",
+      "fecha_fin": "2026-12-13",
+      "fecha_texto": "2026-12-12 · 2026-12-13",
+      "horario": "19:00; 20:00",
+      "lugar": "Teatro Romea, Murcia",
+      "localidad": "Murcia",
+      "precio": "18/20/25 €",
+      "enlace_entradas": "https://www.teatroromea.es/Evento.aspx?frmid=1754",
+      "enlace": "https://www.teatroromea.es/Evento.aspx?frmid=1754",
+      "fuente": "teatroromea.es",
+      "fecha_orden": "2026-12-12",
+      "categorias": [
+        "Teatro"
+      ]
+    },
+    {
       "titulo": "Belén viviente y mercadillo artesanal de Navidad",
       "subtitulo": null,
       "descripcion": "La programación de Navidad 2026-2027 ofrece más de 350 actividades y vuelve a transformar las calles, plazas y jardines del municipio en espacios de encuentro y convivencia para vecinos y visitantes. 12 a 20 h Belén viviente y mercadillo artesanal de Navidad. Actuación de la rondalla de La Rueda en el Portal de Belén . llegada y adoración de los Reyes Magos (17h). Rueda de la Ñora. NAVIDAD Y REYES MAGOS 2026-2027(https://eventos.murcia.es/getFiles/hash/ZyYmMxETYmljY3YTOiJDOlJTZ1ITY5Q2MMjYjVDOkZD:YWZaeUlNUHpYeVUvVnd0N1lHTjRhK0JXclpJZFZ1ZEhqMjZXY3dpOW02OS84TWYzaDdpNDB6cnFRbkhEUjIrYTl6NW92b1h5bXJGQitNMTJrRVNlS3h3TFg1UUFjSFUrb0hyeVhnMTV6SlMvL0lVZjJUZUIrMnhyazBoM0wxWndjNFBmTDhidFdTOTVENEdnclFnMC8wTFlsL245enFHTDF1VGZ4aExqT2ZQZCtQOHZwWWZXeHF2NFNhaGFOQzJ5VW5LWXZSVFdPVjRwaFc1RzhZVE8vYnowUVRDcWU0QUtjWDZLUkUvS2ZyMD0=) Domingo 13 de diciembre 6 h Despierta de los Auroros de Santa Cruz por las calles de la pedanía y posterior misa de aguilando (9 h) en la Ermita Vieja Santa Cruz. Todo el día Convivencia navideña flamenca. Comida y gran zambombada Valladolises. Y Lo Jurado 10 h V Carrera Popular “Siente la Huerta”. Marcha senderista (10 h), carrera (11.15 h), carreras infantiles (12.15). Inscripciones en: www.babelsport.com(https://www.babelsport.com/). Santa Cruz 11 h Reparto de Flores de Pascua La Alberca. Alcaldía 11 a 14 y 17 a 20h. Gran Árbol de Navidad. Talleres en familia y Ludoteca baby (2 a 6 años). Plaza Circular. 12h. Inauguración del Belén de la Federación de Peñas. Abierto de lunes a viernes de 17 a 20.30h, cerrado 24, 25 y 31 de diciembre. Hasta el día 30 de diciembre. Avenida Primero de Mayo. Federación de Peñas Huertanas. 12.30 h Actuación de la Academia de Baile Lucía Muñoz Alquerías 12h. Acordes de Navidad. Concierto de la Agrupación Musical de Beniaján. Plaza Apóstoles. 12.45h. Actuación La Pandilla de Drilo. Acceso libre. Glorieta de España. Mercadillo de Navidad 13h. Gran Árbol de Navidad. Espectáculo Coreo Dance Navideña. Plaza Circular. 19h.",
@@ -2237,7 +2274,8 @@
       "fuente": "eventos.murcia.es",
       "fecha_orden": "2026-12-13",
       "categorias": [
-        "Visitas"
+        "Visitas",
+        "Navidad"
       ]
     },
     {
@@ -2391,7 +2429,8 @@
       "fuente": "eventos.murcia.es",
       "fecha_orden": "2026-12-16",
       "categorias": [
-        "Talleres"
+        "Talleres",
+        "Navidad"
       ]
     },
     {
@@ -2513,26 +2552,6 @@
       ]
     },
     {
-      "titulo": "El Cascanueces",
-      "subtitulo": "BALLET DE BARCELONA",
-      "descripcion": "Cuando en la noche de Reyes el reloj marca la medianoche, el tío Drossmeyer llega a casa de Clara y Eloi, haciendo entrega de un peculiar Cascanueces a la joven. Una vez dormida, la valiente y atrevida Clara, lucha con ratones traviesos y se adentra junto a su Cascanueces en un precioso viaje. Cruzan una tormenta de invierno hasta llegar al Mundo de los Dulces, un maravilloso universo lleno de magia y fantasía. Los dulces provenientes de distintas culturas reciben a Clara y su Cascanueces con danzas variadas: el Chocolate español, el Té de China, el Café de Arabia, el Mazapán francés y los Bastones de Menta rusos. Un viaje de sueños donde clara descubrirá su fuerza interior. No habrá ningún príncipe que la salve porque fuerte, decidida y valiente como es, acabará ella misma con el malvado rey de los ratones. \"El Cascanueces\" del Ballet de Barcelona es una gran producción con un argumento innovador que cuestiona los estereotipos que han marcado y marcan nuestra sociedad actual. EL CASCANUECES BALLET DE BARCELONA TEATRO CIRCO MURCIA 19 DIC 2026. 17:00 y 20:00h. Precio: 15/22/25€ COMPRAR ENTRADAS FICHA TÉCNICO-ARTÍSTICA Director artístico: Chase Johnsey Directora asociada: Carolina Masjuan Coreografía: Anna Ishii, Chase Johnsey, Marta Bustamante, Jordi Rubio Música: P.I. Tchaikovsky Director técnico y diseño de iluminación: Sergio Gracia Regiduría: Bayron San Diseño gráfico y animación: Martín Elena Vestuario: Chase Johnsey, Anna Ishii, Davedans Asesoramiento mágico: Mag Lari, Mago Marín",
-      "fecha_inicio": "2026-12-18",
-      "fecha_fin": "2026-12-20",
-      "fecha_texto": "2026-12-18 · 2026-12-19 · 2026-12-20",
-      "horario": "12:00; 17:00; 20:00",
-      "lugar": "Teatro Circo, Murcia",
-      "localidad": "Murcia",
-      "precio": "15/22/25€",
-      "enlace_entradas": "https://www.compralaentrada.com/event/el-cascanueces-murcia-2026",
-      "enlace": "https://www.teatrocircomurcia.es/programacion/categoria/0/filtro/0/li/0/evento/2095",
-      "fuente": "teatrocircomurcia.es",
-      "fecha_orden": "2026-12-18",
-      "categorias": [
-        "Danza",
-        "Música"
-      ]
-    },
-    {
       "titulo": "\"Cuento de Navidad\"",
       "subtitulo": "Teatro: Keko Teatro",
       "descripcion": null,
@@ -2548,7 +2567,8 @@
       "fuente": "murciocio.es",
       "fecha_orden": "2026-12-18",
       "categorias": [
-        "Infantil"
+        "Infantil",
+        "Navidad"
       ]
     },
     {
@@ -2568,6 +2588,7 @@
       "fecha_orden": "2026-12-18",
       "categorias": [
         "Circo y magia",
+        "Navidad",
         "Música"
       ]
     },
@@ -2606,7 +2627,8 @@
       "fuente": "eventos.murcia.es",
       "fecha_orden": "2026-12-18",
       "categorias": [
-        "Música"
+        "Música",
+        "Navidad"
       ]
     },
     {
@@ -2625,7 +2647,8 @@
       "fuente": "eventos.murcia.es",
       "fecha_orden": "2026-12-18",
       "categorias": [
-        "Música"
+        "Música",
+        "Navidad"
       ]
     },
     {
@@ -2763,23 +2786,24 @@
       ]
     },
     {
-      "titulo": "\"Los Tres Cerditos\"",
-      "subtitulo": "Teatro familiar: la cía. Pupaclown",
-      "descripcion": null,
-      "fecha_inicio": "2026-12-19",
-      "fecha_fin": "2026-12-23",
-      "fecha_texto": "2026-12-19 · 2026-12-20 · 2026-12-23",
-      "horario": "12:00; 17:30",
-      "lugar": "Pupaclown, Murcia",
+      "titulo": "El Cascanueces",
+      "subtitulo": "BALLET DE BARCELONA",
+      "descripcion": "Cuando en la noche de Reyes el reloj marca la medianoche, el tío Drossmeyer llega a casa de Clara y Eloi, haciendo entrega de un peculiar Cascanueces a la joven. Una vez dormida, la valiente y atrevida Clara, lucha con ratones traviesos y se adentra junto a su Cascanueces en un precioso viaje. Cruzan una tormenta de invierno hasta llegar al Mundo de los Dulces, un maravilloso universo lleno de magia y fantasía. Los dulces provenientes de distintas culturas reciben a Clara y su Cascanueces con danzas variadas: el Chocolate español, el Té de China, el Café de Arabia, el Mazapán francés y los Bastones de Menta rusos. Un viaje de sueños donde clara descubrirá su fuerza interior. No habrá ningún príncipe que la salve porque fuerte, decidida y valiente como es, acabará ella misma con el malvado rey de los ratones. \"El Cascanueces\" del Ballet de Barcelona es una gran producción con un argumento innovador que cuestiona los estereotipos que han marcado y marcan nuestra sociedad actual. EL CASCANUECES BALLET DE BARCELONA TEATRO CIRCO MURCIA 19 DIC 2026. 17:00 y 20:00h. Precio: 15/22/25€ COMPRAR ENTRADAS FICHA TÉCNICO-ARTÍSTICA Director artístico: Chase Johnsey Directora asociada: Carolina Masjuan Coreografía: Anna Ishii, Chase Johnsey, Marta Bustamante, Jordi Rubio Música: P.I. Tchaikovsky Director técnico y diseño de iluminación: Sergio Gracia Regiduría: Bayron San Diseño gráfico y animación: Martín Elena Vestuario: Chase Johnsey, Anna Ishii, Davedans Asesoramiento mágico: Mag Lari, Mago Marín",
+      "fecha_inicio": "2026-12-18",
+      "fecha_fin": "2026-12-20",
+      "fecha_texto": "2026-12-18 · 2026-12-19 · 2026-12-20",
+      "horario": "12:00; 17:00; 20:00",
+      "lugar": "Teatro Circo, Murcia",
       "localidad": "Murcia",
-      "precio": "9€",
-      "enlace_entradas": "https://pupaclown.org/programacion/espectaculos/los-tres-cerditos-103/629",
-      "enlace": "https://www.murciocio.es/content/sabado-19-de-diciembre-0#los-tres-cerditos-centro-escenico-pupaclown-murcia-17-30",
-      "fuente": "murciocio.es",
-      "fecha_orden": "2026-12-19",
+      "precio": "15/22/25€",
+      "enlace_entradas": "https://www.compralaentrada.com/event/el-cascanueces-murcia-2026",
+      "enlace": "https://www.teatrocircomurcia.es/programacion/categoria/0/filtro/0/li/0/evento/2095",
+      "fuente": "teatrocircomurcia.es",
+      "fecha_orden": "2026-12-18",
       "categorias": [
-        "Circo y magia",
-        "Infantil"
+        "Danza",
+        "Navidad",
+        "Música"
       ]
     },
     {
@@ -2817,7 +2841,8 @@
       "fuente": "eventos.murcia.es",
       "fecha_orden": "2026-12-19",
       "categorias": [
-        "Visitas"
+        "Visitas",
+        "Navidad"
       ]
     },
     {
@@ -2916,6 +2941,26 @@
       ]
     },
     {
+      "titulo": "\"Los Tres Cerditos\"",
+      "subtitulo": "Teatro familiar: la cía. Pupaclown",
+      "descripcion": null,
+      "fecha_inicio": "2026-12-19",
+      "fecha_fin": "2026-12-23",
+      "fecha_texto": "2026-12-19 · 2026-12-20 · 2026-12-23",
+      "horario": "12:00; 17:30",
+      "lugar": "Pupaclown, Murcia",
+      "localidad": "Murcia",
+      "precio": "9€",
+      "enlace_entradas": "https://pupaclown.org/programacion/espectaculos/los-tres-cerditos-103/629",
+      "enlace": "https://www.murciocio.es/content/sabado-19-de-diciembre-0#los-tres-cerditos-centro-escenico-pupaclown-murcia-17-30",
+      "fuente": "murciocio.es",
+      "fecha_orden": "2026-12-19",
+      "categorias": [
+        "Circo y magia",
+        "Infantil"
+      ]
+    },
+    {
       "titulo": "Galleta solidaria y IX Cocido Solidario-Jecomur",
       "subtitulo": null,
       "descripcion": "La programación de Navidad 2026-2027 ofrece más de 350 actividades y vuelve a transformar las calles, plazas y jardines del municipio en espacios de encuentro y convivencia para vecinos y visitantes. Desde las 10h. Galleta Solidaria. IX Cocido Solidario-Jecomur. Evento benéfico de elaboración y reparto de un cocido murciano. Desde las 13h aproximadamente. Plaza Julián Romea. NAVIDAD Y REYES MAGOS 2026-2027 Domingo 20 de diciembre 10 h Cante y baile de villancicos por la Cuadrilla de Torreagüera, degustación de jamón, queso y productos típicos, decoración del Árbol de Navidad por los niños Venta de los Pinos. Centro Municipal 10 h Gran Cabalgata de Papá Noel por los barrios de El Ranero y San Basilio acompañados por la academia de Carmen Romero Distrito Norte 10 a 13.30h. Muestra de Modelismo Naval en Navidad. Lago del Jardín de Mari Trini. 11 a 14h. Gran Árbol de Navidad. Talleres en familia y Ludoteca baby (2 a 6 años). Plaza Circular. 12 a 14 h Talleres Navideños El Portón de los Jerónimos. La Ñora 12h. Obra ‘Los tres cerditos’ Cía Pupaclown. Duración: 50 min. A partir de 3 años. Información: www.pupaclown.org. Centro Escénico Pupaclown. 12 y 17h. Danza “El Cascanueces” Ballet de Barcelona. Venta de entradas en la web y en taquillas del teatro. Teatro Circo. 12h. Acordes de Navidad. Concierto de la Agrupación Musical Virgen de la Fuensanta de Los Garres. Plaza Apóstoles. 13h. Gran Árbol de Navidad. Espectáculo Coreodance navideña. Plaza Circular. 17h. LNFS. Partido entre el Pozo Murcia Costa Cálida y el Osasuna Magna Futsal. Palacio de los Deportes. 18h. Actuación de Grupo de Cámara de la OJCM Ensembre de Violonchelos y Camerata. Salón de Plenos. Ayuntamiento de Murcia. 18 a 21h La casa de Papá Noel. Un espacio mágico para vivir la Navidad. Visita de Papá Noel. Hasta el día 23 Jardín de Floridablanca 19h. Navilandia. Actuación. Cantajuegos. Recinto Ferial La Fica. 20.15h. Gran Árbol de Navidad.",
@@ -2950,7 +2995,8 @@
       "fuente": "eventos.murcia.es",
       "fecha_orden": "2026-12-20",
       "categorias": [
-        "Música"
+        "Música",
+        "Navidad"
       ]
     },
     {
@@ -3045,7 +3091,8 @@
       "fuente": "eventos.murcia.es",
       "fecha_orden": "2026-12-21",
       "categorias": [
-        "Visitas"
+        "Visitas",
+        "Navidad"
       ]
     },
     {
@@ -3084,7 +3131,8 @@
       "fuente": "eventos.murcia.es",
       "fecha_orden": "2026-12-22",
       "categorias": [
-        "Visitas"
+        "Visitas",
+        "Navidad"
       ]
     },
     {
@@ -3104,6 +3152,7 @@
       "fecha_orden": "2026-12-22",
       "categorias": [
         "Circo y magia",
+        "Navidad",
         "Música"
       ]
     },
@@ -3162,6 +3211,7 @@
       "fecha_orden": "2026-12-23",
       "categorias": [
         "Circo y magia",
+        "Navidad",
         "Música"
       ]
     },
@@ -3181,7 +3231,8 @@
       "fuente": "eventos.murcia.es",
       "fecha_orden": "2026-12-23",
       "categorias": [
-        "Música"
+        "Música",
+        "Navidad"
       ]
     },
     {
@@ -3259,6 +3310,7 @@
       "fecha_orden": "2026-12-24",
       "categorias": [
         "Danza",
+        "Navidad",
         "Música"
       ]
     },
@@ -3278,7 +3330,8 @@
       "fuente": "eventos.murcia.es",
       "fecha_orden": "2026-12-24",
       "categorias": [
-        "Visitas"
+        "Visitas",
+        "Navidad"
       ]
     },
     {
@@ -3297,7 +3350,8 @@
       "fuente": "eventos.murcia.es",
       "fecha_orden": "2026-12-25",
       "categorias": [
-        "Música"
+        "Música",
+        "Navidad"
       ]
     },
     {
@@ -3321,26 +3375,6 @@
       ]
     },
     {
-      "titulo": "\"Los Siete Cabritillos\"",
-      "subtitulo": "Teatro familiar: la cía. Pupaclown",
-      "descripcion": null,
-      "fecha_inicio": "2026-12-26",
-      "fecha_fin": "2026-12-27",
-      "fecha_texto": "2026-12-26 · 2026-12-27",
-      "horario": "12:00; 17:30",
-      "lugar": "Pupaclown, Murcia",
-      "localidad": "Murcia",
-      "precio": "9€",
-      "enlace_entradas": "https://pupaclown.org/programacion/espectaculos/los-siete-cabritillos-130/643",
-      "enlace": "https://www.murciocio.es/content/sabado-26-de-diciembre-0#los-siete-cabritillos-centro-escenico-pupaclown-murcia-17-30",
-      "fuente": "murciocio.es",
-      "fecha_orden": "2026-12-26",
-      "categorias": [
-        "Circo y magia",
-        "Infantil"
-      ]
-    },
-    {
       "titulo": "Viva Suecia; Rata; Walls; Ruth Lorenzo; Maldita Nerea; Flavio; Kuve; a Mares; Ruto Neón; Barder; Chicken Records; Jose Luis; Varry Brava",
       "subtitulo": "Concierto solidario: a beneficio de Aladina",
       "descripcion": null,
@@ -3360,26 +3394,6 @@
       ]
     },
     {
-      "titulo": "El Grinch: ¿Y Si Este Año",
-      "subtitulo": "NOS ROBAN LA NAVIDAD?",
-      "descripcion": "Muy cerca de Villa Quién vive el Grinch, un extraño y solitario personaje que habita en una cueva en lo alto de un monte, acompañado únicamente por su fiel perro Max. Alejado del mundo y de sus gentes, su tranquila rutina se ve alterada cada Navidad por las celebraciones del pueblo, repletas de luces, música y alegría. Incapaz de soportar ese bullicio, decide trazar un plan tan ingenioso como maquiavélico: hacerse pasar por Papá Noel, recorrer todas las casas y robar la Navidad. Un espectáculo que combina teatro, música en directo y efectos sorprendentes. Con la participación en directo de componentes de la Orquesta Sinfónica de la Región de Murcia. EL GRINCH: ¿Y SI ESTE AÑO NOS ROBAN LA NAVIDAD? Dirección: Pepe Ferrer Compañía: Del Molino Producciones y Orquesta Sinfónica Región de Murcia Reparto: Javi Mula, Alfonso López Segura, Nico Andreo, Antonio Pérez, Teresa Franco, Alba Caronte TEATRO ROMEA Horarios y precios: Sábado 26, domingo 27, lunes 28, martes 29 y miércoles 30 de diciembre de 2026 - 17 h. y 19.30 h. Precio: 12/15/18 € VENTA DE LOCALIDADES(https://compralaentrada.com/event/y-si-este-ano-nos-roban-la-navidad-grinch-murcia-2026) FICHA TÉCNICO-ARTÍSTICA Grinch: Javi Mula Narrador: Alfonso López Segura Max: Nico Andreo Padre/alcalde: Antonio Pérez Madre: Teresa Franco Hija/niña: Alba Caronte Música: obra de inspiración navideña de autores como Hutchinson, Prokofiev, Humperdink, Rossini-Respighi, etc Escenografía y vestuario: Alcantara Atelier Equipo técnico: Telemag Dramaturgia y Dirección: Pepe Ferrer Selección musical: Virginia Martínez Producción: ÖSRM y Del Molino Producciones Duración aproximada: 75 min. Edad recomendada: + 3 año",
-      "fecha_inicio": "2026-12-26",
-      "fecha_fin": "2026-12-30",
-      "fecha_texto": "2026-12-26 · 2026-12-27 · 2026-12-28 · 2026-12-29 · 2026-12-30",
-      "horario": "17:00",
-      "lugar": "Teatro Romea, Murcia",
-      "localidad": "Murcia",
-      "precio": "12/15/18 €",
-      "enlace_entradas": "https://www.teatroromea.es/Evento.aspx?frmid=1756",
-      "enlace": "https://www.teatroromea.es/Evento.aspx?frmid=1756",
-      "fuente": "teatroromea.es",
-      "fecha_orden": "2026-12-26",
-      "categorias": [
-        "Teatro",
-        "Música"
-      ]
-    },
-    {
       "titulo": "Bublé Christmas Tribute",
       "subtitulo": "Espectáculo",
       "descripcion": null,
@@ -3395,7 +3409,8 @@
       "fuente": "auditoriomurcia.org",
       "fecha_orden": "2026-12-26",
       "categorias": [
-        "Música"
+        "Música",
+        "Navidad"
       ]
     },
     {
@@ -3490,6 +3505,47 @@
       "fuente": "compralaentrada.com",
       "fecha_orden": "2026-12-26",
       "categorias": [
+        "Música"
+      ]
+    },
+    {
+      "titulo": "\"Los Siete Cabritillos\"",
+      "subtitulo": "Teatro familiar: la cía. Pupaclown",
+      "descripcion": null,
+      "fecha_inicio": "2026-12-26",
+      "fecha_fin": "2026-12-27",
+      "fecha_texto": "2026-12-26 · 2026-12-27",
+      "horario": "12:00; 17:30",
+      "lugar": "Pupaclown, Murcia",
+      "localidad": "Murcia",
+      "precio": "9€",
+      "enlace_entradas": "https://pupaclown.org/programacion/espectaculos/los-siete-cabritillos-130/643",
+      "enlace": "https://www.murciocio.es/content/sabado-26-de-diciembre-0#los-siete-cabritillos-centro-escenico-pupaclown-murcia-17-30",
+      "fuente": "murciocio.es",
+      "fecha_orden": "2026-12-26",
+      "categorias": [
+        "Circo y magia",
+        "Infantil"
+      ]
+    },
+    {
+      "titulo": "El Grinch: ¿Y Si Este Año",
+      "subtitulo": "NOS ROBAN LA NAVIDAD?",
+      "descripcion": "Muy cerca de Villa Quién vive el Grinch, un extraño y solitario personaje que habita en una cueva en lo alto de un monte, acompañado únicamente por su fiel perro Max. Alejado del mundo y de sus gentes, su tranquila rutina se ve alterada cada Navidad por las celebraciones del pueblo, repletas de luces, música y alegría. Incapaz de soportar ese bullicio, decide trazar un plan tan ingenioso como maquiavélico: hacerse pasar por Papá Noel, recorrer todas las casas y robar la Navidad. Un espectáculo que combina teatro, música en directo y efectos sorprendentes. Con la participación en directo de componentes de la Orquesta Sinfónica de la Región de Murcia. EL GRINCH: ¿Y SI ESTE AÑO NOS ROBAN LA NAVIDAD? Dirección: Pepe Ferrer Compañía: Del Molino Producciones y Orquesta Sinfónica Región de Murcia Reparto: Javi Mula, Alfonso López Segura, Nico Andreo, Antonio Pérez, Teresa Franco, Alba Caronte TEATRO ROMEA Horarios y precios: Sábado 26, domingo 27, lunes 28, martes 29 y miércoles 30 de diciembre de 2026 - 17 h. y 19.30 h. Precio: 12/15/18 € VENTA DE LOCALIDADES(https://compralaentrada.com/event/y-si-este-ano-nos-roban-la-navidad-grinch-murcia-2026) FICHA TÉCNICO-ARTÍSTICA Grinch: Javi Mula Narrador: Alfonso López Segura Max: Nico Andreo Padre/alcalde: Antonio Pérez Madre: Teresa Franco Hija/niña: Alba Caronte Música: obra de inspiración navideña de autores como Hutchinson, Prokofiev, Humperdink, Rossini-Respighi, etc Escenografía y vestuario: Alcantara Atelier Equipo técnico: Telemag Dramaturgia y Dirección: Pepe Ferrer Selección musical: Virginia Martínez Producción: ÖSRM y Del Molino Producciones Duración aproximada: 75 min. Edad recomendada: + 3 año",
+      "fecha_inicio": "2026-12-26",
+      "fecha_fin": "2026-12-30",
+      "fecha_texto": "2026-12-26 · 2026-12-27 · 2026-12-28 · 2026-12-29 · 2026-12-30",
+      "horario": "17:00",
+      "lugar": "Teatro Romea, Murcia",
+      "localidad": "Murcia",
+      "precio": "12/15/18 €",
+      "enlace_entradas": "https://www.teatroromea.es/Evento.aspx?frmid=1756",
+      "enlace": "https://www.teatroromea.es/Evento.aspx?frmid=1756",
+      "fuente": "teatroromea.es",
+      "fecha_orden": "2026-12-26",
+      "categorias": [
+        "Teatro",
+        "Navidad",
         "Música"
       ]
     },
@@ -3702,6 +3758,7 @@
       "fecha_orden": "2026-12-31",
       "categorias": [
         "Circo y magia",
+        "Navidad",
         "Música"
       ]
     },
@@ -3720,6 +3777,26 @@
       "enlace": "https://compralaentrada.com/event/bassroll-nochevieja-murcia-2026",
       "fuente": "compralaentrada.com",
       "fecha_orden": "2026-12-31",
+      "categorias": [
+        "Música",
+        "Navidad"
+      ]
+    },
+    {
+      "titulo": "Presbicia",
+      "subtitulo": null,
+      "descripcion": null,
+      "fecha_inicio": "2027-01-02",
+      "fecha_fin": "2027-01-02",
+      "fecha_texto": "2027-01-02",
+      "horario": "22:00",
+      "lugar": "Garaje Beat Club, Murcia",
+      "localidad": "Murcia",
+      "precio": "Desde 15 €",
+      "enlace_entradas": "https://compralaentrada.com/event/presbicia-murcia-2027",
+      "enlace": "https://compralaentrada.com/event/presbicia-murcia-2027",
+      "fuente": "compralaentrada.com",
+      "fecha_orden": "2027-01-02",
       "categorias": [
         "Música"
       ]
@@ -3764,25 +3841,6 @@
       ]
     },
     {
-      "titulo": "Presbicia",
-      "subtitulo": null,
-      "descripcion": null,
-      "fecha_inicio": "2027-01-02",
-      "fecha_fin": "2027-01-02",
-      "fecha_texto": "2027-01-02",
-      "horario": "22:00",
-      "lugar": "Garaje Beat Club, Murcia",
-      "localidad": "Murcia",
-      "precio": "Desde 15 €",
-      "enlace_entradas": "https://compralaentrada.com/event/presbicia-murcia-2027",
-      "enlace": "https://compralaentrada.com/event/presbicia-murcia-2027",
-      "fuente": "compralaentrada.com",
-      "fecha_orden": "2027-01-02",
-      "categorias": [
-        "Música"
-      ]
-    },
-    {
       "titulo": "Concierto Extraordinario de Año Nuevo",
       "subtitulo": "PROMÚSICA MURCIA ORQUESTA SINFÓNICA DE LA CIUDAD DE ELCHE Y DAVID ROS",
       "descripcion": "La Orquesta Sinfónica de Elche, dirigida por el murciano David Ros, inaugura el año con un programa concebido en la mejor tradición de los grandes conciertos festivos centroeuropeos.?Valses, marchas y oberturas de Suppé, Strauss, Rossini, Tchaikovsky y Waldteufel se suceden en una velada marcada por la elegancia, el ritmo y el brillo orquestal.? El repertorio español, con páginas de Chueca y Valverde, aporta un contrapunto cercano y lleno de carácter. Johann Strauss II ocupa el centro del programa con algunas de sus obras más celebradas, entre ellas Rosas del Sur y el Vals del Emperador; y el inconfundible Danubio azul conduce la velada hacia un final de gran efecto y espíritu festivo. Un concierto para recibir el nuevo año con música luminosa, refinada y profundamente celebratoria. CONCIERTO EXTRAORDINARIO DE AÑO NUEVO PROMÚSICA MURCIA ORQUESTA SINFÓNICA DE LA CIUDAD DE ELCHE Y DAVID ROS TEATRO CIRCO MURCIA 03 ENE 2027. 12:00 h Precio: 19/23/29€ COMPRAR ENTRADAS(https://compralaentrada.com/event/orquesta-sinfonica-ciudad-de-elche-murcia-2027) Los socios de Promúsica Murcia tendrán acceso sin cargos adicionales a los dos ciclos que conforman la 50ª Temporada Promúsica Murcia 2026-2027. Venta de entradas individuales para no socios. ---------- PROGRAMA: Primera parte: Franz von Suppé -Obertura de caballería ligera Johann Strauss II – Las mil y una noches, vals, Op. 346 Federico Chueca - Preludio de Los arrastrados Pyortr I. Tchaikovsky – Vals de las flores, de El Cascanueces, Op. 71 Gioachino Rossini – Obertura de La Gazza Ladra Segunda parte: Émile Waldteufel - España, vals, Op. 236 Johann Strauss II - Rosas del Sur, vals, Op 388 - Marcha española, Op. 433 - Marcha egipcia, Op. 335 Chueca y Valverde, La canción de Lola Johann Strauss II - Vals del Emperador, Op. 437 - El Danubio azul, Op 314 - Radetzky-Marsch, Op 228",
@@ -3798,7 +3856,8 @@
       "fuente": "teatrocircomurcia.es",
       "fecha_orden": "2027-01-03",
       "categorias": [
-        "Música"
+        "Música",
+        "Navidad"
       ]
     },
     {
@@ -3817,7 +3876,8 @@
       "fuente": "auditoriomurcia.org",
       "fecha_orden": "2027-01-03",
       "categorias": [
-        "Música"
+        "Música",
+        "Navidad"
       ]
     },
     {
@@ -3856,7 +3916,8 @@
       "fuente": "compralaentrada.com",
       "fecha_orden": "2027-01-05",
       "categorias": [
-        "Circo y magia"
+        "Circo y magia",
+        "Navidad"
       ]
     },
     {
@@ -3875,7 +3936,8 @@
       "fuente": "auditoriomurcia.org",
       "fecha_orden": "2027-01-07",
       "categorias": [
-        "Danza"
+        "Danza",
+        "Navidad"
       ]
     },
     {
@@ -4089,25 +4151,6 @@
       ]
     },
     {
-      "titulo": "Volar con los Pies en el",
-      "subtitulo": "SUELO",
-      "descripcion": null,
-      "fecha_inicio": "2027-01-09",
-      "fecha_fin": "2027-01-10",
-      "fecha_texto": "2027-01-09 · 2027-01-10",
-      "horario": "19:00; 20:00",
-      "lugar": "Teatro Romea, Murcia",
-      "localidad": "Murcia",
-      "precio": "15/18/22 €",
-      "enlace_entradas": "https://www.teatroromea.es/Evento.aspx?frmid=1759",
-      "enlace": "https://www.teatroromea.es/Evento.aspx?frmid=1759",
-      "fuente": "teatroromea.es",
-      "fecha_orden": "2027-01-09",
-      "categorias": [
-        "Teatro"
-      ]
-    },
-    {
       "titulo": "Fiesta la Heavy Mariskal Rock",
       "subtitulo": null,
       "descripcion": null,
@@ -4165,6 +4208,25 @@
       ]
     },
     {
+      "titulo": "Volar con los Pies en el",
+      "subtitulo": "SUELO",
+      "descripcion": null,
+      "fecha_inicio": "2027-01-09",
+      "fecha_fin": "2027-01-10",
+      "fecha_texto": "2027-01-09 · 2027-01-10",
+      "horario": "19:00; 20:00",
+      "lugar": "Teatro Romea, Murcia",
+      "localidad": "Murcia",
+      "precio": "15/18/22 €",
+      "enlace_entradas": "https://www.teatroromea.es/Evento.aspx?frmid=1759",
+      "enlace": "https://www.teatroromea.es/Evento.aspx?frmid=1759",
+      "fuente": "teatroromea.es",
+      "fecha_orden": "2027-01-09",
+      "categorias": [
+        "Teatro"
+      ]
+    },
+    {
       "titulo": "Cuento de Navidad",
       "subtitulo": null,
       "descripcion": "Scrooge era un hombre muy trabajador, pero al mismo tiempo era una persona malvada, codiciosa, cruel y tacaña que no sabía qué significaba la generosidad. Tras el rechazo continuo de muestras de afecto navideño, Scrooge recibe la visita de tres fantasmas: el fantasma de las navidades pasadas, las navidades presentes y las navidades futuras. Cada uno de ellos le mostrará una realidad donde su propio yo se ve envuelto en distintas situaciones, lo que le hace reflexionar y recuperar la ilusión por la Navidad. CUENTO DE NAVIDAD Domingo 10 enero 2027. 12:00h. Teatro Bernal MV PRODUCCIÓN Y DISTRIBUCIÓN & WILLY PRODUCCIONES | 5 EUROS | 55 MINUTOS | +6 AÑOS Producción y distribución: MV Producción y Distribución & Willy Producciones FICHA ARTÍSTICA: Texto original: Charles Dickens Versión y dirección escénica: York Alexander Elenco: Pablo Guzmán, Rocío Rocamora, Gabriel Márquez, Marta Villalgordo Vestuario y marionetas: Maritza Castillo Escenografía: Manolo Cabrera Diseño de iluminación: Santiago Molina Ilustración: Victoria Ferrández Espacio sonoro: York Alexander Diseño gráfico: Menacho Studio Fotografía: Álex Guerra Vídeo: Joaquín Pérez",
@@ -4180,7 +4242,8 @@
       "fuente": "compralaentrada.com",
       "fecha_orden": "2027-01-10",
       "categorias": [
-        "Infantil"
+        "Infantil",
+        "Navidad"
       ]
     },
     {
@@ -4237,7 +4300,28 @@
       "fuente": "murciocio.es",
       "fecha_orden": "2027-01-10",
       "categorias": [
-        "Danza"
+        "Danza",
+        "Navidad"
+      ]
+    },
+    {
+      "titulo": "Techno Pop",
+      "subtitulo": "Espectáculo musical: Moon World",
+      "descripcion": null,
+      "fecha_inicio": "2027-01-13",
+      "fecha_fin": "2027-01-14",
+      "fecha_texto": "2027-01-13 · 2027-01-14",
+      "horario": "20:00",
+      "lugar": "Teatro Romea, Murcia",
+      "localidad": "Murcia",
+      "precio": "40/45/50 €",
+      "enlace_entradas": "https://www.teatroromea.es/Evento.aspx?frmid=1760",
+      "enlace": "https://www.teatroromea.es/Evento.aspx?frmid=1760",
+      "fuente": "teatroromea.es",
+      "fecha_orden": "2027-01-13",
+      "categorias": [
+        "Teatro",
+        "Música"
       ]
     },
     {
@@ -4277,26 +4361,6 @@
       "fecha_orden": "2027-01-13",
       "categorias": [
         "Teatro"
-      ]
-    },
-    {
-      "titulo": "Techno Pop",
-      "subtitulo": "Espectáculo musical: Moon World",
-      "descripcion": null,
-      "fecha_inicio": "2027-01-13",
-      "fecha_fin": "2027-01-14",
-      "fecha_texto": "2027-01-13 · 2027-01-14",
-      "horario": "20:00",
-      "lugar": "Teatro Romea, Murcia",
-      "localidad": "Murcia",
-      "precio": "40/45/50 €",
-      "enlace_entradas": "https://www.teatroromea.es/Evento.aspx?frmid=1760",
-      "enlace": "https://www.teatroromea.es/Evento.aspx?frmid=1760",
-      "fuente": "teatroromea.es",
-      "fecha_orden": "2027-01-13",
-      "categorias": [
-        "Teatro",
-        "Música"
       ]
     },
     {
@@ -5254,25 +5318,6 @@
       ]
     },
     {
-      "titulo": "Sonrisas y Lágrimas",
-      "subtitulo": null,
-      "descripcion": null,
-      "fecha_inicio": "2027-02-05",
-      "fecha_fin": "2027-02-06",
-      "fecha_texto": "2027-02-05 · 2027-02-06",
-      "horario": "20:00",
-      "lugar": "Teatro Romea, Murcia",
-      "localidad": "Murcia",
-      "precio": "45/50/55 €",
-      "enlace_entradas": "https://www.teatroromea.es/Evento.aspx?frmid=1811",
-      "enlace": "https://www.teatroromea.es/Evento.aspx?frmid=1811",
-      "fuente": "teatroromea.es",
-      "fecha_orden": "2027-02-05",
-      "categorias": [
-        "Teatro"
-      ]
-    },
-    {
       "titulo": "Raül Refree & María Mazzotta; el Pantorrillas",
       "subtitulo": "Concierto",
       "descripcion": null,
@@ -5384,6 +5429,25 @@
       "fecha_orden": "2027-02-05",
       "categorias": [
         "Música"
+      ]
+    },
+    {
+      "titulo": "Sonrisas y Lágrimas",
+      "subtitulo": null,
+      "descripcion": null,
+      "fecha_inicio": "2027-02-05",
+      "fecha_fin": "2027-02-06",
+      "fecha_texto": "2027-02-05 · 2027-02-06",
+      "horario": "20:00",
+      "lugar": "Teatro Romea, Murcia",
+      "localidad": "Murcia",
+      "precio": "45/50/55 €",
+      "enlace_entradas": "https://www.teatroromea.es/Evento.aspx?frmid=1811",
+      "enlace": "https://www.teatroromea.es/Evento.aspx?frmid=1811",
+      "fuente": "teatroromea.es",
+      "fecha_orden": "2027-02-05",
+      "categorias": [
+        "Teatro"
       ]
     },
     {
@@ -5994,6 +6058,7 @@
       "fecha_orden": "2027-02-26",
       "categorias": [
         "Danza",
+        "Navidad",
         "Música"
       ]
     },
@@ -7810,6 +7875,7 @@
       "fecha_orden": "2027-12-01",
       "categorias": [
         "Danza",
+        "Navidad",
         "Música"
       ]
     }

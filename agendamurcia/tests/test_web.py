@@ -13,12 +13,17 @@ def cards(page):
 
 
 def abrir_filtros(page):
-    page.click("#toggle")
+    if page.locator("#panel").is_hidden():
+        page.click("#toggle")
     expect(page.locator("#panel")).to_be_visible()
 
 
 def chip(page, nombre):
     return page.locator(f'#cat .chip[data-v="{nombre}"]')
+
+
+def when_chip(page, valor):
+    return page.locator(f'#when .chip[data-v="{valor}"]')
 
 
 # ---------------------------------------------------------------- carga y cabecera
@@ -95,17 +100,32 @@ def test_buscador_se_vacia_y_vuelven_todos(app):
 
 
 # ---------------------------------------------------------------- filtros
-def test_panel_cerrado_al_inicio_y_toggle(app):
+def test_panel_desplegado_en_escritorio_y_colapsado_en_movil(app, page, site):
+    # En escritorio (viewport por defecto 1280x720) arranca desplegado y se puede colapsar
+    expect(app.locator("#panel")).to_be_visible()
+    expect(app.locator("#toggle")).to_have_attribute("aria-expanded", "true")
+    app.click("#q")
+    expect(app.locator("#panel")).to_be_visible()
+    app.click("#toggle")
     expect(app.locator("#panel")).to_be_hidden()
     expect(app.locator("#toggle")).to_have_attribute("aria-expanded", "false")
     abrir_filtros(app)
-    expect(app.locator("#toggle")).to_have_attribute("aria-expanded", "true")
-    app.click("#toggle")
-    expect(app.locator("#panel")).to_be_hidden()
+
+    # En móvil arranca colapsado y se puede desplegar
+    page.set_viewport_size(MOVIL)
+    page.goto(site["url"] + "/index.html")
+    page.wait_for_selector(".card")
+    expect(page.locator("#panel")).to_be_hidden()
+    expect(page.locator("#toggle")).to_have_attribute("aria-expanded", "false")
+    abrir_filtros(page)
+    page.click("#toggle")
+    expect(page.locator("#panel")).to_be_hidden()
 
 
 def test_chips_en_el_orden_configurado(app):
     abrir_filtros(app)
+    assert app.locator("#panel .group h3").all_text_contents() == ["Cuándo", "Categoría"]
+    assert app.locator("#when .chip").all_inner_texts() == ["Hoy", "Esta semana", "Este mes", "Elegir fechas"]
     assert app.locator("#cat .chip").all_inner_texts() == ["Música", "Teatro", "Infantil", "Exposiciones"]
 
 
@@ -113,8 +133,8 @@ def test_filtro_por_una_categoria(app):
     abrir_filtros(app)
     chip(app, "Música").click()
     expect(cards(app)).to_have_count(2)  # un espectáculo puede tener varias etiquetas
-    expect(app.locator("#toggle")).to_have_text("Filtros · 1")
-    expect(app.locator("#active .sel")).to_have_text("Música ×")
+    expect(app.locator("#toggle")).to_have_text("Filtros · 2")
+    expect(app.locator("#active .sel")).to_have_text(["Esta semana ×", "Música ×"])
 
 
 def test_multiseleccion_suma_opciones(app):
@@ -122,7 +142,7 @@ def test_multiseleccion_suma_opciones(app):
     chip(app, "Música").click()
     chip(app, "Infantil").click()
     expect(cards(app)).to_have_count(3)
-    expect(app.locator("#toggle")).to_have_text("Filtros · 2")
+    expect(app.locator("#toggle")).to_have_text("Filtros · 3")
 
 
 def test_filtro_y_buscador_se_combinan(app):
@@ -138,7 +158,7 @@ def test_quitar_filtro_con_etiqueta_x(app):
     app.click('#active .sel[data-v="Música"]')
     expect(cards(app)).to_have_count(5)
     expect(chip(app, "Música")).to_have_attribute("aria-pressed", "false")
-    expect(app.locator("#toggle")).to_have_text("Filtros")
+    expect(app.locator("#toggle")).to_have_text("Filtros · 1")
 
 
 def test_quitar_todos_los_filtros(app):
@@ -148,12 +168,21 @@ def test_quitar_todos_los_filtros(app):
     app.click("#clear")
     expect(cards(app)).to_have_count(5)
     expect(app.locator("#active .sel")).to_have_count(0)
+    expect(app.locator("#toggle")).to_have_text("Filtros")
+    # Al recargar tras quitar todos, no vuelve a activar "Esta semana"
+    app.reload()
+    app.wait_for_selector(".card")
+    expect(app.locator("#active .sel")).to_have_count(0)
+    expect(app.locator("#toggle")).to_have_text("Filtros")
 
 
-def test_panel_se_cierra_al_hacer_clic_fuera(app):
-    abrir_filtros(app)
-    app.click("#count")
-    expect(app.locator("#panel")).to_be_hidden()
+def test_panel_se_cierra_al_hacer_clic_fuera_en_movil(page, site):
+    page.set_viewport_size(MOVIL)
+    page.goto(site["url"] + "/index.html")
+    page.wait_for_selector(".card")
+    abrir_filtros(page)
+    page.click("#count")
+    expect(page.locator("#panel")).to_be_hidden()
 
 
 def test_panel_no_se_cierra_al_usar_el_panel_ni_las_etiquetas(app):
@@ -164,10 +193,13 @@ def test_panel_no_se_cierra_al_usar_el_panel_ni_las_etiquetas(app):
     expect(app.locator("#panel")).to_be_visible()
 
 
-def test_panel_se_cierra_al_hacer_clic_en_una_tarjeta(app):
-    abrir_filtros(app)
-    cards(app).first.locator("h2").click()
-    expect(app.locator("#panel")).to_be_hidden()
+def test_panel_se_cierra_al_hacer_clic_en_una_tarjeta_en_movil(page, site):
+    page.set_viewport_size(MOVIL)
+    page.goto(site["url"] + "/index.html")
+    page.wait_for_selector(".card")
+    abrir_filtros(page)
+    cards(page).first.locator("h2").click()
+    expect(page.locator("#panel")).to_be_hidden()
 
 
 def test_filtros_persisten_en_localstorage(app):
@@ -175,16 +207,16 @@ def test_filtros_persisten_en_localstorage(app):
     chip(app, "Música").click()
     app.fill("#q", "rock")
     saved = json.loads(app.evaluate("localStorage.getItem('test.filtros')"))
-    assert saved == {"q": "rock", "cat": ["Música"]}
+    assert saved == {"q": "rock", "when": ["week"], "cat": ["Música"]}
     app.reload()
     app.wait_for_selector(".card")
     expect(app.locator("#q")).to_have_value("rock")
     expect(cards(app)).to_have_count(1)
-    expect(app.locator("#active .sel")).to_have_text("Música ×")
+    expect(app.locator("#active .sel")).to_have_text(["Esta semana ×", "Música ×"])
 
 
 def test_localstorage_con_categoria_inexistente_se_ignora(app):
-    app.evaluate("localStorage.setItem('test.filtros', JSON.stringify({q:'', cat:['Fantasma']}))")
+    app.evaluate("localStorage.setItem('test.filtros', JSON.stringify({q:'', when:[], cat:['Fantasma']}))")
     app.reload()
     app.wait_for_selector(".card")
     expect(cards(app)).to_have_count(5)
@@ -194,6 +226,95 @@ def test_localstorage_corrupto_no_rompe(app):
     app.evaluate("localStorage.setItem('test.filtros', '{no es json')")
     app.reload()
     expect(cards(app)).to_have_count(5)
+
+
+# ---------------------------------------------------------------- filtros de tiempo (Cuándo)
+def test_cuando_hoy_semana_mes_y_fechas_personalizadas(page, site):
+    from datetime import date, timedelta
+    today = date.today()
+    d = lambda n: (today + timedelta(days=n)).isoformat()
+    custom_data = {
+        "generado": d(0),
+        "total": 4,
+        "web": site["data"]["web"],
+        "eventos": [
+            {**site["data"]["eventos"][0], "titulo": "Evento Hoy", "fecha_inicio": d(0), "fecha_fin": d(0), "fecha_orden": d(0)},
+            {**site["data"]["eventos"][1], "titulo": "Evento Semana", "fecha_inicio": d(3), "fecha_fin": d(3), "fecha_orden": d(3)},
+            {**site["data"]["eventos"][2], "titulo": "Evento Mes", "fecha_inicio": d(15), "fecha_fin": d(15), "fecha_orden": d(15)},
+            {**site["data"]["eventos"][3], "titulo": "Evento Lejano", "fecha_inicio": d(45), "fecha_fin": d(45), "fecha_orden": d(45)},
+        ],
+    }
+    page.route("**/events.json", lambda r: r.fulfill(status=200, content_type="application/json", body=json.dumps(custom_data)))
+    page.goto(site["url"] + "/index.html")
+    page.evaluate("localStorage.clear()")
+    page.reload()
+    page.wait_for_selector(".card")
+
+    # Por defecto: "Esta semana" (d(0) y d(3))
+    expect(app_cards := cards(page)).to_have_count(2)
+    assert app_cards.locator("h2").all_inner_texts() == ["Evento Hoy", "Evento Semana"]
+    expect(page.locator("#active .sel")).to_have_text(["Esta semana ×"])
+
+    # Cambiar a "Hoy"
+    page.click("#clear")
+    expect(cards(page)).to_have_count(4)
+    when_chip(page, "today").click()
+    expect(cards(page)).to_have_count(1)
+    assert cards(page).locator("h2").all_inner_texts() == ["Evento Hoy"]
+    expect(page.locator("#active .sel")).to_have_text(["Hoy ×"])
+
+    # Cambiar a "Este mes" (d(0), d(3), d(15))
+    page.click("#clear")
+    when_chip(page, "month").click()
+    expect(cards(page)).to_have_count(3)
+    assert cards(page).locator("h2").all_inner_texts() == ["Evento Hoy", "Evento Semana", "Evento Mes"]
+
+    # Elegir fechas personalizadas (d(14)..d(16) -> solo Evento Mes)
+    page.click("#clear")
+    page.click("#when-pick")
+    expect(page.locator("#when-custom")).to_be_visible()
+    page.fill("#when-from", d(14))
+    page.fill("#when-to", d(16))
+    page.click("#when-apply")
+    expect(page.locator("#when-custom")).to_be_hidden()
+    expect(cards(page)).to_have_count(1)
+    assert cards(page).locator("h2").all_inner_texts() == ["Evento Mes"]
+    expect(page.locator("#active .sel")).to_have_count(1)
+
+    # Persiste en localStorage y se quita con ×
+    page.reload()
+    page.wait_for_selector(".card")
+    expect(cards(page)).to_have_count(1)
+    page.locator("#active .sel").click()
+    expect(cards(page)).to_have_count(4)
+
+
+def test_categoria_especial_navidad_con_fondo_rojo(page, site):
+    from datetime import date
+    d0 = date.today().isoformat()
+    navidad_data = {
+        "generado": d0,
+        "total": 2,
+        "web": {**site["data"]["web"], "orden_categorias": ["Navidad", "Música"]},
+        "eventos": [
+            {**site["data"]["eventos"][0], "titulo": "Concierto de Navidad", "categorias": ["Música", "Navidad"], "fecha_inicio": d0, "fecha_fin": d0, "fecha_orden": d0},
+            {**site["data"]["eventos"][1], "titulo": "Concierto Normal", "categorias": ["Música"], "fecha_inicio": d0, "fecha_fin": d0, "fecha_orden": d0},
+        ],
+    }
+    page.route("**/events.json", lambda r: r.fulfill(status=200, content_type="application/json", body=json.dumps(navidad_data)))
+    page.goto(site["url"] + "/index.html")
+    page.evaluate("localStorage.clear()")
+    page.reload()
+    page.wait_for_selector(".card")
+
+    nav_chip = chip(page, "Navidad")
+    mus_chip = chip(page, "Música")
+    assert nav_chip.evaluate("e => getComputedStyle(e).backgroundColor") == "rgb(196, 30, 58)"
+    assert mus_chip.evaluate("e => getComputedStyle(e).backgroundColor") == "rgb(255, 255, 255)"
+
+    nav_chip.click()
+    expect(cards(page)).to_have_count(1)
+    assert cards(page).locator("h2").all_inner_texts() == ["Concierto de Navidad"]
 
 
 # ---------------------------------------------------------------- modal
@@ -250,7 +371,7 @@ def test_volver_cierra_y_conserva_busqueda_y_filtros(app):
     expect(app.locator("#modal")).to_be_hidden()
     expect(app.locator("#q")).to_have_value("rock")
     expect(cards(app)).to_have_count(1)
-    expect(app.locator("#active .sel")).to_have_text("Música ×")
+    expect(app.locator("#active .sel")).to_have_text(["Esta semana ×", "Música ×"])
 
 
 def test_escape_cierra_la_modal(app):

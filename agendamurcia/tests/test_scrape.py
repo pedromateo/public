@@ -163,3 +163,38 @@ def test_retag_reaplica_etiquetas_y_escribe_json_y_js(tmp_path, monkeypatch):
     js_text = out_js.read_text(encoding="utf-8")
     assert js_text.startswith("window.EVENTS_DATA = ")
     assert '"Música"' in js_text
+
+
+def test_finalize_sorts_single_day_before_multiday_preserving_dates(tmp_path):
+    today = date(2026, 12, 3)
+    def ev(titulo, ini, fin, horario="20:00"):
+        return {
+            "titulo": titulo, "subtitulo": None, "descripcion": "",
+            "fecha_inicio": ini, "fecha_fin": fin, "horario": horario,
+            "lugar": "Murcia", "enlace": f"http://example.com/{titulo}",
+            "precio": None, "tipo": "Música",
+        }
+    events = [
+        ev("Largo 30 días", "2026-12-03", "2027-01-02", horario="10:00"),
+        ev("En curso 20 días", "2026-11-20", "2026-12-10", horario="09:00"),
+        ev("Corto 3 días", "2026-12-03", "2026-12-05", horario="11:00"),
+        ev("Único hoy", "2026-12-03", "2026-12-03", horario="22:00"),
+        ev("Único mañana", "2026-12-04", "2026-12-04", horario="18:00"),
+    ]
+    out_json = tmp_path / "events.json"
+    scrape.finalize_and_write(events, str(out_json), today)
+    titles = [e["titulo"] for e in json.loads(out_json.read_text(encoding="utf-8"))["eventos"]]
+    assert titles == [
+        "Único hoy",
+        "Corto 3 días",
+        "En curso 20 días",
+        "Largo 30 días",
+        "Único mañana",
+    ]
+
+
+def test_etiquetas_navidad_y_exclusion_belen_aguilera():
+    assert "Navidad" in scrape.etiquetas({"titulo": "Concierto de Navidad", "tipo": "Música", "lugar": "Murcia"})
+    assert "Navidad" in scrape.etiquetas({"titulo": "Cabalgata de Reyes Magos", "tipo": "Circo y magia", "lugar": "Murcia"})
+    assert "Navidad" in scrape.etiquetas({"titulo": "Espectáculo de Cortylandia", "tipo": "Infantil", "lugar": "Murcia"})
+    assert scrape.etiquetas({"titulo": "Belén Aguilera", "tipo": "Música", "lugar": "Murcia"}) == ["Música"]

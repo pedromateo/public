@@ -1,6 +1,7 @@
 import json
 import shutil
 import threading
+from datetime import date, timedelta
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -8,6 +9,12 @@ from pathlib import Path
 import pytest
 
 ROOT = Path(__file__).resolve().parent.parent
+_TODAY = date.today()
+
+
+def _d(days):
+    return (_TODAY + timedelta(days=days)).isoformat()
+
 
 WEB = {
     "titulo_negrita": "agenda", "titulo_resto": ".murcia", "descripcion": "Agenda de prueba",
@@ -26,12 +33,12 @@ def _ev(titulo, cats, ini, fin=None, **kw):
 
 
 EVENTS = [
-    _ev("Musical Romea", ["Teatro", "Música"], "2026-12-01", subtitulo="Con orquesta",
+    _ev("Musical Romea", ["Teatro", "Música"], _d(0), subtitulo="Con orquesta",
         enlace_entradas="https://tickets.example.com/romea"),
-    _ev("Concierto Rock", ["Música"], "2026-12-02", lugar="Sala REM, Murcia"),
-    _ev("Cuentos de Navidad", ["Infantil"], "2026-12-03", precio=None),
-    _ev("Hamlet <b>", ["Teatro"], "2026-12-05", "2026-12-07", horario="20:00; 21:00"),
-    _ev("Expo Fuensanta", ["Exposiciones"], "2026-12-01", "2027-01-24", horario=None),
+    _ev("Concierto Rock", ["Música"], _d(1), lugar="Sala REM, Murcia"),
+    _ev("Cuentos de Navidad", ["Infantil"], _d(2), precio=None),
+    _ev("Hamlet <b>", ["Teatro"], _d(4), _d(6), horario="20:00; 21:00"),
+    _ev("Expo Fuensanta", ["Exposiciones"], _d(0), _d(45), horario=None),
 ]
 
 

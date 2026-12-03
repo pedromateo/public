@@ -46,6 +46,14 @@
   .chips { display:flex; flex-wrap:wrap; gap:6px; }
   .chip { min-height:36px; padding:0 12px; border:1px solid var(--line); background:#fff; color:var(--text); font-size:.85rem; }
   .chip[aria-pressed="true"] { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .chip[data-v="Navidad"] { background:#c41e3a; border-color:#c41e3a; color:#fff; }
+  .chip[data-v="Navidad"][aria-pressed="true"] { background:#7f1d1d; border-color:var(--accent); box-shadow:inset 0 0 0 1px var(--accent); }
+  .date-range { display:flex; flex-wrap:wrap; gap:8px; align-items:flex-end; margin-top:8px; }
+  .date-range[hidden] { display:none; }
+  .date-range label { display:flex; flex-direction:column; gap:4px; font-size:.75rem; color:var(--muted); flex:1; min-width:130px; }
+  .date-range input[type="date"] { min-height:36px; padding:6px 8px; font-size:.85rem; }
+  #when-apply { min-height:36px; padding:0 14px; border:1px solid var(--accent); background:var(--accent); color:#fff; font-size:.85rem; font-weight:600; }
+  #when-apply:disabled { opacity:.4; cursor:default; }
   #clear { margin-top:14px; background:none; border:0; padding:0; color:var(--muted); text-decoration:underline; font-size:.85rem; }
   .count { color:var(--muted); font-size:.85rem; margin:14px 0 10px; }
   .grid { display:grid; grid-template-columns:minmax(0,1fr); gap:12px; padding-bottom:calc(32px + env(safe-area-inset-bottom)); }
@@ -104,6 +112,15 @@
     </div>
     <div id="active"></div>
     <div id="panel" hidden>
+      <div class="group">
+        <h3>Cuándo</h3>
+        <div class="chips" id="when"></div>
+        <div class="date-range" id="when-custom" hidden>
+          <label>Desde<input type="date" id="when-from"></label>
+          <label>Hasta<input type="date" id="when-to"></label>
+          <button type="button" id="when-apply" disabled>Aplicar</button>
+        </div>
+      </div>
       <div class="group"><h3>Categoría</h3><div class="chips" id="cat"></div></div>
       <button id="clear" type="button">Quitar todos los filtros</button>
     </div>
@@ -129,6 +146,40 @@ const $ = id => document.getElementById(id);
 const norm = s => (s || "").toString().normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 const esc = s => (s || "").replace(/[&<>"]/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[c]));
 const fmt = iso => new Date(iso + "T00:00").toLocaleDateString("es-ES", { weekday:"short", day:"numeric", month:"short" });
+const fmtShort = (iso, refYear) => {
+  const opts = { day:"numeric", month:"short" };
+  if (iso.slice(0, 4) !== refYear) opts.year = "numeric";
+  return new Date(iso + "T00:00").toLocaleDateString("es-ES", opts);
+};
+function localIso(d = new Date()) {
+  const y = d.getFullYear(), m = String(d.getMonth() + 1).padStart(2, "0"), day = String(d.getDate()).padStart(2, "0");
+  return `${y}-${m}-${day}`;
+}
+function addDays(iso, days) {
+  const [y, m, d] = iso.split("-").map(Number);
+  return localIso(new Date(y, m - 1, d + days));
+}
+function whenLabel(v) {
+  if (v === "today") return "Hoy";
+  if (v === "week") return "Esta semana";
+  if (v === "month") return "Este mes";
+  if (v.includes("..")) {
+    const [a, b] = v.split(".."), y = localIso().slice(0, 4);
+    return a === b ? fmtShort(a, y) : `${fmtShort(a, y)} – ${fmtShort(b, y)}`;
+  }
+  return v;
+}
+function matchesWhen(e, v) {
+  const today = localIso();
+  let from, to;
+  if (v === "today") { from = today; to = today; }
+  else if (v === "week") { from = today; to = addDays(today, 7); }
+  else if (v === "month") { from = today; to = addDays(today, 30); }
+  else if (v.includes("..")) { [from, to] = v.split(".."); }
+  else return true;
+  const s = e.fecha_inicio || "", end = e.fecha_fin || s;
+  return s <= to && end >= from;
+}
 
 function when(e) {
   if (e.fecha_inicio === e.fecha_fin) return fmt(e.fecha_inicio);
@@ -140,6 +191,7 @@ function render() {
   const q = norm($("q").value.trim());
   // dentro de un grupo se suman las opciones (o); entre grupos se combinan (y)
   const list = events.filter(e =>
+    (!sel.when.size || [...sel.when].some(v => matchesWhen(e, v))) &&
     (!sel.cat.size || e.categorias.some(c => sel.cat.has(c))) &&
     (!q || e._search.includes(q)));
   shown = list;
@@ -179,7 +231,52 @@ function init(d) {
   render();
 }
 
-const sel = { cat: new Set() };
+const sel = { when: new Set(), cat: new Set() };
+function renderWhenChips() {
+  const custom = [...sel.when].filter(v => v.includes(".."));
+  const opts = [["today", "Hoy"], ["week", "Esta semana"], ["month", "Este mes"], ...custom.map(v => [v, whenLabel(v)])];
+  $("when").innerHTML = opts.map(([v, label]) =>
+    `<button type="button" class="chip" data-v="${esc(v)}" aria-pressed="${sel.when.has(v)}">${esc(label)}</button>`).join("")
+    + `<button type="button" class="chip" id="when-pick" aria-expanded="${!$("when-custom").hidden}">Elegir fechas</button>`;
+}
+$("when").addEventListener("click", ev => {
+  const b = ev.target.closest(".chip"); if (!b) return;
+  if (b.id === "when-pick") {
+    const open = $("when-custom").hidden;
+    $("when-custom").hidden = !open;
+    b.setAttribute("aria-expanded", open);
+    if (open && !$("when-from").value) {
+      $("when-from").value = localIso();
+      updateWhenApply();
+    }
+    return;
+  }
+  const v = b.dataset.v;
+  const on = b.getAttribute("aria-pressed") !== "true";
+  if (!on && v.includes("..")) {
+    sel.when.delete(v);
+    renderWhenChips();
+  } else {
+    b.setAttribute("aria-pressed", on);
+    sel.when[on ? "add" : "delete"](v);
+  }
+  changed();
+});
+function updateWhenApply() {
+  $("when-apply").disabled = !$("when-from").value && !$("when-to").value;
+}
+$("when-from").addEventListener("input", updateWhenApply);
+$("when-to").addEventListener("input", updateWhenApply);
+$("when-apply").addEventListener("click", () => {
+  let a = $("when-from").value || $("when-to").value;
+  let b = $("when-to").value || $("when-from").value;
+  if (!a || !b) return;
+  if (a > b) [a, b] = [b, a];
+  sel.when.add(`${a}..${b}`);
+  $("when-custom").hidden = true;
+  renderWhenChips();
+  changed();
+});
 function buildChips(id, options) {
   $(id).innerHTML = options.map(([v, label]) =>
     `<button type="button" class="chip" data-v="${esc(v)}" aria-pressed="false">${esc(label)}</button>`).join("");
@@ -195,9 +292,15 @@ function buildChips(id, options) {
 // la configuración de filtros se recuerda en el navegador (localStorage) entre visitas
 let STORE = "agenda.murcia.filtros.v2", TOGGLE_TEXT = "Filtros", ORDER = [];
 function restoreFilters() {
-  let s = {};
-  try { s = JSON.parse(localStorage.getItem(STORE)) || {}; } catch {}
+  let s = null;
+  try { s = JSON.parse(localStorage.getItem(STORE)); } catch {}
+  s = s && typeof s === "object" ? s : {};
   $("q").value = s.q || "";
+  const whenInit = Array.isArray(s.when) ? s.when : ["week"];
+  whenInit.forEach(v => {
+    if (v === "today" || v === "week" || v === "month" || /^\d{4}-\d{2}-\d{2}\.\.\d{4}-\d{2}-\d{2}$/.test(v)) sel.when.add(v);
+  });
+  renderWhenChips();
   ["cat"].forEach(id => document.querySelectorAll(`#${id} .chip`).forEach(b => {
     const on = (s[id] || []).includes(b.dataset.v); // las opciones que ya no existen se ignoran
     b.setAttribute("aria-pressed", on);
@@ -206,15 +309,20 @@ function restoreFilters() {
   updateToggle();
 }
 function updateToggle() {
-  const n = sel.cat.size;
+  const n = sel.when.size + sel.cat.size;
   $("toggle").textContent = n ? `${TOGGLE_TEXT} · ${n}` : TOGGLE_TEXT;
   $("toggle").classList.toggle("on", n > 0);
-  $("active").innerHTML = [...sel.cat].map(v =>
-    `<button type="button" class="sel" data-v="${esc(v)}" aria-label="Quitar ${esc(v)}">${esc(v)} <span aria-hidden="true">×</span></button>`).join("");
+  const whenTags = [...sel.when].map(v => {
+    const label = whenLabel(v);
+    return `<button type="button" class="sel" data-g="when" data-v="${esc(v)}" aria-label="Quitar ${esc(label)}">${esc(label)} <span aria-hidden="true">×</span></button>`;
+  });
+  const catTags = [...sel.cat].map(v =>
+    `<button type="button" class="sel" data-g="cat" data-v="${esc(v)}" aria-label="Quitar ${esc(v)}">${esc(v)} <span aria-hidden="true">×</span></button>`);
+  $("active").innerHTML = [...whenTags, ...catTags].join("");
 }
 function changed() {
   updateToggle();
-  try { localStorage.setItem(STORE, JSON.stringify({ q: $("q").value, cat: [...sel.cat] })); } catch {}
+  try { localStorage.setItem(STORE, JSON.stringify({ q: $("q").value, when: [...sel.when], cat: [...sel.cat] })); } catch {}
   render();
 }
 
@@ -236,24 +344,38 @@ else fetch("events.json", { cache: "no-store" })
 $("q").addEventListener("input", changed);
 $("active").addEventListener("click", ev => {
   const b = ev.target.closest(".sel"); if (!b) return;
-  sel.cat.delete(b.dataset.v);
-  document.querySelectorAll("#cat .chip").forEach(c => { if (c.dataset.v === b.dataset.v) c.setAttribute("aria-pressed", "false"); });
+  const g = b.dataset.g, v = b.dataset.v;
+  sel[g].delete(v);
+  if (g === "when" && v.includes("..")) {
+    renderWhenChips();
+  } else {
+    document.querySelectorAll(`#${g} .chip`).forEach(c => { if (c.dataset.v === v) c.setAttribute("aria-pressed", "false"); });
+  }
   changed();
 });
+const isDesktop = () => window.matchMedia("(min-width: 640px)").matches;
+if (isDesktop()) {
+  $("panel").hidden = false;
+  $("toggle").setAttribute("aria-expanded", "true");
+}
 $("toggle").addEventListener("click", () => {
   const open = $("panel").hidden;
   $("panel").hidden = !open;
   $("toggle").setAttribute("aria-expanded", open);
 });
 document.addEventListener("click", ev => {
+  if (isDesktop()) return;
   // composedPath: al pulsar una etiqueta «×» el botón ya no está en el DOM cuando llega el evento
   if ($("panel").hidden || ev.composedPath().some(n => ["panel", "toggle", "active"].includes(n.id))) return;
   $("panel").hidden = true;
   $("toggle").setAttribute("aria-expanded", "false");
 });
 $("clear").addEventListener("click", () => {
+  sel.when.clear();
   sel.cat.clear();
+  renderWhenChips();
   document.querySelectorAll(".chip").forEach(b => b.setAttribute("aria-pressed", "false"));
+  $("when-custom").hidden = true;
   changed();
 });
 

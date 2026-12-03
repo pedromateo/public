@@ -439,6 +439,32 @@ def within_horizon(e, today, cfg):
     return e["fecha_inicio"] <= (today + timedelta(days=days)).isoformat()
 
 
+def load_manual_events(today, path="manual_events.json"):
+    """Carga eventos curados manualmente desde manual_events.json (si existe) y descarta los ya pasados."""
+    try:
+        with open(path, encoding="utf-8") as f:
+            items = json.load(f)
+    except (FileNotFoundError, ValueError):
+        return []
+    out = []
+    for e in items:
+        if not e.get("titulo") or not e.get("fecha_inicio"):
+            continue
+        fin = e.get("fecha_fin") or e["fecha_inicio"]
+        if fin < today.isoformat():
+            continue
+        ev = {
+            **e,
+            "fecha_fin": fin,
+            "localidad": e.get("localidad") or "Murcia",
+            "fuente": e.get("fuente") or "manual",
+            "tipo": e.get("categorias") or e.get("tipo") or "Otros",
+        }
+        ev.pop("categorias", None)
+        out.append(ev)
+    return out
+
+
 def merge_with_existing(new_events, path, today):
     """Fusiona la búsqueda actual con el JSON previo: añade nuevos, actualiza/completa
     los existentes y elimina los ya terminados."""
@@ -511,7 +537,12 @@ def finalize_and_write(events, out_path, today):
     events = [e for e in events if within_horizon(e, today, cfg)]
     for e in events:
         e["fecha_orden"] = max(e["fecha_inicio"], today.isoformat())
-    out = sorted(events, key=lambda e: (e["fecha_orden"], e["horario"] or "99", e["titulo"]))
+    out = sorted(events, key=lambda e: (
+        e["fecha_orden"],
+        (date.fromisoformat(e["fecha_fin"]) - date.fromisoformat(e["fecha_inicio"])).days,
+        e["horario"] or "99",
+        e["titulo"],
+    ))
     data = {"generado": today.isoformat(), "total": len(out), "web": CONFIG.get("web", {}), "eventos": out}
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
@@ -540,7 +571,11 @@ def main():
             sys.exit(1)
         for e in loaded:
             e["tipo"] = e.pop("categorias", None) or e.get("tipo") or "Otros"
-        finalize_and_write(loaded, args.out, today)
+        by_key = {event_key(e): e for e in loaded}
+        manual_path = os.path.join(os.path.dirname(args.out) or ".", "manual_events.json")
+        for m in load_manual_events(today, manual_path):
+            by_key.setdefault(event_key(m), m)
+        finalize_and_write(list(by_key.values()), args.out, today)
         return
 
     def murciaturistica():
@@ -585,7 +620,8 @@ def main():
         # los eventos en curso se ordenan como si empezaran el día de generación
         e["fecha_orden"] = max(e["fecha_inicio"], today.isoformat())
 
-    merged = merge_with_existing(events, args.out, today)
+    manual_path = os.path.join(os.path.dirname(args.out) or ".", "manual_events.json")
+    merged = merge_with_existing(events + load_manual_events(today, manual_path), args.out, today)
     finalize_and_write(merged, args.out, today)
 
 
