@@ -81,7 +81,7 @@ def test_grid_y_sin_desbordamiento(app):
 
 # ---------------------------------------------------------------- buscador
 def test_buscador(app):
-    expect(app.locator("#q")).to_have_attribute("placeholder", "Buscar: Sala REM…")
+    expect(app.locator("#q")).to_have_attribute("placeholder", "Sala REM")
     app.fill("#q", "descripcion de concierto")
     expect(app.locator("#q")).to_have_attribute("placeholder", "")
     expect(cards(app)).to_have_count(1)
@@ -94,7 +94,7 @@ def test_buscador(app):
     expect(app.locator("#count")).to_have_text("0 eventos")
 
     app.fill("#q", "")
-    expect(app.locator("#q")).to_have_attribute("placeholder", "Buscar: Sala REM…")
+    expect(app.locator("#q")).to_have_attribute("placeholder", "Sala REM")
     expect(cards(app)).to_have_count(5)
 
 
