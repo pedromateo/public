@@ -355,7 +355,7 @@ else fetch("events.json", { cache: "no-store" })
 const HINTS = ["Sala REM", "Tributo", "Filmoteca", "Exposición", "Cuento", "Mamba"];
 let hintIdx = 0;
 function updatePlaceholder() {
-  $("q").placeholder = $("q").value ? "" : HINTS[hintIdx];
+  $("q").placeholder = $("q").value ? "" : `Escribe "${HINTS[hintIdx]}"...`;
 }
 updatePlaceholder();
 setInterval(() => {
