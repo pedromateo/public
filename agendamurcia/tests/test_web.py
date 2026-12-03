@@ -58,10 +58,15 @@ def test_carga_cabecera_y_tarjetas(app):
     expect(cards(app).nth(3)).to_contain_text("20:00; 21:00")
 
     app.set_viewport_size(MOVIL)
-    app.evaluate("document.body.style.minHeight='4000px'; window.scrollTo(0, 800)")
     h = app.locator("header")
     assert h.evaluate("e => getComputedStyle(e).position") == "sticky"
     assert float(h.evaluate("e => getComputedStyle(e).paddingTop").removesuffix("px")) >= 12
+    app.evaluate("document.body.style.minHeight='4000px'; document.body.offsetHeight; window.scrollTo(0, 100)")
+    expect(app.locator("#panel")).to_be_hidden()
+    app.evaluate("window.scrollTo(0, 800)")
+    expect(h).to_have_class("hide")
+    app.evaluate("window.scrollTo(0, 700)")
+    expect(h).not_to_have_class("hide")
 
 
 def test_grid_y_sin_desbordamiento(app):
@@ -76,7 +81,9 @@ def test_grid_y_sin_desbordamiento(app):
 
 # ---------------------------------------------------------------- buscador
 def test_buscador(app):
+    expect(app.locator("#q")).to_have_attribute("placeholder", "Buscar: Sala REM…")
     app.fill("#q", "descripcion de concierto")
+    expect(app.locator("#q")).to_have_attribute("placeholder", "")
     expect(cards(app)).to_have_count(1)
     expect(app.locator("#count")).to_have_text("1 evento")
     app.fill("#q", "sala rem")
@@ -87,6 +94,7 @@ def test_buscador(app):
     expect(app.locator("#count")).to_have_text("0 eventos")
 
     app.fill("#q", "")
+    expect(app.locator("#q")).to_have_attribute("placeholder", "Buscar: Sala REM…")
     expect(cards(app)).to_have_count(5)
 
 
@@ -101,6 +109,9 @@ def test_panel_escritorio_y_movil(app, page, site):
     expect(app.locator("#panel")).to_be_hidden()
     expect(app.locator("#toggle")).to_have_attribute("aria-expanded", "false")
     abrir_filtros(app)
+    app.evaluate("document.body.style.minHeight='4000px'; window.scrollTo(0, 60)")
+    expect(app.locator("#panel")).to_be_hidden()
+    expect(app.locator("#toggle")).to_have_attribute("aria-expanded", "false")
 
     # En móvil arranca colapsado y se cierra al pulsar fuera, en una tarjeta o en toggle
     page.set_viewport_size(MOVIL)
@@ -119,6 +130,10 @@ def test_panel_escritorio_y_movil(app, page, site):
 
     abrir_filtros(page)
     page.click("#toggle")
+    expect(page.locator("#panel")).to_be_hidden()
+
+    abrir_filtros(page)
+    page.evaluate("document.body.style.minHeight='4000px'; window.scrollTo(0, 60)")
     expect(page.locator("#panel")).to_be_hidden()
 
 
@@ -230,13 +245,31 @@ def test_cuando_hoy_semana_mes_y_fechas_personalizadas(page, site):
     page.click("#clear")
     page.click("#when-pick")
     expect(page.locator("#when-custom")).to_be_visible()
+    page.evaluate("() => { window.__picker = false; document.getElementById('when-to').showPicker = () => { window.__picker = true; }; }")
     page.fill("#when-from", d(14))
+    page.wait_for_function("() => window.__picker")
+    assert page.evaluate("document.activeElement.id") == "when-to"
     page.fill("#when-to", d(16))
     page.click("#when-apply")
     expect(page.locator("#when-custom")).to_be_hidden()
     expect(cards(page)).to_have_count(1)
     assert cards(page).locator("h2").all_inner_texts() == ["Evento Mes"]
     expect(page.locator("#active .sel")).to_have_count(1)
+
+    # Añadir otra fecha personalizada reemplaza la anterior (no duplica)
+    page.click("#when-pick")
+    page.fill("#when-from", d(0))
+    page.fill("#when-to", d(0))
+    page.click("#when-apply")
+    expect(page.locator("#active .sel")).to_have_count(1)
+    expect(cards(page)).to_have_count(1)
+    assert cards(page).locator("h2").all_inner_texts() == ["Evento Hoy"]
+
+    # Restaurar rango d(14)..d(16) para comprobar persistencia y ×
+    page.click("#when-pick")
+    page.fill("#when-from", d(14))
+    page.fill("#when-to", d(16))
+    page.click("#when-apply")
 
     # Persiste en localStorage y se quita con ×
     page.reload()

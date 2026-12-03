@@ -214,7 +214,6 @@ function applyWeb(w) {
     document.title = (w.titulo_negrita || "") + (w.titulo_resto || "");
   }
   if (w.descripcion) document.querySelector('meta[name="description"]').content = w.descripcion;
-  if (w.buscador_placeholder) $("q").placeholder = w.buscador_placeholder;
   if (w.texto_boton_filtros) TOGGLE_TEXT = w.texto_boton_filtros;
   if (w.clave_almacenamiento) STORE = w.clave_almacenamiento;
   if (w.ancho_minimo_tarjeta_px) document.documentElement.style.setProperty("--card-min", w.ancho_minimo_tarjeta_px + "px");
@@ -271,8 +270,10 @@ $("when-from").addEventListener("change", () => {
   updateWhenApply();
   if (!$("when-from").value) return;
   const to = $("when-to");
-  to.focus();
-  try { to.showPicker?.(); } catch {}
+  setTimeout(() => {
+    to.focus();
+    try { to.showPicker?.(); } catch {}
+  }, 80);
 });
 $("when-to").addEventListener("input", updateWhenApply);
 $("when-apply").addEventListener("click", () => {
@@ -280,6 +281,7 @@ $("when-apply").addEventListener("click", () => {
   let b = $("when-to").value || $("when-from").value;
   if (!a || !b) return;
   if (a > b) [a, b] = [b, a];
+  for (const v of [...sel.when]) if (v.includes("..")) sel.when.delete(v);
   sel.when.add(`${a}..${b}`);
   $("when-custom").hidden = true;
   renderWhenChips();
@@ -304,6 +306,7 @@ function restoreFilters() {
   try { s = JSON.parse(localStorage.getItem(STORE)); } catch {}
   s = s && typeof s === "object" ? s : {};
   $("q").value = s.q || "";
+  updatePlaceholder();
   const whenInit = Array.isArray(s.when) ? s.when : ["week"];
   whenInit.forEach(v => {
     if (v === "today" || v === "week" || v === "month" || /^\d{4}-\d{2}-\d{2}\.\.\d{4}-\d{2}-\d{2}$/.test(v)) sel.when.add(v);
@@ -349,7 +352,18 @@ else fetch("events.json", { cache: "no-store" })
   .then(init)
   .catch(() => { $("grid").innerHTML = `<div class="empty">No se pudieron cargar los eventos.</div>`; });
 
-$("q").addEventListener("input", changed);
+const HINTS = ["Sala REM", "Tributo", "Filmoteca", "Exposición", "Cuento", "Mamba"];
+let hintIdx = 0;
+function updatePlaceholder() {
+  $("q").placeholder = $("q").value ? "" : `Buscar: ${HINTS[hintIdx]}…`;
+}
+updatePlaceholder();
+setInterval(() => {
+  if ($("q").value) return;
+  hintIdx = (hintIdx + 1) % HINTS.length;
+  updatePlaceholder();
+}, 5000);
+$("q").addEventListener("input", () => { updatePlaceholder(); changed(); });
 $("active").addEventListener("click", ev => {
   const b = ev.target.closest(".sel"); if (!b) return;
   const g = b.dataset.g, v = b.dataset.v;
