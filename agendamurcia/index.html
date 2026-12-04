@@ -185,14 +185,25 @@ function when(e) {
   return `${fmt(e.fecha_inicio)} – ${fmt(e.fecha_fin)}`;
 }
 
-let shown = [];
+let shown = [], lastDay = localIso();
 function render() {
+  const today = localIso();
+  lastDay = today;
   const q = norm($("q").value.trim());
+  const ordDate = e => ((e.fecha_inicio || "") > today ? e.fecha_inicio : today);
+  const dur = e => (e.fecha_inicio && e.fecha_fin ? (Date.parse(e.fecha_fin) - Date.parse(e.fecha_inicio)) / 86400000 : 0);
+  const cmp = (a, b) => (a < b ? -1 : a > b ? 1 : 0);
   // dentro de un grupo se suman las opciones (o); entre grupos se combinan (y)
   const list = events.filter(e =>
+    (e.fecha_fin || e.fecha_inicio || "") >= today &&
     (!sel.when.size || [...sel.when].some(v => matchesWhen(e, v))) &&
     (!sel.cat.size || e.categorias.some(c => sel.cat.has(c))) &&
-    (!q || e._search.includes(q)));
+    (!q || e._search.includes(q)))
+    .sort((a, b) =>
+      cmp(ordDate(a), ordDate(b)) ||
+      dur(a) - dur(b) ||
+      cmp(a.horario || "99", b.horario || "99") ||
+      cmp(a.titulo || "", b.titulo || ""));
   shown = list;
   $("count").textContent = `${list.length} evento${list.length === 1 ? "" : "s"}`;
   $("grid").innerHTML = list.length ? list.map((e, i) => `
@@ -220,7 +231,7 @@ function applyWeb(w) {
 
 function init(d) {
   applyWeb(d.web || {});
-  // events.json ya viene filtrado y ordenado cronológicamente; la web solo lo muestra
+  // events.json viene ordenado cronológicamente y render() reordena con el día actual del navegador
   events = d.eventos
     .map(e => ({ ...e, categorias: e.categorias, _search: norm([e.titulo, e.subtitulo, e.descripcion, e.lugar, e.localidad, e.categorias, e.precio, e.horario].join(" ")) }));
   const rank = t => (ORDER.indexOf(t) + 1) || 999; // las no listadas van al final, por orden alfabético
@@ -390,6 +401,9 @@ document.addEventListener("click", ev => {
 });
 const header = document.querySelector("header");
 let lastY = window.scrollY;
+document.addEventListener("visibilitychange", () => {
+  if (!document.hidden && localIso() !== lastDay) render();
+});
 window.addEventListener("scroll", () => {
   const y = window.scrollY;
   if (!$("panel").hidden) {

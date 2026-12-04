@@ -44,7 +44,7 @@ def test_carga_cabecera_y_tarjetas(app):
     assert img["x"] + img["width"] <= title["x"] + 1
 
     assert cards(app).locator("h2").all_inner_texts() == [
-        "Musical Romea", "Concierto Rock", "Cuentos de Navidad", "Hamlet <b>", "Expo Fuensanta"
+        "Musical Romea", "Expo Fuensanta", "Concierto Rock", "Cuentos de Navidad", "Hamlet <b>"
     ]
     assert app.locator(".card h2", has_text="Hamlet").inner_html() == "Hamlet &lt;b&gt;"
 
@@ -53,9 +53,9 @@ def test_carga_cabecera_y_tarjetas(app):
     expect(c0).to_contain_text("20:00")
     expect(c0).to_contain_text("Teatro Romea, Murcia")
     expect(c0).to_contain_text("10 €")
-    expect(cards(app).nth(2)).not_to_contain_text("Precio:")
-    expect(cards(app).nth(3)).to_contain_text("–")
-    expect(cards(app).nth(3)).to_contain_text("20:00; 21:00")
+    expect(cards(app).nth(3)).not_to_contain_text("Precio:")
+    expect(cards(app).nth(4)).to_contain_text("–")
+    expect(cards(app).nth(4)).to_contain_text("20:00; 21:00")
 
     app.set_viewport_size(MOVIL)
     h = app.locator("header")
@@ -212,6 +212,7 @@ def test_cuando_hoy_semana_mes_y_fechas_personalizadas(page, site):
         "total": 4,
         "web": site["data"]["web"],
         "eventos": [
+            {**site["data"]["eventos"][0], "titulo": "Evento Pasado", "fecha_inicio": d(-1), "fecha_fin": d(-1), "fecha_orden": d(-1)},
             {**site["data"]["eventos"][0], "titulo": "Evento Hoy", "fecha_inicio": d(0), "fecha_fin": d(0), "fecha_orden": d(0)},
             {**site["data"]["eventos"][1], "titulo": "Evento Semana", "fecha_inicio": d(3), "fecha_fin": d(3), "fecha_orden": d(3)},
             {**site["data"]["eventos"][2], "titulo": "Evento Mes", "fecha_inicio": d(15), "fecha_fin": d(15), "fecha_orden": d(15)},
@@ -329,7 +330,7 @@ def test_modal_contenido_y_enlaces(app):
     expect(m.locator(".url a")).to_have_count(1)
     app.get_by_role("button", name="Volver").click()
 
-    abrir_modal(app, 3)
+    abrir_modal(app, 4)
     assert app.locator("#m-title").inner_html() == "Hamlet &lt;b&gt;"
     app.get_by_role("button", name="Volver").click()
 
