@@ -57,7 +57,13 @@ def test_carga_cabecera_y_tarjetas(app):
     expect(cards(app).nth(4)).to_contain_text("–")
     expect(cards(app).nth(4)).to_contain_text("20:00; 21:00")
 
+    app.set_viewport_size(ESCRITORIO)
+    assert app.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
+    assert len({round(c.bounding_box()["x"]) for c in cards(app).all()}) > 1
+
     app.set_viewport_size(MOVIL)
+    assert app.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
+    assert len({round(c.bounding_box()["x"]) for c in cards(app).all()}) == 1
     h = app.locator("header")
     assert h.evaluate("e => getComputedStyle(e).position") == "sticky"
     assert float(h.evaluate("e => getComputedStyle(e).paddingTop").removesuffix("px")) >= 12
@@ -67,16 +73,6 @@ def test_carga_cabecera_y_tarjetas(app):
     expect(h).to_have_class("hide")
     app.evaluate("window.scrollTo(0, 700)")
     expect(h).not_to_have_class("hide")
-
-
-def test_grid_y_sin_desbordamiento(app):
-    app.set_viewport_size(MOVIL)
-    assert app.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
-    assert len({round(c.bounding_box()["x"]) for c in cards(app).all()}) == 1
-
-    app.set_viewport_size(ESCRITORIO)
-    assert app.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
-    assert len({round(c.bounding_box()["x"]) for c in cards(app).all()}) > 1
 
 
 # ---------------------------------------------------------------- buscador
@@ -162,9 +158,6 @@ def test_chips_orden_multiseleccion_y_etiquetas(app):
     expect(cards(app)).to_have_count(5)
     expect(app.locator("#toggle")).to_have_text("Filtros · 1")
 
-
-def test_quitar_todos_los_filtros(app):
-    abrir_filtros(app)
     chip(app, "Música").click()
     chip(app, "Teatro").click()
     app.click("#clear")
@@ -178,7 +171,7 @@ def test_quitar_todos_los_filtros(app):
     expect(app.locator("#toggle")).to_have_text("Filtros")
 
 
-def test_filtros_persisten_en_localstorage(app):
+def test_filtros_localstorage_persistencia_y_errores(app):
     abrir_filtros(app)
     chip(app, "Música").click()
     app.fill("#q", "rock")
@@ -190,8 +183,6 @@ def test_filtros_persisten_en_localstorage(app):
     expect(cards(app)).to_have_count(1)
     expect(app.locator("#active .sel")).to_have_text(["Esta semana ×", "Música ×"])
 
-
-def test_localstorage_invalido_no_rompe(app):
     app.evaluate("localStorage.setItem('test.filtros', JSON.stringify({q:'', when:[], cat:['Fantasma']}))")
     app.reload()
     app.wait_for_selector(".card")
@@ -325,14 +316,17 @@ def test_modal_contenido_y_enlaces(app):
     expect(links.first).to_have_attribute("href", "https://example.com/Musical-Romea")
     expect(links.nth(1)).to_have_attribute("href", "https://tickets.example.com/romea")
     app.get_by_role("button", name="Volver").click()
+    expect(m).to_be_hidden()
 
     abrir_modal(app, 1)
     expect(m.locator(".url a")).to_have_count(1)
     app.get_by_role("button", name="Volver").click()
+    expect(m).to_be_hidden()
 
     abrir_modal(app, 4)
     assert app.locator("#m-title").inner_html() == "Hamlet &lt;b&gt;"
     app.get_by_role("button", name="Volver").click()
+    expect(m).to_be_hidden()
 
     abrir_filtros(app)
     chip(app, "Infantil").click()
@@ -368,25 +362,21 @@ def test_modal_cierre_y_navegacion(app):
     expect(app.locator("#active .sel")).to_have_text(["Esta semana ×", "Música ×"])
 
 
-def test_modal_responsive_y_compartir_boton(app):
+def test_modal_responsive_y_compartir(app):
     app.set_viewport_size(MOVIL)
-    abrir_modal(app)
+    abrir_modal(app, 0)
     box = app.locator("#modal").bounding_box()
     assert box["width"] >= MOVIL["width"] - 1 and box["height"] >= MOVIL["height"] - 1
     expect(app.get_by_role("button", name="Volver")).to_be_in_viewport()
     app.get_by_role("button", name="Volver").click()
 
     app.set_viewport_size(ESCRITORIO)
-    abrir_modal(app)
+    abrir_modal(app, 0)
     m = app.locator("#modal").bounding_box()
     assert m["width"] <= 641 and m["width"] < ESCRITORIO["width"] - 100
     b = app.locator("#m-share").bounding_box()
     assert b["x"] > m["x"] + m["width"] / 2 and b["y"] < m["y"] + 80
     assert b["width"] <= 40 and app.locator("#m-share svg").count() == 1
-
-
-def test_compartir(app):
-    abrir_modal(app, 0)
 
     # Fallo de portapapeles
     app.evaluate("""() => {
@@ -419,20 +409,8 @@ def test_compartir(app):
 
 
 # ---------------------------------------------------------------- robustez
-def test_fallback_a_events_json_sin_events_js(page, site):
-    page.route("**/events.js", lambda r: r.fulfill(status=404, body=""))
-    page.goto(site["url"] + "/index.html")
-    expect(cards(page)).to_have_count(5)
-
-
-def test_mensaje_de_error_si_no_hay_datos(page, site):
-    page.route("**/events.js", lambda r: r.fulfill(status=404, body=""))
-    page.route("**/events.json", lambda r: r.fulfill(status=500, body="x"))
-    page.goto(site["url"] + "/index.html")
-    expect(page.locator(".empty")).to_have_text("No se pudieron cargar los eventos.")
-
-
-def test_refresco_siempre_descarga_events_json_sin_cache(page, site):
+def test_carga_de_datos_y_fallbacks(page, site):
+    # Fallback a events.json si falta events.js, y refresco sin caché
     data2 = json.loads(json.dumps(site["data"]))
     data2["eventos"] = data2["eventos"][:2]
     calls = []
@@ -444,12 +422,55 @@ def test_refresco_siempre_descarga_events_json_sin_cache(page, site):
                       headers={"Cache-Control": "public, max-age=3600"},
                       body=json.dumps(payload))
 
+    page.route("**/events.js", lambda r: r.fulfill(status=404, body=""))
     page.route("**/events.json", handler)
     page.goto(site["url"] + "/index.html")
     expect(cards(page)).to_have_count(5)
     page.reload()
     expect(cards(page)).to_have_count(2)
     assert len(calls) == 2
+
+    # Mensaje de error si fallan ambos
+    page.unroute("**/events.json")
+    page.route("**/events.json", lambda r: r.fulfill(status=500, body="x"))
+    page.goto(site["url"] + "/index.html")
+    expect(page.locator(".empty")).to_have_text("No se pudieron cargar los eventos.")
+
+
+def test_orden_por_duracion_y_hora_con_json_desfasado(page, site):
+    """Con un JSON generado en un día previo, los eventos en curso no deben adelantar a los de hoy."""
+    from datetime import date, timedelta
+    hoy = date.today()
+    d = lambda n: (hoy + timedelta(days=n)).isoformat()
+    base = {k: v for k, v in site["data"]["eventos"][0].items()}
+
+    def ev(titulo, ini, fin=None, horario="20:00", fecha_orden=None):
+        return {**base, "titulo": titulo, "fecha_inicio": ini, "fecha_fin": fin or ini,
+                "fecha_texto": ini, "horario": horario, "fecha_orden": fecha_orden or ini}
+
+    payload = {
+        **site["data"],
+        "generado": d(-1),
+        "eventos": [
+            ev("Expo en curso", d(-5), d(30), horario="10:00", fecha_orden=d(-1)),
+            ev("Festival 3 días", d(-1), d(2), horario="18:00", fecha_orden=d(-1)),
+            ev("Evento sin hora", d(0), horario=None),
+            ev("Concierto tarde", d(0), horario="22:00"),
+            ev("Concierto temprano", d(0), horario="19:00"),
+            ev("Concierto mañana", d(1), horario="18:00"),
+        ],
+    }
+    page.route("**/events.json", lambda r: r.fulfill(
+        status=200, content_type="application/json", body=json.dumps(payload)))
+    page.goto(site["url"] + "/index.html")
+    assert cards(page).locator("h2").all_inner_texts() == [
+        "Concierto temprano",
+        "Concierto tarde",
+        "Evento sin hora",
+        "Festival 3 días",
+        "Expo en curso",
+        "Concierto mañana",
+    ]
 
 
 def test_web_real_con_events_json_del_proyecto():

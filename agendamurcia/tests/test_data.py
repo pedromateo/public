@@ -33,11 +33,6 @@ def test_categorias_validas_y_sin_otros():
         assert "Otros" not in e["categorias"], e["titulo"]
 
 
-def test_clasica_concierto_cuentos_ya_no_existen():
-    usadas = {c for e in EVENTS for c in e["categorias"]}
-    assert not usadas & {"Clásica", "Concierto", "Cuentos", "Otros"}
-
-
 def test_fechas_coherentes():
     iso = re.compile(r"^\d{4}-\d{2}-\d{2}$")
     for e in EVENTS:
