@@ -211,7 +211,10 @@ class MarketAnalyzer:
         self.model_name = model_name
         self.client = None
         if self.api_key:
-            self.client = genai.Client(api_key=self.api_key)
+            self.client = genai.Client(
+                api_key=self.api_key,
+                http_options=types.HttpOptions(timeout=180_000),
+            )
 
     def analyze_transcripts(self, videos: List[Dict[str, Any]], date_str: Optional[str] = None) -> Dict[str, Any]:
         """Envía las transcripciones acumuladas a Gemini para sintetizar el informe."""

@@ -1,5 +1,94 @@
 [
   {
+    "date": "2026-12-04",
+    "sentimiento_general": "Cautela",
+    "summary_snippet": "• Tono dominante de cautela táctica y elevada selectividad en las mesas de análisis, con una clara divergencia entre la solidez de la renta variable europea y la acusada inestabilidad del sector tecnológico en Wall Stree...",
+    "top_stocks": [
+      "Iberdrola (4)",
+      "Logista (3)",
+      "Endesa (3)",
+      "Inditex (3)"
+    ],
+    "detail_url": "reports/html/report-2026-12-04.html",
+    "pdf_url": "reports/pdf/informe-2026-12-04.pdf",
+    "audio_url": "reports/audio/podcast-2026-12-04.mp3",
+    "videos_count": 8,
+    "fuentes_consultadas": [
+      {
+        "id": "tmnOVyPVliE",
+        "title": "#Consultorio | Alphabet o Applied Materials, valores \"atractivos\" para comprar",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-04",
+        "url": "https://www.youtube.com/watch?v=tmnOVyPVliE",
+        "char_count": 21125,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "08LSINUHgxs",
+        "title": "Consultorio | ¿Momento de especular con Bitcoin? Lo analizamos con R. Moro y J. del Canto",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-04",
+        "url": "https://www.youtube.com/watch?v=08LSINUHgxs",
+        "char_count": 20355,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "s24GNxQg6m4",
+        "title": "Los verdaderos motivos de la caída de Bitcoin, con A. Iturralde",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-04",
+        "url": "https://www.youtube.com/watch?v=s24GNxQg6m4",
+        "char_count": 19979,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "mL0CrdwxRaE",
+        "title": "#Consultorio | El sector salud, el claro ganador de este 2026: ¿Es tarde para entrar?",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-03",
+        "url": "https://www.youtube.com/watch?v=mL0CrdwxRaE",
+        "char_count": 22705,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "4h4OzUSzCxw",
+        "title": "Alarma en bitcóin y en el Nasdaq, con J. Alfayate",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-03",
+        "url": "https://www.youtube.com/watch?v=4h4OzUSzCxw",
+        "char_count": 15269,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "vpBc9Chinpg",
+        "title": "Top 3 Mejores Acciones Para COMPRAR AHORA (Muy Baratas Para Ignorarlas)",
+        "channel": "Visionarios Bolsa",
+        "date_formatted": "2026-12-03",
+        "url": "https://www.youtube.com/watch?v=vpBc9Chinpg",
+        "char_count": 28258,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "eDuNtRK6Nzg",
+        "title": "#Consultorio | Inditex firma un tercer trimestre de récord, ¿es tarde para entrar?",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-02",
+        "url": "https://www.youtube.com/watch?v=eDuNtRK6Nzg",
+        "char_count": 23951,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "PPqTD5_l-kI",
+        "title": "Consultorio | Las mejores oportunidades en la bolsa española con R. Moro",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-02",
+        "url": "https://www.youtube.com/watch?v=PPqTD5_l-kI",
+        "char_count": 16831,
+        "status": "Transcrito completo"
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "sentimiento_general": "Neutral",
     "summary_snippet": "• Sentimiento de mercado mixto tras el reciente susto tecnológico y el periodo de alta volatilidad, evolucionando desde el pesimismo extremo hacia una neutralidad constructiva y de estricta selectividad.\n• Los analistas ...",
