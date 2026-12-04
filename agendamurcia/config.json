@@ -167,12 +167,16 @@
     "Gastronomía"
    ],
    "Russingers": "Música",
-   "Nadine Sierra y la Orchestre de L Opéra Royal de Versailles": "Música"
+   "Nadine Sierra y la Orchestre de L Opéra Royal de Versailles": "Música",
+   "HUELLA Y MEMORIA. Paco Rabal": "Exposiciones",
+   "Raül Refree & Maria Mazzotta // el Pantorrillas": "Música"
   },
   "excluir": [
    "Clinic de Navidad",
    "La Femme y los Fatales",
-   "Ciclo Auditorio 2026-2027"
+   "Ciclo Auditorio 2026-2027",
+   "Pilates en las Fortalezas del Rey Lobo",
+   "Yoga y meditación en movimiento en las Fortalezas del Rey Lobo"
   ]
  },
  "recintos": {
@@ -206,7 +210,12 @@
    "plaza belluga": "Plaza del Cardenal Belluga",
    "plaza de la constitucion monteagudo": "Plaza de la Constitución Monteagudo",
    "16": "Recinto de la FICA",
-   "19": "Federación de Peñas Huertanas"
+   "19": "Federación de Peñas Huertanas",
+   "la fica": "Recinto de la FICA",
+   "filmoteca regional francisco rabal": "Filmoteca Regional",
+   "plaza apóstoles": "Plaza de los Apóstoles",
+   "plaza san bartolomé": "Plaza de San Bartolomé",
+   "plazas san bartolomé": "Plaza de San Bartolomé"
   }
  }
 }
