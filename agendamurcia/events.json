@@ -1714,10 +1714,10 @@
       "enlace": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53656-DETALLE_EVENTO",
       "fuente": "filmotecamurcia.carm.es",
       "fecha_orden": "2026-12-12",
+      "karma": 41,
       "categorias": [
         "Cine"
-      ],
-      "karma": 41
+      ]
     },
     {
       "titulo": "LA MUJER Y EL PELELE - Centenario del Lyceum Club",
@@ -1734,10 +1734,10 @@
       "enlace": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53657-DETALLE_EVENTO",
       "fuente": "filmotecamurcia.carm.es",
       "fecha_orden": "2026-12-12",
+      "karma": 41,
       "categorias": [
         "Cine"
-      ],
-      "karma": 41
+      ]
     },
     {
       "titulo": "I Encuentro Inclusivo y Mercadillo Solidario ‘Iguales en Murcia'",
@@ -6184,7 +6184,7 @@
       "enlace": "https://www.ticketmaster.es/event/125643007?brand=base_mb_es",
       "fuente": "salamamba.com",
       "fecha_orden": "2027-02-12",
-      "karma": 80,
+      "karma": 65,
       "categorias": [
         "Música"
       ]
@@ -6632,26 +6632,6 @@
       ]
     },
     {
-      "titulo": "Niños",
-      "subtitulo": "Concierto",
-      "descripcion": null,
-      "fecha_inicio": "2027-02-26",
-      "fecha_fin": "2027-02-26",
-      "fecha_texto": "2027-02-26",
-      "horario": "21:30",
-      "lugar": "La Yesería, Murcia",
-      "localidad": "Murcia",
-      "precio": "Desde 16 €",
-      "enlace_entradas": "https://compralaentrada.com/event/ninos-murcia-2027",
-      "enlace": "https://compralaentrada.com/event/ninos-murcia-2027",
-      "fuente": "compralaentrada.com",
-      "fecha_orden": "2027-02-26",
-      "karma": 87,
-      "categorias": [
-        "Música"
-      ]
-    },
-    {
       "titulo": "Puño Dragón",
       "subtitulo": null,
       "descripcion": null,
@@ -6667,6 +6647,26 @@
       "fuente": "compralaentrada.com",
       "fecha_orden": "2027-02-26",
       "karma": 74,
+      "categorias": [
+        "Música"
+      ]
+    },
+    {
+      "titulo": "Niños",
+      "subtitulo": "Concierto",
+      "descripcion": null,
+      "fecha_inicio": "2027-02-26",
+      "fecha_fin": "2027-02-26",
+      "fecha_texto": "2027-02-26",
+      "horario": "21:30",
+      "lugar": "La Yesería, Murcia",
+      "localidad": "Murcia",
+      "precio": "Desde 16 €",
+      "enlace_entradas": "https://compralaentrada.com/event/ninos-murcia-2027",
+      "enlace": "https://compralaentrada.com/event/ninos-murcia-2027",
+      "fuente": "compralaentrada.com",
+      "fecha_orden": "2027-02-26",
+      "karma": 72,
       "categorias": [
         "Música"
       ]
@@ -7216,26 +7216,6 @@
       ]
     },
     {
-      "titulo": "Anabel Lee",
-      "subtitulo": "Concierto",
-      "descripcion": null,
-      "fecha_inicio": "2027-03-13",
-      "fecha_fin": "2027-03-13",
-      "fecha_texto": "2027-03-13",
-      "horario": "21:30",
-      "lugar": "La Yesería, Murcia",
-      "localidad": "Murcia",
-      "precio": "Desde 16 €",
-      "enlace_entradas": "https://compralaentrada.com/event/anabel-lee-murcia-2027",
-      "enlace": "https://compralaentrada.com/event/anabel-lee-murcia-2027",
-      "fuente": "compralaentrada.com",
-      "fecha_orden": "2027-03-13",
-      "karma": 87,
-      "categorias": [
-        "Música"
-      ]
-    },
-    {
       "titulo": "Jesus de Nazaret",
       "subtitulo": "Espectáculo",
       "descripcion": null,
@@ -7254,6 +7234,26 @@
       "categorias": [
         "Música",
         "Teatro"
+      ]
+    },
+    {
+      "titulo": "Anabel Lee",
+      "subtitulo": "Concierto",
+      "descripcion": null,
+      "fecha_inicio": "2027-03-13",
+      "fecha_fin": "2027-03-13",
+      "fecha_texto": "2027-03-13",
+      "horario": "21:30",
+      "lugar": "La Yesería, Murcia",
+      "localidad": "Murcia",
+      "precio": "Desde 16 €",
+      "enlace_entradas": "https://compralaentrada.com/event/anabel-lee-murcia-2027",
+      "enlace": "https://compralaentrada.com/event/anabel-lee-murcia-2027",
+      "fuente": "compralaentrada.com",
+      "fecha_orden": "2027-03-13",
+      "karma": 72,
+      "categorias": [
+        "Música"
       ]
     },
     {
