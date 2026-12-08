@@ -123,6 +123,12 @@ def absorb(best, other):
         if len(cats) > 1 and "Otros" in cats:
             cats = [c for c in cats if c != "Otros"]
         best["categorias"] = cats
+    fuentes = list(dict.fromkeys([
+        *(best.get("_fuentes") or ([best["fuente"]] if best.get("fuente") else [])),
+        *(other.get("_fuentes") or ([other["fuente"]] if other.get("fuente") else [])),
+    ]))
+    if fuentes:
+        best["_fuentes"] = fuentes
     return best
 
 

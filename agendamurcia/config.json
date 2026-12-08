@@ -239,5 +239,55 @@
    "plaza san bartolomé": "Plaza de San Bartolomé",
    "plazas san bartolomé": "Plaza de San Bartolomé"
   }
+ },
+ "karma": {
+  "_ayuda": "Cálculo del karma (0-100): importancia estimada del evento. 'manual': título -> puntuación fija (0-100).",
+  "base": 25,
+  "por_fuente_extra": 15,
+  "max_bonus_fuentes": 30,
+  "con_entradas": 8,
+  "con_precio": 3,
+  "bonus_precio": [
+   [60, 18],
+   [40, 14],
+   [25, 10],
+   [15, 5]
+  ],
+  "con_descripcion": 4,
+  "duracion_corta_max_dias": 7,
+  "bonus_duracion_corta": 8,
+  "duracion_larga_min_dias": 30,
+  "penalizacion_duracion_larga": -10,
+  "recintos": {
+   "plaza de toros": 28,
+   "victor villegas": 24,
+   "espacio norte": 24,
+   "recinto de la fica": 24,
+   "teatro romea": 20,
+   "teatro circo": 20,
+   "sala mamba": 16,
+   "garaje beat": 12,
+   "sala rem": 12,
+   "centro parraga": 10,
+   "pupaclown": 10,
+   "teatro bernal": 10,
+   "carcel vieja": 10,
+   "filmoteca": 8,
+   "auditorio de ": 6,
+   "auditorio municipal": 6
+  },
+  "categorias": {
+   "Festivales": 15,
+   "Música": 8,
+   "Teatro": 8,
+   "Danza": 8,
+   "Comedia": 6,
+   "Circo y magia": 5,
+   "Navidad": 5,
+   "Exposiciones": 0,
+   "Talleres": -5,
+   "Visitas": -5
+  },
+  "manual": {}
  }
 }

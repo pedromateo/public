@@ -201,6 +201,7 @@ function render() {
     (!q || e._search.includes(q)))
     .sort((a, b) =>
       cmp(ordDate(a), ordDate(b)) ||
+      (b.karma ?? 0) - (a.karma ?? 0) ||
       dur(a) - dur(b) ||
       cmp(a.horario || "99", b.horario || "99") ||
       cmp(a.titulo || "", b.titulo || ""));

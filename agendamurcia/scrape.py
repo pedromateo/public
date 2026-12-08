@@ -16,7 +16,7 @@ from datetime import date, timedelta
 import requests
 from bs4 import BeautifulSoup
 
-from consolidate import consolidate
+from consolidate import consolidate, norm
 from sources import CONFIG, WORKERS, scrape_all
 
 try:
@@ -511,14 +511,23 @@ KEYWORD_TAGS = {tag: re.compile(p, re.I) for tag, p in _CLS.get("palabras_clave"
 MUSIC_TITLE_ONLY = set(_CLS.get("musica_solo_titulo_en", []))
 MANUAL_TAGS = {k.lower(): ([v] if isinstance(v, str) else v) for k, v in _CLS.get("etiquetas_manuales", {}).items()}
 MANUAL_EXCLUDE = [t.lower() for t in _CLS.get("excluir", [])]
+_KARMA = CONFIG.get("karma", {})
+KARMA_VENUES = {norm(k): v for k, v in _KARMA.get("recintos", {}).items()}
+KARMA_CATS = _KARMA.get("categorias", {})
+KARMA_PRICE_TIERS = sorted(_KARMA.get("bonus_precio", []), key=lambda x: -x[0])
+MANUAL_KARMA = {k.lower(): int(v) for k, v in _KARMA.get("manual", {}).items()}
+
+
+def _match_manual(title, table):
+    t = (title or "").lower()
+    return next((v for k, v in table.items() if t == k or (len(k) >= 12 and t.startswith(k))), None)
 
 
 def etiquetas(e):
     """Etiquetas del evento (puede tener varias y aparecer en varios filtros). La primera es
     el tipo principal; las palabras clave de config.json suman Música, Conferencias, Gastronomía.
     "Otros" se omite si ya hay otra etiqueta."""
-    title = e["titulo"].lower()
-    manual = next((v for k, v in MANUAL_TAGS.items() if title == k or (len(k) >= 12 and title.startswith(k))), None)
+    manual = _match_manual(e["titulo"], MANUAL_TAGS)
     if manual:
         return list(manual)
     tipo = e["tipo"]
@@ -538,6 +547,42 @@ def etiquetas(e):
     return tags
 
 
+def _max_price(precio):
+    if not precio or "gratis" in str(precio).lower():
+        return 0.0
+    nums = [float(x.replace(",", ".")) for x in re.findall(r"\d+(?:[.,]\d+)?", str(precio))]
+    return max((n for n in nums if n < 500), default=0.0)
+
+
+def calcular_karma(e, n_fuentes=1):
+    """Puntuación de importancia (0-100) a partir de señales locales y config.json."""
+    manual = _match_manual(e.get("titulo"), MANUAL_KARMA)
+    if manual is not None:
+        return max(0, min(100, manual))
+    score = _KARMA.get("base", 25)
+    extra_sources = max(0, n_fuentes - 1) * _KARMA.get("por_fuente_extra", 15)
+    score += min(_KARMA.get("max_bonus_fuentes", 30), extra_sources)
+    lugar = norm(e.get("lugar"))
+    score += max((w for k, w in KARMA_VENUES.items() if k in lugar), default=0)
+    cats = e.get("categorias") or []
+    if cats:
+        score += max((KARMA_CATS.get(c, 0) for c in cats), default=0)
+    if e.get("enlace_entradas"):
+        score += _KARMA.get("con_entradas", 8)
+    max_p = _max_price(e.get("precio"))
+    if max_p > 0:
+        score += _KARMA.get("con_precio", 3)
+        score += next((pts for min_p, pts in KARMA_PRICE_TIERS if max_p >= min_p), 0)
+    if len((e.get("descripcion") or "").strip()) >= 80:
+        score += _KARMA.get("con_descripcion", 4)
+    days = (date.fromisoformat(e["fecha_fin"]) - date.fromisoformat(e["fecha_inicio"])).days + 1
+    if days <= _KARMA.get("duracion_corta_max_dias", 7):
+        score += _KARMA.get("bonus_duracion_corta", 8)
+    elif days >= _KARMA.get("duracion_larga_min_dias", 30):
+        score += _KARMA.get("penalizacion_duracion_larga", -10)
+    return max(0, min(100, int(round(score))))
+
+
 def finalize_and_write(events, out_path, today):
     """Limpia lugares, consolida, aplica etiquetas, exclusiones y horizontes y escribe .json y .js."""
     for e in events:
@@ -551,12 +596,15 @@ def finalize_and_write(events, out_path, today):
     for e in events:
         e["categorias"] = etiquetas(e)
         del e["tipo"]
+        n_fuentes = len(e.pop("_fuentes", None) or ([e["fuente"]] if e.get("fuente") else []))
+        e["karma"] = calcular_karma(e, n_fuentes)
     cfg = CONFIG.get("horizontes", {})
-    events = [e for e in events if within_horizon(e, today, cfg)]
+    events = [e for e in events if e["fecha_fin"] >= today.isoformat() and within_horizon(e, today, cfg)]
     for e in events:
         e["fecha_orden"] = max(e["fecha_inicio"], today.isoformat())
     out = sorted(events, key=lambda e: (
         e["fecha_orden"],
+        -e.get("karma", 0),
         (date.fromisoformat(e["fecha_fin"]) - date.fromisoformat(e["fecha_inicio"])).days,
         e["horario"] or "99",
         e["titulo"],
