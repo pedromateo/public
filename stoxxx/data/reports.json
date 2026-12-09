@@ -1,5 +1,67 @@
 [
   {
+    "date": "2026-12-09",
+    "sentimiento_general": "Cautela",
+    "summary_snippet": "• Desacople evidente entre la solidez de las bolsas europeas y la debilidad correctiva de Wall Street.\n• Cautela predominante ante la reunión de la Reserva Federal presidida por K. Warsh y la decisión de tipos de interés...",
+    "top_stocks": [
+      "Indra (2)",
+      "IAG (2)",
+      "ACS (2)",
+      "Grifols (2)"
+    ],
+    "detail_url": "reports/html/report-2026-12-09.html",
+    "pdf_url": "reports/pdf/informe-2026-12-09.pdf",
+    "audio_url": "reports/audio/podcast-2026-12-09.mp3",
+    "videos_count": 5,
+    "fuentes_consultadas": [
+      {
+        "id": "kpBU9j2mNz0",
+        "title": "Consultorio | Indra, ¿empieza a dar vértigo? Esto dice G. Ortega",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-09",
+        "url": "https://www.youtube.com/watch?v=kpBU9j2mNz0",
+        "char_count": 22294,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "z-YTFNjNgSE",
+        "title": "#Consultorio | Estos son los niveles clave en Repsol que invitan a entrar pese a su caída",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-09",
+        "url": "https://www.youtube.com/watch?v=z-YTFNjNgSE",
+        "char_count": 21403,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "bw9Eilm2viY",
+        "title": "Consultorio | Un titulo de la Bolsa española con recorrido ambicioso, según R. Moro",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-09",
+        "url": "https://www.youtube.com/watch?v=bw9Eilm2viY",
+        "char_count": 15213,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "QWJLumiujL4",
+        "title": "Consultorio |  ¿Se ha abierto una oportunidad de compra en ACS? P. Pérez responde.",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-08",
+        "url": "https://www.youtube.com/watch?v=QWJLumiujL4",
+        "char_count": 23673,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "NH-9PlESzZo",
+        "title": "#CONSULTORIO: Nvidia es un \"cisne negro\" que se \"compra\" en tres cartuchos",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-07",
+        "url": "https://www.youtube.com/watch?v=NH-9PlESzZo",
+        "char_count": 24050,
+        "status": "Transcrito completo"
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "sentimiento_general": "Cautela",
     "summary_snippet": "• Tono dominante de cautela táctica y elevada selectividad en las mesas de análisis, con una clara divergencia entre la solidez de la renta variable europea y la acusada inestabilidad del sector tecnológico en Wall Stree...",
