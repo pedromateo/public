@@ -76,6 +76,8 @@ def same_event(a, b):
         return False
     va, vb = venue_key(a), venue_key(b)
     if va != vb:
+        if "murcia" in (va, vb) and related_titles(a["titulo"], b["titulo"]):
+            return True
         # Los teatros municipales (Circo/Romea) publican en su web espectáculos de calle ("A Pie de Calle")
         cross_theater = a.get("fuente") in THEATER_CROSS_SOURCES or b.get("fuente") in THEATER_CROSS_SOURCES
         return bool(cross_theater and related_titles(a["titulo"], b["titulo"]) and _hours_compatible(a, b))
