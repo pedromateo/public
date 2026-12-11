@@ -193,7 +193,8 @@
    "Gala de Premios Creamurcia 2026": "Fiestas",
    "Nil Moliner": "Música",
    "Bandas en el Auditorio": "Música",
-   "LO TEMPLADO Y LA FRIALDAD. Eduardo Hodgson": "Exposiciones"
+   "LO TEMPLADO Y LA FRIALDAD. Eduardo Hodgson": "Exposiciones",
+   "SÍLEX I NEU. Nelo Vinuesa": "Exposiciones"
   },
   "excluir": [
    "Clinic de Navidad",
@@ -243,7 +244,10 @@
    "plaza san bartolomé": "Plaza de San Bartolomé",
    "plazas san bartolomé": "Plaza de San Bartolomé",
    "sala glorieta 1": "Ayuntamiento de Murcia",
-   "pasarela miguel caballero y puente nuevo": "Pasarela Miguel Caballero"
+   "sala glorieta uno": "Ayuntamiento de Murcia",
+   "pasarela miguel caballero y puente nuevo": "Pasarela Miguel Caballero",
+   "antiguo - thader - sala 13": "Neocine Thader - Sala 13",
+   "teatro romea - salon de los espejos": "Teatro Romea"
   }
  },
  "karma": {
