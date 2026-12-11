@@ -1,5 +1,94 @@
 [
   {
+    "date": "2026-12-11",
+    "sentimiento_general": "Cautela",
+    "summary_snippet": "• El tono dominante en los parqués se inclina hacia la cautela y la toma de beneficios defensiva tras cuatro meses de corrección y divergencias acusadas entre Wall Street y Europa.\n• Existe una clara desincronización geo...",
+    "top_stocks": [
+      "Repsol (4)",
+      "Micron Technology (4)",
+      "Banco Santander (3)",
+      "Enagás (3)"
+    ],
+    "detail_url": "reports/html/report-2026-12-11.html",
+    "pdf_url": "reports/pdf/informe-2026-12-11.pdf",
+    "audio_url": "reports/audio/podcast-2026-12-11.mp3",
+    "videos_count": 8,
+    "fuentes_consultadas": [
+      {
+        "id": "Xa5IO8AydpU",
+        "title": "#Consultorio | Nvidia, el valor del momento que \"puede seguir cayendo\", pero que controla los chips",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-11",
+        "url": "https://www.youtube.com/watch?v=Xa5IO8AydpU",
+        "char_count": 20770,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "UntFl5ZNZuc",
+        "title": "Consultorio | ¿Se acabó la fiesta en Repsol? Adiós a un soporte clave",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-11",
+        "url": "https://www.youtube.com/watch?v=UntFl5ZNZuc",
+        "char_count": 21313,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "3nLixrGZ3Bo",
+        "title": "A. Iturralde ve \"mal\" el mercado, ¿por qué?",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-11",
+        "url": "https://www.youtube.com/watch?v=3nLixrGZ3Bo",
+        "char_count": 20703,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "7oQUu3fNfUU",
+        "title": "Consultorio | Un valor para pasar una noche salvaje, según Rafael Ojeda",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-10",
+        "url": "https://www.youtube.com/watch?v=7oQUu3fNfUU",
+        "char_count": 21150,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "wvnbRs2It1o",
+        "title": "Así Gano +152% con Esta Acción de IA en 5 Meses (Cópiame)",
+        "channel": "Visionarios Bolsa",
+        "date_formatted": "2026-12-10",
+        "url": "https://www.youtube.com/watch?v=wvnbRs2It1o",
+        "char_count": 30796,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "kpBU9j2mNz0",
+        "title": "Consultorio | Indra, ¿empieza a dar vértigo? Esto dice G. Ortega",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-09",
+        "url": "https://www.youtube.com/watch?v=kpBU9j2mNz0",
+        "char_count": 22294,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "z-YTFNjNgSE",
+        "title": "#Consultorio | Estos son los niveles clave en Repsol que invitan a entrar pese a su caída",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-09",
+        "url": "https://www.youtube.com/watch?v=z-YTFNjNgSE",
+        "char_count": 21403,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "bw9Eilm2viY",
+        "title": "Consultorio | Un titulo de la Bolsa española con recorrido ambicioso, según R. Moro",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-09",
+        "url": "https://www.youtube.com/watch?v=bw9Eilm2viY",
+        "char_count": 15213,
+        "status": "Transcrito completo"
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "sentimiento_general": "Cautela",
     "summary_snippet": "• Desacople evidente entre la solidez de las bolsas europeas y la debilidad correctiva de Wall Street.\n• Cautela predominante ante la reunión de la Reserva Federal presidida por K. Warsh y la decisión de tipos de interés...",
