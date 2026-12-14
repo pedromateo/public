@@ -1,6 +1,6 @@
 {
   "generado": "2026-12-14",
-  "total": 444,
+  "total": 446,
   "web": {
     "titulo_negrita": "agenda",
     "titulo_resto": ".murcia",
@@ -45,7 +45,7 @@
       "enlace": "https://www.auditoriomurcia.org/agenda/orquesta-sinfonica-de-la-region-de-murcia-clamo-music-53543",
       "fuente": "auditoriomurcia.org",
       "fecha_orden": "2026-12-14",
-      "karma": 73,
+      "karma": 88,
       "categorias": [
         "Música"
       ]
@@ -67,6 +67,28 @@
       "fecha_orden": "2026-12-14",
       "karma": 55,
       "categorias": [
+        "Música"
+      ]
+    },
+    {
+      "titulo": "Inauguración del Belén Municipal",
+      "subtitulo": "Música tradicional",
+      "descripcion": "La programación de Navidad 2026-2027 ofrece más de 350 actividades y vuelve a transformar las calles, plazas y jardines del municipio en espacios de encuentro y convivencia para vecinos y visitantes. 20.30h. Actuación de la Coral CSM de Cabezo de Torres y de la Coral CSM Santa Eulalia, San Juan, San Lorenzo, Universidad. Belén Municipal. Palacio Episcopal. NAVIDAD Y REYES MAGOS 2026-2027(/getFiles/hash/NilTMzEmYldTNhRWOkJTZ2UzMhNWZ0gTOQzMwczY1QG:MTdINkpJSEgwTERBZEpvS1ZPVjZDUVJGajM4ZHFEcHZQOXNvTjd3N29tWENIQmZ5WXdUNC8vd1BqT1hmdmh1d0NOdWRxcncyWmhhdXVwbEVVMXBOelpBckczK2p6dnZZQi83VzdLeEIvRkdOektoWGNsWkxoakdBTU5WOStzOE5lSGJQcloxa1BVT0VXY1RmMndlU2lGMGVWOTJhM2tWdjhhdDUxVjMrZWtLTkRYakhnRldaS21tUExpWDRnK0VJakF5YTV3K2xYWjdrbmhZVmR1UXArQT09) Martes 15 de diciembre 17 a 20h. Gran Árbol de Navidad. Talleres en familia y Ludoteca baby . Plaza Circular. 18h Fiesta de Navidad, exposición de talleres. Espacio Joven El Palmar. 18.30h. Gran Árbol de Navidad. Concierto Coro de Villa Pilar ‘Villancicos con Estrella’. Plaza Circular. 19h. Jornadas de Guitarra. Homenaje al maestro Manuel Díaz Cano. Mesa redonda. Conciertos de Tno Clemente, Salvador Martínez y alumnos del Conservatorio Superior de Música de Murcia Manuel Massotti Littel. Museo Ramón Gaya. 20 h La Peña La Zaranda canta a la Navidad Centro de Mayores de San Andrés. Distrito Norte 20.15h. Gran Árbol de Navidad. Concierto del Coro de Castañuelas de Murcia: ‘Repiques bajo el Árbol’ Plaza Circular.",
+      "fecha_inicio": "2026-12-07",
+      "fecha_fin": "2026-12-15",
+      "fecha_texto": "2026-12-07 · 2026-12-15",
+      "horario": "18:00; 20:30",
+      "lugar": "Palacio Episcopal, Murcia",
+      "localidad": "Murcia",
+      "precio": "Gratis",
+      "enlace_entradas": null,
+      "enlace": "https://eventos.murcia.es/163598/detail/inauguracion-del-belen-municipal.html",
+      "fuente": "eventos.murcia.es",
+      "fecha_orden": "2026-12-14",
+      "karma": 52,
+      "categorias": [
+        "Circo y magia",
+        "Navidad",
         "Música"
       ]
     },
@@ -110,6 +132,27 @@
       "categorias": [
         "Circo y magia"
       ]
+    },
+    {
+      "titulo": "'Hablar no sirve de nada', con Bob Pop",
+      "subtitulo": null,
+      "descripcion": "Con su habitual ironía, lucidez y sentido del humor, Bob Pop nos invita a reflexionar sobre la vulnerabilidad, la dependencia, el amor, el cuerpo y el paso del tiempo. Una propuesta escénica íntima, divertida, incómoda y profundamente humana, que nos enfrenta a nuestras propias contradicciones y a todo aquello que, a veces, no sabemos expresar con palabras. Un espectáculo para reír, emocionarse y salir pensando. Entrada gratuita hasta completar aforo. HABLAR NO SIRVE DE NADA, CON BOP POP MONÓLOGO | DIÁLOGO ESCÉNICO Lunes 14 de Diciembre / 19:30 h C.C. Churra Entrada libre gratuita hasta completar aforo -------- NAVIDAD Y REYES MAGOS 2026-2027(/getFiles/hash/NilTMzEmYldTNhRWOkJTZ2UzMhNWZ0gTOQzMwczY1QG:MTdINkpJSEgwTERBZEpvS1ZPVjZDUVJGajM4ZHFEcHZQOXNvTjd3N29tWENIQmZ5WXdUNC8vd1BqT1hmdmh1d0NOdWRxcncyWmhhdXVwbEVVMXBOelpBckczK2p6dnZZQi83VzdLeEIvRkdOektoWGNsWkxoakdBTU5WOStzOE5lSGJQcloxa1BVT0VXY1RmMndlU2lGMGVWOTJhM2tWdjhhdDUxVjMrZWtLTkRYakhnRldaS21tUExpWDRnK0VJakF5YTV3K2xYWjdrbmhZVmR1UXArQT09) Lunes 14 de diciembre 17 a 20h. Gran Árbol de Navidad. Talleres en familia y Ludoteca baby . Plaza Circular. 18h. Gran Árbol de Navidad. Espectáculo ‘Magia en el Árbol’. Plaza Circular.",
+      "fecha_inicio": "2026-12-14",
+      "fecha_fin": "2026-12-14",
+      "fecha_texto": "2026-12-14",
+      "horario": "19:30",
+      "lugar": "Churra, Murcia",
+      "localidad": "Centro Cultural",
+      "precio": "Gratis",
+      "enlace_entradas": null,
+      "enlace": "https://eventos.murcia.es/164503/detail/hablar-no-sirve-de-nada-con-bob-pop.html",
+      "fuente": "eventos.murcia.es",
+      "fecha_orden": "2026-12-14",
+      "categorias": [
+        "Comedia",
+        "Música"
+      ],
+      "karma": 45
     },
     {
       "titulo": "Talleres en familia y espectáculo de magia",
@@ -189,28 +232,6 @@
       "fecha_orden": "2026-12-14",
       "karma": 41,
       "categorias": [
-        "Música"
-      ]
-    },
-    {
-      "titulo": "Inauguración del Belén Municipal",
-      "subtitulo": "Música tradicional",
-      "descripcion": "La programación de Navidad 2026-2027 ofrece más de 350 actividades y vuelve a transformar las calles, plazas y jardines del municipio en espacios de encuentro y convivencia para vecinos y visitantes. 20.30h. Actuación de la Coral CSM de Cabezo de Torres y de la Coral CSM Santa Eulalia, San Juan, San Lorenzo, Universidad. Belén Municipal. Palacio Episcopal. NAVIDAD Y REYES MAGOS 2026-2027(/getFiles/hash/NilTMzEmYldTNhRWOkJTZ2UzMhNWZ0gTOQzMwczY1QG:MTdINkpJSEgwTERBZEpvS1ZPVjZDUVJGajM4ZHFEcHZQOXNvTjd3N29tWENIQmZ5WXdUNC8vd1BqT1hmdmh1d0NOdWRxcncyWmhhdXVwbEVVMXBOelpBckczK2p6dnZZQi83VzdLeEIvRkdOektoWGNsWkxoakdBTU5WOStzOE5lSGJQcloxa1BVT0VXY1RmMndlU2lGMGVWOTJhM2tWdjhhdDUxVjMrZWtLTkRYakhnRldaS21tUExpWDRnK0VJakF5YTV3K2xYWjdrbmhZVmR1UXArQT09) Martes 15 de diciembre 17 a 20h. Gran Árbol de Navidad. Talleres en familia y Ludoteca baby . Plaza Circular. 18h Fiesta de Navidad, exposición de talleres. Espacio Joven El Palmar. 18.30h. Gran Árbol de Navidad. Concierto Coro de Villa Pilar ‘Villancicos con Estrella’. Plaza Circular. 19h. Jornadas de Guitarra. Homenaje al maestro Manuel Díaz Cano. Mesa redonda. Conciertos de Tno Clemente, Salvador Martínez y alumnos del Conservatorio Superior de Música de Murcia Manuel Massotti Littel. Museo Ramón Gaya. 20 h La Peña La Zaranda canta a la Navidad Centro de Mayores de San Andrés. Distrito Norte 20.15h. Gran Árbol de Navidad. Concierto del Coro de Castañuelas de Murcia: ‘Repiques bajo el Árbol’ Plaza Circular.",
-      "fecha_inicio": "2026-12-07",
-      "fecha_fin": "2026-12-15",
-      "fecha_texto": "2026-12-07 · 2026-12-15",
-      "horario": "18:00; 20:30",
-      "lugar": "Palacio Episcopal, Murcia",
-      "localidad": "Murcia",
-      "precio": "Gratis",
-      "enlace_entradas": null,
-      "enlace": "https://eventos.murcia.es/163598/detail/inauguracion-del-belen-municipal.html",
-      "fuente": "eventos.murcia.es",
-      "fecha_orden": "2026-12-14",
-      "karma": 37,
-      "categorias": [
-        "Circo y magia",
-        "Navidad",
         "Música"
       ]
     },
@@ -305,7 +326,7 @@
       "fecha_fin": "2027-01-05",
       "fecha_texto": "2027-01-05",
       "horario": "10:00",
-      "lugar": "Casillas, Murcia",
+      "lugar": "Casillas",
       "localidad": "Murcia",
       "precio": "Gratis",
       "enlace_entradas": null,
@@ -420,26 +441,6 @@
         "Fiestas",
         "Navidad"
       ]
-    },
-    {
-      "titulo": "Navilandia",
-      "subtitulo": "Atracciones, talleres y espectáculos infantiles de Navidad",
-      "descripcion": "Parque navideño en el Recinto Ferial de La Fica con atracciones, talleres y espectáculos para toda la familia.",
-      "fecha_inicio": "2026-12-04",
-      "fecha_fin": "2027-01-10",
-      "horario": null,
-      "lugar": "Recinto Ferial La Fica, Murcia",
-      "localidad": "Murcia",
-      "precio": null,
-      "enlace": "https://navidadmurcia.es",
-      "enlace_entradas": null,
-      "fuente": "manual",
-      "categorias": [
-        "Infantil",
-        "Navidad"
-      ],
-      "karma": 24,
-      "fecha_orden": "2026-12-14"
     },
     {
       "titulo": "TODOS LOS DIAS. NAVIDAD EN MURCIA",
@@ -883,7 +884,7 @@
       "enlace": "https://www.teatroromea.es/Evento.aspx?frmid=1803",
       "fuente": "teatroromea.es",
       "fecha_orden": "2026-12-16",
-      "karma": 81,
+      "karma": 100,
       "categorias": [
         "Música"
       ]
@@ -903,7 +904,7 @@
       "enlace": "https://eventos.murcia.es/164034/detail/actuacion-del-grupo-folklorico-virgen-de-la-vega.html",
       "fuente": "eventos.murcia.es",
       "fecha_orden": "2026-12-16",
-      "karma": 58,
+      "karma": 73,
       "categorias": [
         "Visitas",
         "Música"
@@ -985,30 +986,10 @@
       "enlace": "https://www.teatrocircomurcia.es/programacion/categoria/0/filtro/0/li/0/evento/2102",
       "fuente": "teatrocircomurcia.es",
       "fecha_orden": "2026-12-17",
-      "karma": 81,
+      "karma": 100,
       "categorias": [
         "Infantil",
         "Música"
-      ]
-    },
-    {
-      "titulo": "Narciso",
-      "subtitulo": null,
-      "descripcion": null,
-      "fecha_inicio": "2026-12-17",
-      "fecha_fin": "2026-12-17",
-      "fecha_texto": "2026-12-17",
-      "horario": "20:00",
-      "lugar": "Auditorio de Cabezo de Torres, Murcia",
-      "localidad": "Murcia",
-      "precio": "Desde 5 €",
-      "enlace_entradas": "https://compralaentrada.com/event/narciso-murcia-2026",
-      "enlace": "https://compralaentrada.com/event/narciso-murcia-2026",
-      "fuente": "compralaentrada.com",
-      "fecha_orden": "2026-12-17",
-      "karma": 58,
-      "categorias": [
-        "Teatro"
       ]
     },
     {
@@ -1026,10 +1007,30 @@
       "enlace": "https://eventos.murcia.es/163621/detail/concierto-contrabajos-del-massotti.html",
       "fuente": "eventos.murcia.es",
       "fecha_orden": "2026-12-17",
-      "karma": 53,
+      "karma": 68,
       "categorias": [
         "Circo y magia",
         "Música"
+      ]
+    },
+    {
+      "titulo": "Narciso",
+      "subtitulo": null,
+      "descripcion": null,
+      "fecha_inicio": "2026-12-17",
+      "fecha_fin": "2026-12-17",
+      "fecha_texto": "2026-12-17",
+      "horario": "19:00",
+      "lugar": "Auditorio de Cabezo de Torres, Murcia",
+      "localidad": "Murcia",
+      "precio": "Desde 5 €",
+      "enlace_entradas": "https://compralaentrada.com/event/narciso-murcia-2026",
+      "enlace": "https://compralaentrada.com/event/narciso-murcia-2026",
+      "fuente": "compralaentrada.com",
+      "fecha_orden": "2026-12-17",
+      "karma": 58,
+      "categorias": [
+        "Teatro"
       ]
     },
     {
@@ -1168,7 +1169,7 @@
       "enlace": "https://www.teatroromea.es/Evento.aspx?frmid=1716",
       "fuente": "teatroromea.es",
       "fecha_orden": "2026-12-18",
-      "karma": 86,
+      "karma": 100,
       "categorias": [
         "Teatro",
         "Música"
@@ -1189,7 +1190,7 @@
       "enlace": "https://www.teatrocircomurcia.es/programacion/categoria/0/filtro/0/li/0/evento/2095",
       "fuente": "teatrocircomurcia.es",
       "fecha_orden": "2026-12-18",
-      "karma": 86,
+      "karma": 100,
       "categorias": [
         "Danza",
         "Navidad",
@@ -1211,7 +1212,7 @@
       "enlace": "https://compralaentrada.com/event/los-rebeldes-murcia-2026",
       "fuente": "compralaentrada.com",
       "fecha_orden": "2026-12-18",
-      "karma": 74,
+      "karma": 89,
       "categorias": [
         "Música"
       ]
@@ -1231,7 +1232,47 @@
       "enlace": "https://salamamba.compralaentrada.com/eventos/22499/26616",
       "fuente": "salamamba.com",
       "fecha_orden": "2026-12-18",
-      "karma": 73,
+      "karma": 88,
+      "categorias": [
+        "Música"
+      ]
+    },
+    {
+      "titulo": "El mejor tributo a HÉROES DEL SILENCIO",
+      "subtitulo": "Concierto: (homenaje a Héroes del Silencio)",
+      "descripcion": null,
+      "fecha_inicio": "2026-12-18",
+      "fecha_fin": "2026-12-18",
+      "fecha_texto": "2026-12-18",
+      "horario": "21:00",
+      "lugar": "Garaje Beat Club, Murcia",
+      "localidad": "Murcia",
+      "precio": "Desde 10 €",
+      "enlace_entradas": "https://compralaentrada.com/event/el-mejor-tributo-a-heroes-del-silencio-murcia-2026",
+      "enlace": "https://compralaentrada.com/event/el-mejor-tributo-a-heroes-del-silencio-murcia-2026",
+      "fuente": "compralaentrada.com",
+      "fecha_orden": "2026-12-18",
+      "karma": 79,
+      "categorias": [
+        "Música"
+      ]
+    },
+    {
+      "titulo": "Toldos Verdes",
+      "subtitulo": "Concierto",
+      "descripcion": null,
+      "fecha_inicio": "2026-12-18",
+      "fecha_fin": "2026-12-18",
+      "fecha_texto": "2026-12-18",
+      "horario": "21:00",
+      "lugar": "La Yesería, Murcia",
+      "localidad": "Murcia",
+      "precio": "Desde 15 €",
+      "enlace_entradas": "https://compralaentrada.com/event/toldos-verdes-murcia-2026",
+      "enlace": "https://compralaentrada.com/event/toldos-verdes-murcia-2026",
+      "fuente": "compralaentrada.com",
+      "fecha_orden": "2026-12-18",
+      "karma": 72,
       "categorias": [
         "Música"
       ]
@@ -1257,46 +1298,6 @@
       ]
     },
     {
-      "titulo": "El mejor tributo a HÉROES DEL SILENCIO",
-      "subtitulo": "Concierto: (homenaje a Héroes del Silencio)",
-      "descripcion": null,
-      "fecha_inicio": "2026-12-18",
-      "fecha_fin": "2026-12-18",
-      "fecha_texto": "2026-12-18",
-      "horario": "21:00",
-      "lugar": "Garaje Beat Club, Murcia",
-      "localidad": "Murcia",
-      "precio": "Desde 10 €",
-      "enlace_entradas": "https://compralaentrada.com/event/el-mejor-tributo-a-heroes-del-silencio-murcia-2026",
-      "enlace": "https://compralaentrada.com/event/el-mejor-tributo-a-heroes-del-silencio-murcia-2026",
-      "fuente": "compralaentrada.com",
-      "fecha_orden": "2026-12-18",
-      "karma": 64,
-      "categorias": [
-        "Música"
-      ]
-    },
-    {
-      "titulo": "Toldos Verdes",
-      "subtitulo": "Concierto",
-      "descripcion": null,
-      "fecha_inicio": "2026-12-18",
-      "fecha_fin": "2026-12-18",
-      "fecha_texto": "2026-12-18",
-      "horario": "21:00",
-      "lugar": "La Yesería, Murcia",
-      "localidad": "Murcia",
-      "precio": "Desde 15 €",
-      "enlace_entradas": "https://compralaentrada.com/event/toldos-verdes-murcia-2026",
-      "enlace": "https://compralaentrada.com/event/toldos-verdes-murcia-2026",
-      "fuente": "compralaentrada.com",
-      "fecha_orden": "2026-12-18",
-      "karma": 57,
-      "categorias": [
-        "Música"
-      ]
-    },
-    {
       "titulo": "Concierto de Navidad en Homenaje a Miguel Ángel Clares",
       "subtitulo": "Concierto de Navidad",
       "descripcion": "El alumnado del Conservatorio de Música de Murcia ofrecerá un concierto con el que se rendirá homenaje a uno de los grandes intérpretes que ha dado la Región de Murcia, Miguel Ángel Clares. El instrumento que él tanto amó estará presente en este concierto que servirá para recordar la figura del joven músico murciano que nos dejó demasiado pronto, justo cuando el mundo empezaba a solicitar el enorme talento musical que poseía. NAVIDAD Y REYES MAGOS 2026-2027(/getFiles/hash/NilTMzEmYldTNhRWOkJTZ2UzMhNWZ0gTOQzMwczY1QG:MTdINkpJSEgwTERBZEpvS1ZPVjZDUVJGajM4ZHFEcHZQOXNvTjd3N29tWENIQmZ5WXdUNC8vd1BqT1hmdmh1d0NOdWRxcncyWmhhdXVwbEVVMXBOelpBckczK2p6dnZZQi83VzdLeEIvRkdOektoWGNsWkxoakdBTU5WOStzOE5lSGJQcloxa1BVT0VXY1RmMndlU2lGMGVWOTJhM2tWdjhhdDUxVjMrZWtLTkRYakhnRldaS21tUExpWDRnK0VJakF5YTV3K2xYWjdrbmhZVmR1UXArQT09) CONCIERTO DE NAVIDAD EN HOMENAJE A MIGUEL ÁNGEL CLARES Lírica Viernes 18 diciembre 2026. 20:00H. Auditorio de Algezares CONSERVATORIO PROFESIONAL DE MURCIA | INVITACIÓN(https://auditoriosybernal.es/invitaciones/) | 80 MINUTOS",
@@ -1311,7 +1312,7 @@
       "enlace": "https://eventos.murcia.es/162681/detail/concierto-de-navidad-en-homenaje-a-miguel-angel-clares.html",
       "fuente": "eventos.murcia.es",
       "fecha_orden": "2026-12-18",
-      "karma": 51,
+      "karma": 66,
       "categorias": [
         "Música",
         "Navidad"
@@ -1441,7 +1442,7 @@
       ]
     },
     {
-      "titulo": "BODAS. Juan de la Cruz",
+      "titulo": "BODAS. Juan de la Cruz Megías",
       "subtitulo": "Presentación Libro",
       "descripcion": null,
       "fecha_inicio": "2026-12-18",
@@ -1536,7 +1537,7 @@
       "enlace": "https://salamamba.compralaentrada.com/eventos/23343/28657/black-mamba-murcia-2026",
       "fuente": "salamamba.com",
       "fecha_orden": "2026-12-19",
-      "karma": 73,
+      "karma": 88,
       "categorias": [
         "Música"
       ]
@@ -1556,7 +1557,7 @@
       "enlace": "https://compralaentrada.com/event/iberia-sumergida-murcia-2026",
       "fuente": "compralaentrada.com",
       "fecha_orden": "2026-12-19",
-      "karma": 69,
+      "karma": 84,
       "categorias": [
         "Música"
       ]
@@ -1576,7 +1577,7 @@
       "enlace": "https://compralaentrada.com/event/rat-zinger-tomas-zer-bizio-murcia-2026",
       "fuente": "compralaentrada.com",
       "fecha_orden": "2026-12-19",
-      "karma": 69,
+      "karma": 84,
       "categorias": [
         "Música"
       ]
@@ -1596,7 +1597,7 @@
       "enlace": "https://www.murciocio.es/content/sabado-19-de-diciembre-0#los-tres-cerditos-centro-escenico-pupaclown-murcia-17-30",
       "fuente": "murciocio.es",
       "fecha_orden": "2026-12-19",
-      "karma": 59,
+      "karma": 74,
       "categorias": [
         "Circo y magia",
         "Infantil"
@@ -1617,7 +1618,7 @@
       "enlace": "https://www.murciocio.es/content/sabado-19-de-diciembre-0#sentadas-al-borde-centro-parraga-murcia-20-00",
       "fuente": "murciocio.es",
       "fecha_orden": "2026-12-19",
-      "karma": 51,
+      "karma": 66,
       "categorias": [
         "Danza"
       ]
@@ -1840,27 +1841,7 @@
       "enlace": "https://salamamba.compralaentrada.com/eventos/23154/28042",
       "fuente": "salamamba.com",
       "fecha_orden": "2026-12-20",
-      "karma": 73,
-      "categorias": [
-        "Música"
-      ]
-    },
-    {
-      "titulo": "El Pequeño Mundo de la Música",
-      "subtitulo": null,
-      "descripcion": null,
-      "fecha_inicio": "2026-12-20",
-      "fecha_fin": "2026-12-20",
-      "fecha_texto": "2026-12-20",
-      "horario": "12:00",
-      "lugar": "Auditorio Municipal La Alberca, Murcia",
-      "localidad": "Murcia",
-      "precio": "Desde 5 €",
-      "enlace_entradas": "https://compralaentrada.com/event/el-pequeno-mundo-de-la-musica-murcia-2026",
-      "enlace": "https://compralaentrada.com/event/el-pequeno-mundo-de-la-musica-murcia-2026",
-      "fuente": "compralaentrada.com",
-      "fecha_orden": "2026-12-20",
-      "karma": 58,
+      "karma": 88,
       "categorias": [
         "Música"
       ]
@@ -1880,7 +1861,48 @@
       "enlace": "https://compralaentrada.com/event/mayeutica-en-concierto-murcia-2026",
       "fuente": "compralaentrada.com",
       "fecha_orden": "2026-12-20",
-      "karma": 52,
+      "karma": 67,
+      "categorias": [
+        "Música"
+      ]
+    },
+    {
+      "titulo": "Concierto de Navidad Cabezo de Torres",
+      "subtitulo": null,
+      "descripcion": null,
+      "fecha_inicio": "2026-12-20",
+      "fecha_fin": "2026-12-20",
+      "fecha_texto": "2026-12-20",
+      "horario": "12:00",
+      "lugar": "Auditorio de Cabezo de Torres, Murcia",
+      "localidad": "Murcia",
+      "precio": "Desde 5 €",
+      "enlace_entradas": "https://compralaentrada.com/event/concierto-de-navidad-cabezo-de-torres-murcia-2026",
+      "enlace": "https://compralaentrada.com/event/concierto-de-navidad-cabezo-de-torres-murcia-2026",
+      "fuente": "compralaentrada.com",
+      "fecha_orden": "2026-12-20",
+      "categorias": [
+        "Música",
+        "Navidad"
+      ],
+      "karma": 58
+    },
+    {
+      "titulo": "El Pequeño Mundo de la Música",
+      "subtitulo": null,
+      "descripcion": null,
+      "fecha_inicio": "2026-12-20",
+      "fecha_fin": "2026-12-20",
+      "fecha_texto": "2026-12-20",
+      "horario": "12:00",
+      "lugar": "Auditorio Municipal La Alberca, Murcia",
+      "localidad": "Murcia",
+      "precio": "Desde 5 €",
+      "enlace_entradas": "https://compralaentrada.com/event/el-pequeno-mundo-de-la-musica-murcia-2026",
+      "enlace": "https://compralaentrada.com/event/el-pequeno-mundo-de-la-musica-murcia-2026",
+      "fuente": "compralaentrada.com",
+      "fecha_orden": "2026-12-20",
+      "karma": 58,
       "categorias": [
         "Música"
       ]
@@ -2105,7 +2127,7 @@
       "enlace": "https://www.teatrocircomurcia.es/programacion/categoria/0/filtro/0/li/0/evento/2085",
       "fuente": "teatrocircomurcia.es",
       "fecha_orden": "2026-12-22",
-      "karma": 86,
+      "karma": 100,
       "categorias": [
         "Música"
       ]
@@ -2188,7 +2210,7 @@
       "enlace": "https://www.auditoriomurcia.org/agenda/maria-pelae-53547",
       "fuente": "auditoriomurcia.org",
       "fecha_orden": "2026-12-23",
-      "karma": 90,
+      "karma": 100,
       "categorias": [
         "Música"
       ]
@@ -2278,6 +2300,26 @@
       ]
     },
     {
+      "titulo": "Concierto Aperitivazo en La Glorieta",
+      "subtitulo": "Concierto",
+      "descripcion": "La programación de Navidad 2026-2027 ofrece más de 350 actividades y vuelve a transformar las calles, plazas y jardines del municipio en espacios de encuentro y convivencia para vecinos y visitantes. 14h. Concierto Aperitivazo. Nochebuena con Adrián Ruiz. Plaza Glorieta de España. NAVIDAD Y REYES MAGOS 2026-2027 Jueves 24 de diciembre 10.30 a 14.30h. Navidad en el corazón. Música en directo, espacios de juego libre. Xmas Wishes. Taller y photocall de los deseos. Escribe tu deseo navideño para decorar un telar. Plazas San Bartolomé y José Esteve Mora 10.30 a 15.30h. Visitas a la casa de Papá Noel. Calle Basabé. 11 a 14h. Gran Árbol de Navidad. Talleres en familia y Ludoteca baby (2 a 6 años). Plaza Circular. 11.30h. Circuito Navideño con tres estaciones: Taller ‘Mi Papá Noel’, ‘El baile de Papá Noel’ y ‘Trabalenguas Navideños’. El Corte Inglés Gran Vía Salzillo. Sala de Ámbito Cultural 12h. Gran desfile de Papá Noel. Itinerario: C/ Proclamación, Sacerdotes Hermanos Cerón, Alameda de Colón, Av. Canalejas, Puente Viejo, Plaza Martínez Tornel, C/ Tomás Maestre, Glorieta de España, C/ Arenal, Plaza del Cardenal Belluga, Plaza de los Apóstoles, Isidoro de la Cierva, Plaza Cetina, Alejandro Séiquer, Plaza Santo Domingo, C/ Santa Clara (final a la espalda del Teatro Romea). 12 a 19 h Tardebuena Jardín Avda. Dr. Miguel Ballesta. La Ñora 13h. Gran Árbol de Navidad. Espectáculo ‘Magia en el Árbol’. Plaza Circular. 17 h Tardebuena con DJ Paco John La Alberca. Plaza del casino 18 h Misa del Gallo cantada por los auroros de Santa Cruz en la Ermita Vieja. Santa Cruz.",
+      "fecha_inicio": "2026-12-24",
+      "fecha_fin": "2026-12-31",
+      "fecha_texto": "2026-12-24 · 2026-12-31",
+      "horario": "14:00",
+      "lugar": "Murcia",
+      "localidad": "Murcia",
+      "precio": "Gratis",
+      "enlace_entradas": null,
+      "enlace": "https://eventos.murcia.es/164160/detail/concierto-aperitivazo-en-la-glorieta.html",
+      "fuente": "eventos.murcia.es",
+      "fecha_orden": "2026-12-24",
+      "karma": 52,
+      "categorias": [
+        "Música"
+      ]
+    },
+    {
       "titulo": "Circuito Navideño con tres estaciones",
       "subtitulo": null,
       "descripcion": "La programación de Navidad 2026-2027 ofrece más de 350 actividades y vuelve a transformar las calles, plazas y jardines del municipio en espacios de encuentro y convivencia para vecinos y visitantes. 11.30h. Circuito Navideño con tres estaciones: Taller ‘Mi Papá Noel’, ‘El baile de Papá Noel’ y ‘Trabalenguas Navideños’. El Corte Inglés Gran Vía Salzillo. Sala de Ámbito Cultural NAVIDAD Y REYES MAGOS 2026-2027 Jueves 24 de diciembre 10.30 a 14.30h. Navidad en el corazón. Música en directo, espacios de juego libre. Xmas Wishes. Taller y photocall de los deseos. Escribe tu deseo navideño para decorar un telar. Plazas San Bartolomé y José Esteve Mora 11 a 14h. Gran Árbol de Navidad. Talleres en familia y Ludoteca baby (2 a 6 años). Plaza Circular. 10.30 a 15.30h. Visitas a la casa de Papá Noel. Calle Basabé. 12h. Gran desfile de Papá Noel. Itinerario: C/ Proclamación, Sacerdotes Hermanos Cerón, Alameda de Colón, Av. Canalejas, Puente Viejo, Plaza Martínez Tornel, C/ Tomás Maestre, Glorieta de España, C/ Arenal, Plaza del Cardenal Belluga, Plaza de los Apóstoles, Isidoro de la Cierva, Plaza Cetina, Alejandro Séiquer, Plaza Santo Domingo, C/ Santa Clara (final a la espalda del Teatro Romea). 12 a 19 h Tardebuena Jardín Avda. Dr. Miguel Ballesta. La Ñora 13h. Gran Árbol de Navidad. Espectáculo ‘Magia en el Árbol’. Plaza Circular. 14h. Concierto Aperitivazo Nochebuena con Adrián Ruiz. Plaza Glorieta de España. 17 h Tardebuena con DJ Paco John La Alberca. Plaza del casino 18 h Misa del Gallo cantada por los auroros de Santa Cruz en la Ermita Vieja. Santa Cruz.",
@@ -2343,26 +2385,6 @@
       ]
     },
     {
-      "titulo": "Concierto Aperitivazo en La Glorieta",
-      "subtitulo": "Concierto",
-      "descripcion": "La programación de Navidad 2026-2027 ofrece más de 350 actividades y vuelve a transformar las calles, plazas y jardines del municipio en espacios de encuentro y convivencia para vecinos y visitantes. 14h. Concierto Aperitivazo. Nochebuena con Adrián Ruiz. Plaza Glorieta de España. NAVIDAD Y REYES MAGOS 2026-2027 Jueves 24 de diciembre 10.30 a 14.30h. Navidad en el corazón. Música en directo, espacios de juego libre. Xmas Wishes. Taller y photocall de los deseos. Escribe tu deseo navideño para decorar un telar. Plazas San Bartolomé y José Esteve Mora 10.30 a 15.30h. Visitas a la casa de Papá Noel. Calle Basabé. 11 a 14h. Gran Árbol de Navidad. Talleres en familia y Ludoteca baby (2 a 6 años). Plaza Circular. 11.30h. Circuito Navideño con tres estaciones: Taller ‘Mi Papá Noel’, ‘El baile de Papá Noel’ y ‘Trabalenguas Navideños’. El Corte Inglés Gran Vía Salzillo. Sala de Ámbito Cultural 12h. Gran desfile de Papá Noel. Itinerario: C/ Proclamación, Sacerdotes Hermanos Cerón, Alameda de Colón, Av. Canalejas, Puente Viejo, Plaza Martínez Tornel, C/ Tomás Maestre, Glorieta de España, C/ Arenal, Plaza del Cardenal Belluga, Plaza de los Apóstoles, Isidoro de la Cierva, Plaza Cetina, Alejandro Séiquer, Plaza Santo Domingo, C/ Santa Clara (final a la espalda del Teatro Romea). 12 a 19 h Tardebuena Jardín Avda. Dr. Miguel Ballesta. La Ñora 13h. Gran Árbol de Navidad. Espectáculo ‘Magia en el Árbol’. Plaza Circular. 17 h Tardebuena con DJ Paco John La Alberca. Plaza del casino 18 h Misa del Gallo cantada por los auroros de Santa Cruz en la Ermita Vieja. Santa Cruz.",
-      "fecha_inicio": "2026-12-24",
-      "fecha_fin": "2026-12-31",
-      "fecha_texto": "2026-12-24 · 2026-12-31",
-      "horario": "14:00",
-      "lugar": "Murcia",
-      "localidad": "Murcia",
-      "precio": "Gratis",
-      "enlace_entradas": null,
-      "enlace": "https://eventos.murcia.es/164160/detail/concierto-aperitivazo-en-la-glorieta.html",
-      "fuente": "eventos.murcia.es",
-      "fecha_orden": "2026-12-24",
-      "karma": 37,
-      "categorias": [
-        "Música"
-      ]
-    },
-    {
       "titulo": "Navilandia. Cantajuegos Disney",
       "subtitulo": null,
       "descripcion": "La programación de Navidad 2026-2027 ofrece más de 350 actividades y vuelve a transformar las calles, plazas y jardines del municipio en espacios de encuentro y convivencia para vecinos y visitantes. 19h. Navilandia. Actuación. Cantajuegos Disney. Recinto Ferial La Fica. NAVIDAD Y REYES MAGOS 2026-2027 Viernes 25 de diciembre 9 a 19 h La Patrona de la Ñora, La Stma. Virgen del Paso, visitará a los vecinos acompañada por la Rondalla de La Rueda de la Ñora La Ñora 11 a 14 h y de 17 a 21h. Visitas a la casa de Papá Noel. Calle Basabé. 19h. Gran Árbol de Navidad. Espectáculo La Pandilla de Drilo: Música & Navidad. Plaza Circular. 19.30h. Sones Navideños Brindis Musical. Actuación de los cantantes líricos Guadalupe Durán (soprano), Verónica Lozano (cantante), Gonzalo Terán (tenor), José Manuel Mas (tenor) con la orquesta lírica dirigida por Félix San Mateo, con fragmentos de óperas y canciones internacionales de todos los tiempos. Plaza del Cardenal Belluga. 20h. Gran Árbol de Navidad. Espectáculo piromusical de Navidad. Plaza Circular. 22h. Concierto de Daniel Serrano. Glorieta de España. Escenario Talento Joven.",
@@ -2391,7 +2413,7 @@
       "fecha_fin": "2026-12-25",
       "fecha_texto": "2026-12-25",
       "horario": "11:00",
-      "lugar": "El Raal, Murcia",
+      "lugar": "El Raal",
       "localidad": "Murcia",
       "precio": "Colaboración de 3 €",
       "enlace_entradas": null,
@@ -2482,7 +2504,7 @@
       "enlace": "https://www.auditoriomurcia.org/agenda/buble-christmas-tribute-53134",
       "fuente": "auditoriomurcia.org",
       "fecha_orden": "2026-12-26",
-      "karma": 90,
+      "karma": 100,
       "categorias": [
         "Música",
         "Navidad"
@@ -2503,7 +2525,7 @@
       "enlace": "https://www.teatroromea.es/Evento.aspx?frmid=1756",
       "fuente": "teatroromea.es",
       "fecha_orden": "2026-12-26",
-      "karma": 81,
+      "karma": 100,
       "categorias": [
         "Teatro",
         "Navidad",
@@ -2525,9 +2547,50 @@
       "enlace": "https://salamamba.compralaentrada.com/eventos/23045/27930/ojete-calor-segundo-pase-murcia-2026",
       "fuente": "salamamba.com",
       "fecha_orden": "2026-12-26",
-      "karma": 78,
+      "karma": 93,
       "categorias": [
         "Música"
+      ]
+    },
+    {
+      "titulo": "Gato Ventura",
+      "subtitulo": "Concierto",
+      "descripcion": null,
+      "fecha_inicio": "2026-12-26",
+      "fecha_fin": "2026-12-26",
+      "fecha_texto": "2026-12-26",
+      "horario": "21:30",
+      "lugar": "Garaje Beat Club, Murcia",
+      "localidad": "Murcia",
+      "precio": "Desde 10 €",
+      "enlace_entradas": "https://compralaentrada.com/event/gato-ventura-murcia-2026",
+      "enlace": "https://compralaentrada.com/event/gato-ventura-murcia-2026",
+      "fuente": "compralaentrada.com",
+      "fecha_orden": "2026-12-26",
+      "karma": 79,
+      "categorias": [
+        "Música"
+      ]
+    },
+    {
+      "titulo": "\"Los Siete Cabritillos\"",
+      "subtitulo": "Teatro familiar: la cía. Pupaclown",
+      "descripcion": null,
+      "fecha_inicio": "2026-12-26",
+      "fecha_fin": "2026-12-27",
+      "fecha_texto": "2026-12-26 · 2026-12-27",
+      "horario": "12:00; 17:30",
+      "lugar": "Pupaclown, Murcia",
+      "localidad": "Murcia",
+      "precio": "9€",
+      "enlace_entradas": "https://pupaclown.org/programacion/espectaculos/los-siete-cabritillos-130/643",
+      "enlace": "https://www.murciocio.es/content/sabado-26-de-diciembre-0#los-siete-cabritillos-centro-escenico-pupaclown-murcia-17-30",
+      "fuente": "murciocio.es",
+      "fecha_orden": "2026-12-26",
+      "karma": 74,
+      "categorias": [
+        "Circo y magia",
+        "Infantil"
       ]
     },
     {
@@ -2571,44 +2634,23 @@
       ]
     },
     {
-      "titulo": "Gato Ventura",
+      "titulo": "Toniks",
       "subtitulo": "Concierto",
       "descripcion": null,
       "fecha_inicio": "2026-12-26",
       "fecha_fin": "2026-12-26",
       "fecha_texto": "2026-12-26",
       "horario": "21:30",
-      "lugar": "Garaje Beat Club, Murcia",
+      "lugar": "La Yesería, Murcia",
       "localidad": "Murcia",
       "precio": "Desde 10 €",
-      "enlace_entradas": "https://compralaentrada.com/event/gato-ventura-murcia-2026",
-      "enlace": "https://compralaentrada.com/event/gato-ventura-murcia-2026",
+      "enlace_entradas": "https://compralaentrada.com/event/toniks-murcia-2026",
+      "enlace": "https://compralaentrada.com/event/toniks-murcia-2026",
       "fuente": "compralaentrada.com",
       "fecha_orden": "2026-12-26",
-      "karma": 64,
+      "karma": 67,
       "categorias": [
         "Música"
-      ]
-    },
-    {
-      "titulo": "\"Los Siete Cabritillos\"",
-      "subtitulo": "Teatro familiar: la cía. Pupaclown",
-      "descripcion": null,
-      "fecha_inicio": "2026-12-26",
-      "fecha_fin": "2026-12-27",
-      "fecha_texto": "2026-12-26 · 2026-12-27",
-      "horario": "12:00; 17:30",
-      "lugar": "Pupaclown, Murcia",
-      "localidad": "Murcia",
-      "precio": "9€",
-      "enlace_entradas": "https://pupaclown.org/programacion/espectaculos/los-siete-cabritillos-130/643",
-      "enlace": "https://www.murciocio.es/content/sabado-26-de-diciembre-0#los-siete-cabritillos-centro-escenico-pupaclown-murcia-17-30",
-      "fuente": "murciocio.es",
-      "fecha_orden": "2026-12-26",
-      "karma": 59,
-      "categorias": [
-        "Circo y magia",
-        "Infantil"
       ]
     },
     {
@@ -2633,26 +2675,6 @@
       ]
     },
     {
-      "titulo": "Toniks",
-      "subtitulo": "Concierto",
-      "descripcion": null,
-      "fecha_inicio": "2026-12-26",
-      "fecha_fin": "2026-12-26",
-      "fecha_texto": "2026-12-26",
-      "horario": "21:30",
-      "lugar": "La Yesería, Murcia",
-      "localidad": "Murcia",
-      "precio": "Desde 10 €",
-      "enlace_entradas": "https://compralaentrada.com/event/toniks-murcia-2026",
-      "enlace": "https://compralaentrada.com/event/toniks-murcia-2026",
-      "fuente": "compralaentrada.com",
-      "fecha_orden": "2026-12-26",
-      "karma": 52,
-      "categorias": [
-        "Música"
-      ]
-    },
-    {
       "titulo": "Donación de sangre",
       "subtitulo": null,
       "descripcion": "La programación de Navidad 2026-2027 ofrece más de 350 actividades y vuelve a transformar las calles, plazas y jardines del municipio en espacios de encuentro y convivencia para vecinos y visitantes. 10 a 14 y de 17 a 20 h. Donación de sangre. Centro Comercial Thader NAVIDAD Y REYES MAGOS 2026-2027 Sábado 26 de diciembre Toda la mañana Mercadillo navideño con cuentacuentos, aguilando y programa de radio con el estudio móvil de COPE Sureste Santa Cruz 9 a 19 h La Patrona de la Ñora, La Stma. Virgen del Paso, visitará a los vecinos acompañada por la Rondalla de La Rueda de la Ñora La Ñora 10.30 a 14.30h. Navidad en el corazón. Música en directo, espacios de juego libre. Xmas Wishes. Taller y photocall de los deseos. Escribe tu deseo navideño para decorar un telar. Plazas San Bartolomé y José Esteve Mora 11 a 19h. El reto que nos une. Jornada solidaria para contribuir a la construcción del futuro gimnasio de la Fundación Aladina en el Hospital Virgen de la Arrixaca, destinado a niños y adolescentes con cáncer. A las 12h. Partido de las Estrellas. Estadio Enrique Roca. Conciertos de Viva Suecia, RATA, Walls, Ruth Lorenzo, Maldita Nerea, Flavio, Kuve, A Mares, Ruto Neón, Barder, Chicken Records, Jose Luis y Varry Brava, entre otros. Actuaciones de Aníbal Gómez DJ, Rem DJs, Black Tag DJs, Dingy y Joaquín Guillén. Espacio Norte. Las entradas se pueden obtener a través de la página web oficial de La Región Responde. 11 a 14 h y de 17 a 21h. Visitas a la casa de Papá Noel. Calle Basabé. 11 a 14 y 17 a 20h. Gran Árbol de Navidad. Talleres en familia y Ludoteca baby (2 a 6 años) Plaza Circular. 11.30h. Maratón de cuentos. El Corte Inglés Gran Vía Salzillo. Sala de Ámbito Cultural. 11.45 h Precampanadas infantiles y espectáculo para los peques La Alberca. Plaza del casino 12h. Obra ‘Los 7 cabritillos’ de la Cía Pupaclown. Duración: 50 min. A partir de 3 años. Información: www.pupaclown.org. Centro Escénico Pupaclown. 12h. Gran Árbol de Navidad.",
@@ -2672,6 +2694,27 @@
         "Circo y magia",
         "Música"
       ]
+    },
+    {
+      "titulo": "The Secret Party en el Cuartel de Artillería",
+      "subtitulo": null,
+      "descripcion": "El 26 de diciembre la Navidad suena a electrónica y artes visuales. The Secret Party vuelve al Depósito de Agua del Cuartel de Artillería de Murcia con una edición especial para cerrar el año por todo lo alto con actividades interactivas, instalaciones digitales, videoarte inmersivo, sábana láser, bola de espejos, tótems y esculturas de luz. Boiler DJ set Depósito de Agua · Cuartel de Artillería · Murcia 26 de diciembre. Desde las 16:30 Invitaciones en thesecretparty.org(https://thesecretparty.org/) NAVIDAD Y REYES MAGOS 2026-2027 Sábado 26 de diciembre Toda la mañana Mercadillo navideño con cuentacuentos, aguilando y programa de radio con el estudio móvil de COPE Sureste Santa Cruz 9 a 19 h La Patrona de la Ñora, La Stma. Virgen del Paso, visitará a los vecinos acompañada por la Rondalla de La Rueda de la Ñora La Ñora 10 a 14 y de 17 a 20 h. Donación de sangre. Centro Comercial Thader 10.30 a 14.30h. Navidad en el corazón. Música en directo, espacios de juego libre. Xmas Wishes. Taller y photocall de los deseos. Escribe tu deseo navideño para decorar un telar. Plazas San Bartolomé y José Esteve Mora 11 a 19h. El reto que nos une. Jornada solidaria para contribuir a la construcción del futuro gimnasio de la Fundación Aladina en el Hospital Virgen de la Arrixaca, destinado a niños y adolescentes con cáncer. A las 12h. Partido de las Estrellas. Estadio Enrique Roca. Conciertos de Viva Suecia, RATA, Walls, Ruth Lorenzo, Maldita Nerea, Flavio, Kuve, A Mares, Ruto Neón, Barder, Chicken Records, Jose Luis y Varry Brava, entre otros. Actuaciones de Aníbal Gómez DJ, Rem DJs, Black Tag DJs, Dingy y Joaquín Guillén. Espacio Norte. Las entradas se pueden obtener a través de la página web oficial de La Región Responde. 11 a 14 h y de 17 a 21h. Visitas a la casa de Papá Noel. Calle Basabé. 11 a 14 y 17 a 20h. Gran Árbol de Navidad. Talleres en familia y Ludoteca baby (2 a 6 años) Plaza Circular. 11.30h. Maratón de cuentos. El Corte Inglés Gran Vía Salzillo.",
+      "fecha_inicio": "2026-12-26",
+      "fecha_fin": "2026-12-26",
+      "fecha_texto": "2026-12-26",
+      "horario": "16:30",
+      "lugar": "Centro Comercial Thader, Murcia",
+      "localidad": "Murcia",
+      "precio": null,
+      "enlace_entradas": null,
+      "enlace": "https://eventos.murcia.es/164508/detail/the-secret-party-en-el-cuartel-de-artilleria.html",
+      "fuente": "eventos.murcia.es",
+      "fecha_orden": "2026-12-26",
+      "categorias": [
+        "Infantil",
+        "Música"
+      ],
+      "karma": 45
     },
     {
       "titulo": "Mursia",
@@ -2729,7 +2772,7 @@
       "enlace": "https://www.auditoriomurcia.org/agenda/jurassic-park-orquesta-sinfonica-de-la-ucam-53374",
       "fuente": "auditoriomurcia.org",
       "fecha_orden": "2026-12-27",
-      "karma": 76,
+      "karma": 91,
       "categorias": [
         "Música"
       ]
@@ -2875,7 +2918,7 @@
       "enlace": "https://eventos.murcia.es/164183/detail/historia-de-una-muneca-abandonada-de-teatro-silfo.html",
       "fuente": "eventos.murcia.es",
       "fecha_orden": "2026-12-28",
-      "karma": 66,
+      "karma": 96,
       "categorias": [
         "Circo y magia",
         "Música"
@@ -2917,7 +2960,7 @@
       "enlace": "https://www.teatrocircomurcia.es/programacion/categoria/0/filtro/0/li/0/evento/2086",
       "fuente": "teatrocircomurcia.es",
       "fecha_orden": "2026-12-29",
-      "karma": 73,
+      "karma": 100,
       "categorias": [
         "Infantil"
       ]
@@ -2937,9 +2980,50 @@
       "enlace": "https://www.murciocio.es/content/martes-29-de-diciembre-0#el-hada-hermosinda-centro-escenico-pupaclown-murcia-17-30",
       "fuente": "murciocio.es",
       "fecha_orden": "2026-12-29",
-      "karma": 54,
+      "karma": 69,
       "categorias": [
         "Infantil"
+      ]
+    },
+    {
+      "titulo": "Outcrack en Concierto",
+      "subtitulo": "Concierto",
+      "descripcion": null,
+      "fecha_inicio": "2026-12-29",
+      "fecha_fin": "2026-12-29",
+      "fecha_texto": "2026-12-29",
+      "horario": "21:30",
+      "lugar": "Sala Revólver, Murcia",
+      "localidad": "Murcia",
+      "precio": "Desde 5 €",
+      "enlace_entradas": "https://compralaentrada.com/event/outcrack-en-concierto-murcia-2026",
+      "enlace": "https://compralaentrada.com/event/outcrack-en-concierto-murcia-2026",
+      "fuente": "compralaentrada.com",
+      "fecha_orden": "2026-12-29",
+      "karma": 67,
+      "categorias": [
+        "Música"
+      ]
+    },
+    {
+      "titulo": "Micro-conciertos para niños lectores",
+      "subtitulo": "Espectáculo familiar",
+      "descripcion": "Concierto a piano para niños con narrador del cuento “La historia de Babar” y posterior lectura de cuentos. Dirigido a niños entre 6 y 10 años. Aforo: 20 niños. Retirada de invitación en www.compralaentrada.com. 12 y 17h. Micro-conciertos para niños lectores. Los Molinos del Río. Sala Caballerizas. NAVIDAD Y REYES MAGOS 2026-2027 Martes 29 de diciembre 10.30 a 14.30h. Navidad en el corazón. Música en directo, espacios de juego libre. Xmas Wishes. Taller y photocall de los deseos. Escribe tu deseo navideño para decorar un telar. Plazas San Bartolomé y José Esteve Mora. 11 a 14 h y 17 a 21h. Visitas a la casa de Papá Noel. Calle Basabé. 11h. Visita ‘Gymkana cultural navideña’. Recorrido participativo por el centro histórico. Duración aproximada 2h. Inscripciones en turismodemurcia@aldabacongresos.com 11 a 14 y 17 a 20h. Gran Árbol de Navidad. Talleres en familia y Ludoteca baby (2 a 6 años). Plaza Circular. 11h. Visita “Belenes en Navidad”. Recorrido por belenes. Duración aproximada 2h. Inscripciones en turismodemurcia@aldabacongresos.com 13h. Gran Árbol de Navidad. Espectáculo Cuentacuentos ‘Navidad, cuentos y todos contentos’. Plaza Circular. 17h. Musical Familiar ‘SuperThings Live. La superfiesta’. Venta de entradas en la web y taquillas del teatro. Teatro Circo Murcia. 17 y 19.30h. Musical Familiar ‘Grinch. ¿Y si este año nos roban la Navidad?’. Venta de entradas en la web y taquillas del teatro. Teatro Romea. 17.30h. Obra ‘El Hada Hermosinda’. Duración: 45 min. A partir de 2 años. Información: www.pupaclown.org. Centro Escénico Pupaclown. 17.30h. Nostalgia Ochentera. E.T. el extraterrestre (Steven Spielberg, 1982) Estados Unidos. 115’. VE. Entradas en la filmoteca. Filmoteca Regional Francisco Rabal. Sala A. 18h. Gran Árbol de Navidad. Espectáculo de Teatro de Títeres. Plaza Circular. 18h. Juegos y trabalenguas navideños. El Corte Inglés Gran Vía Salzillo. Sala de Ámbito Cultural. 19.30h. Sones Navideños.",
+      "fecha_inicio": "2026-12-29",
+      "fecha_fin": "2026-12-30",
+      "fecha_texto": "2026-12-29 · 2026-12-30",
+      "horario": "12:00",
+      "lugar": "Los Molinos del Río. Sala Caballerizas, Murcia",
+      "localidad": "Murcia",
+      "precio": "Con invitación",
+      "enlace_entradas": null,
+      "enlace": "https://eventos.murcia.es/163670/detail/micro-conciertos-para-ninos-lectores.html",
+      "fuente": "eventos.murcia.es",
+      "fecha_orden": "2026-12-29",
+      "karma": 60,
+      "categorias": [
+        "Infantil",
+        "Música"
       ]
     },
     {
@@ -2960,47 +3044,6 @@
       "karma": 53,
       "categorias": [
         "Circo y magia",
-        "Música"
-      ]
-    },
-    {
-      "titulo": "Outcrack en Concierto",
-      "subtitulo": "Concierto",
-      "descripcion": null,
-      "fecha_inicio": "2026-12-29",
-      "fecha_fin": "2026-12-29",
-      "fecha_texto": "2026-12-29",
-      "horario": "21:30",
-      "lugar": "Sala Revólver, Murcia",
-      "localidad": "Murcia",
-      "precio": "Desde 5 €",
-      "enlace_entradas": "https://compralaentrada.com/event/outcrack-en-concierto-murcia-2026",
-      "enlace": "https://compralaentrada.com/event/outcrack-en-concierto-murcia-2026",
-      "fuente": "compralaentrada.com",
-      "fecha_orden": "2026-12-29",
-      "karma": 52,
-      "categorias": [
-        "Música"
-      ]
-    },
-    {
-      "titulo": "Micro-conciertos para niños lectores",
-      "subtitulo": "Espectáculo familiar",
-      "descripcion": "Concierto a piano para niños con narrador del cuento “La historia de Babar” y posterior lectura de cuentos. Dirigido a niños entre 6 y 10 años. Aforo: 20 niños. Retirada de invitación en www.compralaentrada.com. 12 y 17h. Micro-conciertos para niños lectores. Los Molinos del Río. Sala Caballerizas. NAVIDAD Y REYES MAGOS 2026-2027 Martes 29 de diciembre 10.30 a 14.30h. Navidad en el corazón. Música en directo, espacios de juego libre. Xmas Wishes. Taller y photocall de los deseos. Escribe tu deseo navideño para decorar un telar. Plazas San Bartolomé y José Esteve Mora. 11 a 14 h y 17 a 21h. Visitas a la casa de Papá Noel. Calle Basabé. 11h. Visita ‘Gymkana cultural navideña’. Recorrido participativo por el centro histórico. Duración aproximada 2h. Inscripciones en turismodemurcia@aldabacongresos.com 11 a 14 y 17 a 20h. Gran Árbol de Navidad. Talleres en familia y Ludoteca baby (2 a 6 años). Plaza Circular. 11h. Visita “Belenes en Navidad”. Recorrido por belenes. Duración aproximada 2h. Inscripciones en turismodemurcia@aldabacongresos.com 13h. Gran Árbol de Navidad. Espectáculo Cuentacuentos ‘Navidad, cuentos y todos contentos’. Plaza Circular. 17h. Musical Familiar ‘SuperThings Live. La superfiesta’. Venta de entradas en la web y taquillas del teatro. Teatro Circo Murcia. 17 y 19.30h. Musical Familiar ‘Grinch. ¿Y si este año nos roban la Navidad?’. Venta de entradas en la web y taquillas del teatro. Teatro Romea. 17.30h. Obra ‘El Hada Hermosinda’. Duración: 45 min. A partir de 2 años. Información: www.pupaclown.org. Centro Escénico Pupaclown. 17.30h. Nostalgia Ochentera. E.T. el extraterrestre (Steven Spielberg, 1982) Estados Unidos. 115’. VE. Entradas en la filmoteca. Filmoteca Regional Francisco Rabal. Sala A. 18h. Gran Árbol de Navidad. Espectáculo de Teatro de Títeres. Plaza Circular. 18h. Juegos y trabalenguas navideños. El Corte Inglés Gran Vía Salzillo. Sala de Ámbito Cultural. 19.30h. Sones Navideños.",
-      "fecha_inicio": "2026-12-29",
-      "fecha_fin": "2026-12-30",
-      "fecha_texto": "2026-12-29 · 2026-12-30",
-      "horario": "12:00",
-      "lugar": "Los Molinos del Río. Sala Caballerizas, Murcia",
-      "localidad": "Murcia",
-      "precio": "Con invitación",
-      "enlace_entradas": null,
-      "enlace": "https://eventos.murcia.es/163670/detail/micro-conciertos-para-ninos-lectores.html",
-      "fuente": "eventos.murcia.es",
-      "fecha_orden": "2026-12-29",
-      "karma": 45,
-      "categorias": [
-        "Infantil",
         "Música"
       ]
     },
@@ -3121,7 +3164,7 @@
       "enlace": "https://compralaentrada.com/event/santa-eulalia-murcia-2026",
       "fuente": "compralaentrada.com",
       "fecha_orden": "2026-12-30",
-      "karma": 69,
+      "karma": 84,
       "categorias": [
         "Música"
       ]
@@ -3141,7 +3184,7 @@
       "enlace": "https://www.murciocio.es/content/miercoles-30-de-diciembre-0#bobo-centro-escenico-pupaclown-murcia-17-30",
       "fuente": "murciocio.es",
       "fecha_orden": "2026-12-30",
-      "karma": 54,
+      "karma": 69,
       "categorias": [
         "Infantil"
       ]
@@ -3349,7 +3392,7 @@
       "enlace": "https://eventos.murcia.es/163721/detail/espectaculo-la-pandilla-de-drilo-navidad-rock-en-el-gran-arbol-de-navidad.html",
       "fuente": "eventos.murcia.es",
       "fecha_orden": "2027-01-01",
-      "karma": 45,
+      "karma": 60,
       "categorias": [
         "Visitas",
         "Navidad",
@@ -3392,7 +3435,28 @@
       "enlace": "https://www.teatroromea.es/Evento.aspx?frmid=1757",
       "fuente": "teatroromea.es",
       "fecha_orden": "2027-01-02",
-      "karma": 81,
+      "karma": 100,
+      "categorias": [
+        "Infantil",
+        "Música"
+      ]
+    },
+    {
+      "titulo": "'Caperucita Roja' de la Cía Pupaclown",
+      "subtitulo": "Teatro familiar: la cía. Pupaclown",
+      "descripcion": "La programación de Navidad 2026-2027 ofrece más de 350 actividades y vuelve a transformar las calles, plazas y jardines del municipio en espacios de encuentro y convivencia para vecinos y visitantes. 17.30h. Obra ‘Caperucita Roja’ de la Cía Pupaclown. Duración: 50 min. A partir de 3 años. Información: www.pupaclown.org. Centro Escénico Pupaclown. NAVIDAD Y REYES MAGOS 2026-2027 Sábado 2 de enero 11 h Visita del Cartero Real para recoger las cartas de los niños de la pedanía Plaza de la Constitución. La Ñora 11 a 14 y 17 a 20h. Gran Árbol de Navidad. Talleres en familia y Ludoteca baby (2 a 6 años). Plaza Circular. 12h. Títeres. “Queridos Reyes Magos…” de la Cía Los Claveles. Teatro. Duración: 45 m. Público Familiar a partir de 3 años. Ayuntamiento de Murcia. Sala Glorieta UNO. 12 h Actuación de magia familiar. Juan Mucha Magia Plaza de la Constitución. La Ñora 12.45h. Actuación La Pandilla de Drilo. Glorieta de España. Mercadillo de Navidad. 13h. Gran Árbol de Navidad. Espectáculo Magia en el Árbol. Plaza Circular. 17 h La Comitiva de SSMM los Reyes Magos saldrán de la Plaza de la Constitución por la C/ Mayor hasta la iglesia donde realizarán la Adoración al Niño. La Alberca. 17 y 19.30h. Musical familiar ‘Blancanieves, el musical’. Venta de entradas en la web y en taquilla del teatro. Teatro Romea. 17 a 20 h Visita del Rey Mago Melchor y su Cartero Real. También los días 3 y 4. Centro Comercial Thader 17.30h. Títeres. “Queridos Reyes Magos…” de la Cía Los Claveles. Teatro. Duración: 45 m. Público Familiar a partir de 3 años. Ayuntamiento de Murcia. Sala Glorieta UNO. 17.30h. Filmo en Familia. Matilda (Danny DeVito, 1996) Estados Unidos. 98’. VE . Entradas en taquilla. Filmoteca Regional Francisco Rabal. Sala A. 18h. Concierto de un Grupo de Cámara de la OJCM: Cuarteto de cuerda. Salón de Plenos. Ayuntamiento de Murcia. 18 a 21 h Campamento Real. La magia de Oriente llega al Carmen. Deja tu carta al Paje Real.",
+      "fecha_inicio": "2027-01-02",
+      "fecha_fin": "2027-01-03",
+      "fecha_texto": "2027-01-02 · 2027-01-03",
+      "horario": "12:00; 17:30",
+      "lugar": "Pupaclown, Murcia",
+      "localidad": "Sala Glorieta UNO",
+      "precio": "9€",
+      "enlace_entradas": "https://pupaclown.org/programacion/espectaculos/caperucita-roja-246/648",
+      "enlace": "https://eventos.murcia.es/164322/detail/caperucita-roja-de-la-cia-pupaclown.html",
+      "fuente": "eventos.murcia.es",
+      "fecha_orden": "2027-01-02",
+      "karma": 96,
       "categorias": [
         "Infantil",
         "Música"
@@ -3419,24 +3483,87 @@
       ]
     },
     {
-      "titulo": "'Caperucita Roja' de la Cía Pupaclown",
-      "subtitulo": "Teatro familiar: la cía. Pupaclown",
-      "descripcion": "La programación de Navidad 2026-2027 ofrece más de 350 actividades y vuelve a transformar las calles, plazas y jardines del municipio en espacios de encuentro y convivencia para vecinos y visitantes. 17.30h. Obra ‘Caperucita Roja’ de la Cía Pupaclown. Duración: 50 min. A partir de 3 años. Información: www.pupaclown.org. Centro Escénico Pupaclown. NAVIDAD Y REYES MAGOS 2026-2027 Sábado 2 de enero 11 h Visita del Cartero Real para recoger las cartas de los niños de la pedanía Plaza de la Constitución. La Ñora 11 a 14 y 17 a 20h. Gran Árbol de Navidad. Talleres en familia y Ludoteca baby (2 a 6 años). Plaza Circular. 12h. Títeres. “Queridos Reyes Magos…” de la Cía Los Claveles. Teatro. Duración: 45 m. Público Familiar a partir de 3 años. Ayuntamiento de Murcia. Sala Glorieta UNO. 12 h Actuación de magia familiar. Juan Mucha Magia Plaza de la Constitución. La Ñora 12.45h. Actuación La Pandilla de Drilo. Glorieta de España. Mercadillo de Navidad. 13h. Gran Árbol de Navidad. Espectáculo Magia en el Árbol. Plaza Circular. 17 h La Comitiva de SSMM los Reyes Magos saldrán de la Plaza de la Constitución por la C/ Mayor hasta la iglesia donde realizarán la Adoración al Niño. La Alberca. 17 y 19.30h. Musical familiar ‘Blancanieves, el musical’. Venta de entradas en la web y en taquilla del teatro. Teatro Romea. 17 a 20 h Visita del Rey Mago Melchor y su Cartero Real. También los días 3 y 4. Centro Comercial Thader 17.30h. Títeres. “Queridos Reyes Magos…” de la Cía Los Claveles. Teatro. Duración: 45 m. Público Familiar a partir de 3 años. Ayuntamiento de Murcia. Sala Glorieta UNO. 17.30h. Filmo en Familia. Matilda (Danny DeVito, 1996) Estados Unidos. 98’. VE . Entradas en taquilla. Filmoteca Regional Francisco Rabal. Sala A. 18h. Concierto de un Grupo de Cámara de la OJCM: Cuarteto de cuerda. Salón de Plenos. Ayuntamiento de Murcia. 18 a 21 h Campamento Real. La magia de Oriente llega al Carmen. Deja tu carta al Paje Real.",
+      "titulo": "Concierto The Red Velvet ‘New Year Swing’",
+      "subtitulo": "Concierto",
+      "descripcion": "La programación de Navidad 2026-2027 ofrece más de 350 actividades y vuelve a transformar las calles, plazas y jardines del municipio en espacios de encuentro y convivencia para vecinos y visitantes. 20.15h. Gran Árbol de Navidad. Concierto The Red Velvet ‘New Year Swing’. Plaza Circular. NAVIDAD Y REYES MAGOS 2026-2027 Sábado 2 de enero 11 h Visita del Cartero Real para recoger las cartas de los niños de la pedanía Plaza de la Constitución. La Ñora 11 a 14 y 17 a 20h. Gran Árbol de Navidad. Talleres en familia y Ludoteca baby (2 a 6 años). Plaza Circular. 12h. Títeres. “Queridos Reyes Magos…” de la Cía Los Claveles. Teatro. Duración: 45 m. Público Familiar a partir de 3 años. Ayuntamiento de Murcia. Sala Glorieta UNO. 12 h Actuación de magia familiar. Juan Mucha Magia Plaza de la Constitución. La Ñora 12.45h. Actuación La Pandilla de Drilo. Glorieta de España. Mercadillo de Navidad. 13h. Gran Árbol de Navidad. Espectáculo Magia en el Árbol. Plaza Circular. 17 h La Comitiva de SSMM los Reyes Magos saldrán de la Plaza de la Constitución por la C/ Mayor hasta la iglesia donde realizarán la Adoración al Niño. La Alberca. 17 y 19.30h. Musical familiar ‘Blancanieves, el musical’. Venta de entradas en la web y en taquilla del teatro. Teatro Romea. 17 a 20 h Visita del Rey Mago Melchor y su Cartero Real. También los días 3 y 4. Centro Comercial Thader 17.30h. Títeres. “Queridos Reyes Magos…” de la Cía Los Claveles. Teatro. Duración: 45 m. Público Familiar a partir de 3 años. Ayuntamiento de Murcia. Sala Glorieta UNO. 17.30h. Filmo en Familia. Matilda (Danny DeVito, 1996) Estados Unidos. 98’. VE . Entradas en taquilla. Filmoteca Regional Francisco Rabal. Sala A. 17.30h. Obra ‘Caperucita Roja’ de la Cía Pupaclown. Duración: 50 min. A partir de 3 años. Información: www.pupaclown.org. Centro Escénico Pupaclown. 18h. Concierto de un Grupo de Cámara de la OJCM: Cuarteto de cuerda. Salón de Plenos. Ayuntamiento de Murcia. 18 a 21 h Campamento Real.",
+      "fecha_inicio": "2027-01-02",
+      "fecha_fin": "2027-01-02",
+      "fecha_texto": "2027-01-02",
+      "horario": "20:15",
+      "lugar": "Plaza Circular, Murcia",
+      "localidad": "Sala Glorieta UNO",
+      "precio": "Gratis",
+      "enlace_entradas": null,
+      "enlace": "https://eventos.murcia.es/164325/detail/concierto-the-red-velvet-lnew-year-swingr.html",
+      "fuente": "eventos.murcia.es",
+      "fecha_orden": "2027-01-02",
+      "karma": 60,
+      "categorias": [
+        "Música"
+      ]
+    },
+    {
+      "titulo": "Concierto de Blue Cheese",
+      "subtitulo": "Concierto",
+      "descripcion": "La programación de Navidad 2026-2027 ofrece más de 350 actividades y vuelve a transformar las calles, plazas y jardines del municipio en espacios de encuentro y convivencia para vecinos y visitantes. 22h. Concierto de Blue Cheese. Glorieta de España. Escenario Talento Joven. NAVIDAD Y REYES MAGOS 2026-2027 Sábado 2 de enero 11 h Visita del Cartero Real para recoger las cartas de los niños de la pedanía Plaza de la Constitución. La Ñora 11 a 14 y 17 a 20h. Gran Árbol de Navidad. Talleres en familia y Ludoteca baby (2 a 6 años). Plaza Circular. 12h. Títeres. “Queridos Reyes Magos…” de la Cía Los Claveles. Teatro. Duración: 45 m. Público Familiar a partir de 3 años. Ayuntamiento de Murcia. Sala Glorieta UNO. 12 h Actuación de magia familiar. Juan Mucha Magia Plaza de la Constitución. La Ñora 12.45h. Actuación La Pandilla de Drilo. Glorieta de España. Mercadillo de Navidad. 13h. Gran Árbol de Navidad. Espectáculo Magia en el Árbol. Plaza Circular. 17 h La Comitiva de SSMM los Reyes Magos saldrán de la Plaza de la Constitución por la C/ Mayor hasta la iglesia donde realizarán la Adoración al Niño. La Alberca. 17 y 19.30h. Musical familiar ‘Blancanieves, el musical’. Venta de entradas en la web y en taquilla del teatro. Teatro Romea. 17 a 20 h Visita del Rey Mago Melchor y su Cartero Real. También los días 3 y 4. Centro Comercial Thader 17.30h. Obra ‘Caperucita Roja’ de la Cía Pupaclown. Duración: 50 min. A partir de 3 años. Información: www.pupaclown.org. Centro Escénico Pupaclown. 17.30h. Títeres. “Queridos Reyes Magos…” de la Cía Los Claveles. Teatro. Duración: 45 m. Público Familiar a partir de 3 años. Ayuntamiento de Murcia. Sala Glorieta UNO. 17.30h. Filmo en Familia. Matilda (Danny DeVito, 1996) Estados Unidos. 98’. VE . Entradas en taquilla. Filmoteca Regional Francisco Rabal. Sala A. 18h. Concierto de un Grupo de Cámara de la OJCM: Cuarteto de cuerda. Salón de Plenos. Ayuntamiento de Murcia. 18 a 21 h Campamento Real. La magia de Oriente llega al Carmen.",
+      "fecha_inicio": "2027-01-02",
+      "fecha_fin": "2027-01-02",
+      "fecha_texto": "2027-01-02",
+      "horario": "22:00",
+      "lugar": "Ayuntamiento de Murcia, Murcia",
+      "localidad": "Sala Glorieta UNO",
+      "precio": "Gratis",
+      "enlace_entradas": null,
+      "enlace": "https://eventos.murcia.es/164326/detail/concierto-de-blue-cheese.html",
+      "fuente": "eventos.murcia.es",
+      "fecha_orden": "2027-01-02",
+      "karma": 60,
+      "categorias": [
+        "Circo y magia",
+        "Música"
+      ]
+    },
+    {
+      "titulo": "Títeres 'Queridos Reyes Magos…' Cía. Los Claveles",
+      "subtitulo": "Títeres: Los Claveles",
+      "descripcion": "La programación de Navidad 2026-2027 ofrece más de 350 actividades y vuelve a transformar las calles, plazas y jardines del municipio en espacios de encuentro y convivencia para vecinos y visitantes. 17.30h. Títeres. “Queridos Reyes Magos…” de la Cía Los Claveles Teatro. Duración: 45 m. Público Familiar a partir de 3 años. Ayuntamiento de Murcia. Sala Glorieta UNO. NAVIDAD Y REYES MAGOS 2026-2027 Domingo 3 de enero 11 a 14h. Gran Árbol de Navidad. Talleres en familia y Ludoteca baby (2 a 6 años). Plaza Circular. 12h. Obra ‘Caperucita Roja’ Duración: 50 min. A partir de 3 años. Información: www.pupaclown.org. Centro Escénico Pupaclown. 12h. Acordes de Navidad. Concierto de la Agrupación Musical de Puente Tocinos. Plaza Apóstoles. 13h. Gran Árbol de Navidad. Cuentacuentos ‘Una Navidad de cuento’. Plaza Circular. 17 h Cabalgata de Reyes Magos por la calle Mayor. A su término, en el recinto de fiestas, sus majestades los reyes se dirigirán a todos los asistentes y los niños entregaran sus cartas. Santa Cruz. 17 y 19.30h. Musical Familiar “Blancanieves, el musical”. Venta de entradas en la web y taquillas del teatro. Teatro Romea. 18h. Concierto de Grupo de Cámara de la OJCM: Dúo de Violonchelo y piano. Salón de Plenos. Ayuntamiento de Murcia. 18.30 h Cabalgata Reyes Magos. Itinerario:C/ Sierra de Carrascoy, Avda. Los Jerónimos, C/ San Jerónimo, C/ Mayor, finalizando en la Plaza de la Iglesia. A su término los Reyes adorarán al niño en la Iglesia y recibirán a los niños de la pedanía. Durante la recepción se obsequiará con Roscón de Reyes y chocolate La Ñora 19h. Navilandia. Actuación. Bella y Bestia. Recinto Ferial La Fica. 19 h Encuentro de los Reyes Magos con los niños, degustación de chocolate con monas, reparto de juguetes. Cabezo de la plata. Centro Municipal 19.30h. Espectáculo piromusical. Margen del río entre Pasarela Miguel Caballero y Puente Nuevo. 20h. Concierto de Perico Cánovas. Glorieta de España. Escenario Talento Joven. 20.15h. Gran Árbol de Navidad.",
       "fecha_inicio": "2027-01-02",
       "fecha_fin": "2027-01-03",
       "fecha_texto": "2027-01-02 · 2027-01-03",
       "horario": "12:00; 17:30",
-      "lugar": "Pupaclown, Murcia",
+      "lugar": "Ayuntamiento de Murcia, Murcia",
       "localidad": "Sala Glorieta UNO",
-      "precio": "9€",
-      "enlace_entradas": "https://pupaclown.org/programacion/espectaculos/caperucita-roja-246/648",
-      "enlace": "https://eventos.murcia.es/164322/detail/caperucita-roja-de-la-cia-pupaclown.html",
+      "precio": "Gratis",
+      "enlace_entradas": null,
+      "enlace": "https://eventos.murcia.es/164320/detail/titeres-queridos-reyes-magosh-cia-los-claveles.html",
       "fuente": "eventos.murcia.es",
       "fecha_orden": "2027-01-02",
-      "karma": 66,
+      "karma": 60,
       "categorias": [
         "Infantil",
+        "Navidad",
         "Música"
+      ]
+    },
+    {
+      "titulo": "Actuación La Pandilla de Drilo en La Glorieta",
+      "subtitulo": "Espectáculo familiar",
+      "descripcion": "La programación de Navidad 2026-2027 ofrece más de 350 actividades y vuelve a transformar las calles, plazas y jardines del municipio en espacios de encuentro y convivencia para vecinos y visitantes. 12.45h. Actuación La Pandilla de Drilo. Glorieta de España. Mercadillo de Navidad. NAVIDAD Y REYES MAGOS 2026-2027 Sábado 2 de enero 11 h Visita del Cartero Real para recoger las cartas de los niños de la pedanía Plaza de la Constitución. La Ñora 11 a 14 y 17 a 20h. Gran Árbol de Navidad. Talleres en familia y Ludoteca baby (2 a 6 años). Plaza Circular. 12h. Títeres. “Queridos Reyes Magos…” de la Cía Los Claveles. Teatro. Duración: 45 m. Público Familiar a partir de 3 años. Ayuntamiento de Murcia. Sala Glorieta UNO. 12 h Actuación de magia familiar. Juan Mucha Magia Plaza de la Constitución. La Ñora 13h. Gran Árbol de Navidad. Espectáculo Magia en el Árbol. Plaza Circular. 17 h La Comitiva de SSMM los Reyes Magos saldrán de la Plaza de la Constitución por la C/ Mayor hasta la iglesia donde realizarán la Adoración al Niño. La Alberca. 17 y 19.30h. Musical familiar ‘Blancanieves, el musical’. Venta de entradas en la web y en taquilla del teatro. Teatro Romea. 17 a 20 h Visita del Rey Mago Melchor y su Cartero Real. También los días 3 y 4. Centro Comercial Thader 17.30h. Obra ‘Caperucita Roja’ de la Cía Pupaclown. Duración: 50 min. A partir de 3 años. Información: www.pupaclown.org. Centro Escénico Pupaclown. 17.30h. Títeres. “Queridos Reyes Magos…” de la Cía Los Claveles. Teatro. Duración: 45 m. Público Familiar a partir de 3 años. Ayuntamiento de Murcia. Sala Glorieta UNO. 17.30h. Filmo en Familia. Matilda (Danny DeVito, 1996) Estados Unidos. 98’. VE . Entradas en taquilla. Filmoteca Regional Francisco Rabal. Sala A. 18h. Concierto de un Grupo de Cámara de la OJCM: Cuarteto de cuerda. Salón de Plenos. Ayuntamiento de Murcia. 18 a 21 h Campamento Real. La magia de Oriente llega al Carmen. Deja tu carta al Paje Real.",
+      "fecha_inicio": "2027-01-02",
+      "fecha_fin": "2027-01-02",
+      "fecha_texto": "2027-01-02",
+      "horario": "12:45",
+      "lugar": "Ayuntamiento de Murcia, Murcia",
+      "localidad": "Sala Glorieta UNO",
+      "precio": "Gratis",
+      "enlace_entradas": null,
+      "enlace": "https://eventos.murcia.es/164321/detail/actuacion-la-pandilla-de-drilo-en-la-glorieta.html",
+      "fuente": "eventos.murcia.es",
+      "fecha_orden": "2027-01-02",
+      "karma": 52,
+      "categorias": [
+        "Visitas",
+        "Infantil"
       ]
     },
     {
@@ -3480,69 +3607,6 @@
       ]
     },
     {
-      "titulo": "Concierto The Red Velvet ‘New Year Swing’",
-      "subtitulo": "Concierto",
-      "descripcion": "La programación de Navidad 2026-2027 ofrece más de 350 actividades y vuelve a transformar las calles, plazas y jardines del municipio en espacios de encuentro y convivencia para vecinos y visitantes. 20.15h. Gran Árbol de Navidad. Concierto The Red Velvet ‘New Year Swing’. Plaza Circular. NAVIDAD Y REYES MAGOS 2026-2027 Sábado 2 de enero 11 h Visita del Cartero Real para recoger las cartas de los niños de la pedanía Plaza de la Constitución. La Ñora 11 a 14 y 17 a 20h. Gran Árbol de Navidad. Talleres en familia y Ludoteca baby (2 a 6 años). Plaza Circular. 12h. Títeres. “Queridos Reyes Magos…” de la Cía Los Claveles. Teatro. Duración: 45 m. Público Familiar a partir de 3 años. Ayuntamiento de Murcia. Sala Glorieta UNO. 12 h Actuación de magia familiar. Juan Mucha Magia Plaza de la Constitución. La Ñora 12.45h. Actuación La Pandilla de Drilo. Glorieta de España. Mercadillo de Navidad. 13h. Gran Árbol de Navidad. Espectáculo Magia en el Árbol. Plaza Circular. 17 h La Comitiva de SSMM los Reyes Magos saldrán de la Plaza de la Constitución por la C/ Mayor hasta la iglesia donde realizarán la Adoración al Niño. La Alberca. 17 y 19.30h. Musical familiar ‘Blancanieves, el musical’. Venta de entradas en la web y en taquilla del teatro. Teatro Romea. 17 a 20 h Visita del Rey Mago Melchor y su Cartero Real. También los días 3 y 4. Centro Comercial Thader 17.30h. Títeres. “Queridos Reyes Magos…” de la Cía Los Claveles. Teatro. Duración: 45 m. Público Familiar a partir de 3 años. Ayuntamiento de Murcia. Sala Glorieta UNO. 17.30h. Filmo en Familia. Matilda (Danny DeVito, 1996) Estados Unidos. 98’. VE . Entradas en taquilla. Filmoteca Regional Francisco Rabal. Sala A. 17.30h. Obra ‘Caperucita Roja’ de la Cía Pupaclown. Duración: 50 min. A partir de 3 años. Información: www.pupaclown.org. Centro Escénico Pupaclown. 18h. Concierto de un Grupo de Cámara de la OJCM: Cuarteto de cuerda. Salón de Plenos. Ayuntamiento de Murcia. 18 a 21 h Campamento Real.",
-      "fecha_inicio": "2027-01-02",
-      "fecha_fin": "2027-01-02",
-      "fecha_texto": "2027-01-02",
-      "horario": "20:15",
-      "lugar": "Plaza Circular, Murcia",
-      "localidad": "Sala Glorieta UNO",
-      "precio": "Gratis",
-      "enlace_entradas": null,
-      "enlace": "https://eventos.murcia.es/164325/detail/concierto-the-red-velvet-lnew-year-swingr.html",
-      "fuente": "eventos.murcia.es",
-      "fecha_orden": "2027-01-02",
-      "karma": 45,
-      "categorias": [
-        "Música"
-      ]
-    },
-    {
-      "titulo": "Concierto de Blue Cheese",
-      "subtitulo": "Concierto",
-      "descripcion": "La programación de Navidad 2026-2027 ofrece más de 350 actividades y vuelve a transformar las calles, plazas y jardines del municipio en espacios de encuentro y convivencia para vecinos y visitantes. 22h. Concierto de Blue Cheese. Glorieta de España. Escenario Talento Joven. NAVIDAD Y REYES MAGOS 2026-2027 Sábado 2 de enero 11 h Visita del Cartero Real para recoger las cartas de los niños de la pedanía Plaza de la Constitución. La Ñora 11 a 14 y 17 a 20h. Gran Árbol de Navidad. Talleres en familia y Ludoteca baby (2 a 6 años). Plaza Circular. 12h. Títeres. “Queridos Reyes Magos…” de la Cía Los Claveles. Teatro. Duración: 45 m. Público Familiar a partir de 3 años. Ayuntamiento de Murcia. Sala Glorieta UNO. 12 h Actuación de magia familiar. Juan Mucha Magia Plaza de la Constitución. La Ñora 12.45h. Actuación La Pandilla de Drilo. Glorieta de España. Mercadillo de Navidad. 13h. Gran Árbol de Navidad. Espectáculo Magia en el Árbol. Plaza Circular. 17 h La Comitiva de SSMM los Reyes Magos saldrán de la Plaza de la Constitución por la C/ Mayor hasta la iglesia donde realizarán la Adoración al Niño. La Alberca. 17 y 19.30h. Musical familiar ‘Blancanieves, el musical’. Venta de entradas en la web y en taquilla del teatro. Teatro Romea. 17 a 20 h Visita del Rey Mago Melchor y su Cartero Real. También los días 3 y 4. Centro Comercial Thader 17.30h. Obra ‘Caperucita Roja’ de la Cía Pupaclown. Duración: 50 min. A partir de 3 años. Información: www.pupaclown.org. Centro Escénico Pupaclown. 17.30h. Títeres. “Queridos Reyes Magos…” de la Cía Los Claveles. Teatro. Duración: 45 m. Público Familiar a partir de 3 años. Ayuntamiento de Murcia. Sala Glorieta UNO. 17.30h. Filmo en Familia. Matilda (Danny DeVito, 1996) Estados Unidos. 98’. VE . Entradas en taquilla. Filmoteca Regional Francisco Rabal. Sala A. 18h. Concierto de un Grupo de Cámara de la OJCM: Cuarteto de cuerda. Salón de Plenos. Ayuntamiento de Murcia. 18 a 21 h Campamento Real. La magia de Oriente llega al Carmen.",
-      "fecha_inicio": "2027-01-02",
-      "fecha_fin": "2027-01-02",
-      "fecha_texto": "2027-01-02",
-      "horario": "22:00",
-      "lugar": "Ayuntamiento de Murcia, Murcia",
-      "localidad": "Sala Glorieta UNO",
-      "precio": "Gratis",
-      "enlace_entradas": null,
-      "enlace": "https://eventos.murcia.es/164326/detail/concierto-de-blue-cheese.html",
-      "fuente": "eventos.murcia.es",
-      "fecha_orden": "2027-01-02",
-      "karma": 45,
-      "categorias": [
-        "Circo y magia",
-        "Música"
-      ]
-    },
-    {
-      "titulo": "Títeres 'Queridos Reyes Magos…' Cía. Los Claveles",
-      "subtitulo": "Títeres: Los Claveles",
-      "descripcion": "La programación de Navidad 2026-2027 ofrece más de 350 actividades y vuelve a transformar las calles, plazas y jardines del municipio en espacios de encuentro y convivencia para vecinos y visitantes. 17.30h. Títeres. “Queridos Reyes Magos…” de la Cía Los Claveles Teatro. Duración: 45 m. Público Familiar a partir de 3 años. Ayuntamiento de Murcia. Sala Glorieta UNO. NAVIDAD Y REYES MAGOS 2026-2027 Domingo 3 de enero 11 a 14h. Gran Árbol de Navidad. Talleres en familia y Ludoteca baby (2 a 6 años). Plaza Circular. 12h. Obra ‘Caperucita Roja’ Duración: 50 min. A partir de 3 años. Información: www.pupaclown.org. Centro Escénico Pupaclown. 12h. Acordes de Navidad. Concierto de la Agrupación Musical de Puente Tocinos. Plaza Apóstoles. 13h. Gran Árbol de Navidad. Cuentacuentos ‘Una Navidad de cuento’. Plaza Circular. 17 h Cabalgata de Reyes Magos por la calle Mayor. A su término, en el recinto de fiestas, sus majestades los reyes se dirigirán a todos los asistentes y los niños entregaran sus cartas. Santa Cruz. 17 y 19.30h. Musical Familiar “Blancanieves, el musical”. Venta de entradas en la web y taquillas del teatro. Teatro Romea. 18h. Concierto de Grupo de Cámara de la OJCM: Dúo de Violonchelo y piano. Salón de Plenos. Ayuntamiento de Murcia. 18.30 h Cabalgata Reyes Magos. Itinerario:C/ Sierra de Carrascoy, Avda. Los Jerónimos, C/ San Jerónimo, C/ Mayor, finalizando en la Plaza de la Iglesia. A su término los Reyes adorarán al niño en la Iglesia y recibirán a los niños de la pedanía. Durante la recepción se obsequiará con Roscón de Reyes y chocolate La Ñora 19h. Navilandia. Actuación. Bella y Bestia. Recinto Ferial La Fica. 19 h Encuentro de los Reyes Magos con los niños, degustación de chocolate con monas, reparto de juguetes. Cabezo de la plata. Centro Municipal 19.30h. Espectáculo piromusical. Margen del río entre Pasarela Miguel Caballero y Puente Nuevo. 20h. Concierto de Perico Cánovas. Glorieta de España. Escenario Talento Joven. 20.15h. Gran Árbol de Navidad.",
-      "fecha_inicio": "2027-01-02",
-      "fecha_fin": "2027-01-03",
-      "fecha_texto": "2027-01-02 · 2027-01-03",
-      "horario": "12:00; 17:30",
-      "lugar": "Ayuntamiento de Murcia, Murcia",
-      "localidad": "Sala Glorieta UNO",
-      "precio": "Gratis",
-      "enlace_entradas": null,
-      "enlace": "https://eventos.murcia.es/164320/detail/titeres-queridos-reyes-magosh-cia-los-claveles.html",
-      "fuente": "eventos.murcia.es",
-      "fecha_orden": "2027-01-02",
-      "karma": 45,
-      "categorias": [
-        "Infantil",
-        "Navidad",
-        "Música"
-      ]
-    },
-    {
       "titulo": "Espectáculo piromusical",
       "subtitulo": null,
       "descripcion": "La programación de Navidad 2026-2027 ofrece más de 350 actividades y vuelve a transformar las calles, plazas y jardines del municipio en espacios de encuentro y convivencia para vecinos y visitantes. 19.30h. Espectáculo piromusical. Margen del río entre Pasarela Miguel Caballero y Puente Nuevo. NAVIDAD Y REYES MAGOS 2026-2027 Domingo 3 de enero 11 a 14h. Gran Árbol de Navidad. Talleres en familia y Ludoteca baby (2 a 6 años). Plaza Circular. 12h. Obra ‘Caperucita Roja’ Duración: 50 min. A partir de 3 años. Información: www.pupaclown.org. Centro Escénico Pupaclown. 12h. Acordes de Navidad. Concierto de la Agrupación Musical de Puente Tocinos. Plaza Apóstoles. 13h. Gran Árbol de Navidad. Cuentacuentos ‘Una Navidad de cuento’. Plaza Circular. 17 h Cabalgata de Reyes Magos por la calle Mayor. A su término, en el recinto de fiestas, sus majestades los reyes se dirigirán a todos los asistentes y los niños entregaran sus cartas. Santa Cruz. 17 y 19.30h. Musical Familiar “Blancanieves, el musical”. Venta de entradas en la web y taquillas del teatro. Teatro Romea. 17.30h. Títeres. “Queridos Reyes Magos…” de la Cía Los Claveles Teatro. Duración: 45 m. Público Familiar a partir de 3 años. Ayuntamiento de Murcia. Sala Glorieta UNO. 18h. Concierto de Grupo de Cámara de la OJCM: Dúo de Violonchelo y piano. Salón de Plenos. Ayuntamiento de Murcia. 18.30 h Cabalgata Reyes Magos. Itinerario:C/ Sierra de Carrascoy, Avda. Los Jerónimos, C/ San Jerónimo, C/ Mayor, finalizando en la Plaza de la Iglesia. A su término los Reyes adorarán al niño en la Iglesia y recibirán a los niños de la pedanía. Durante la recepción se obsequiará con Roscón de Reyes y chocolate La Ñora 19h. Navilandia. Actuación. Bella y Bestia. Recinto Ferial La Fica. 19 h Encuentro de los Reyes Magos con los niños, degustación de chocolate con monas, reparto de juguetes. Cabezo de la plata. Centro Municipal 20h. Concierto de Perico Cánovas. Glorieta de España. Escenario Talento Joven. 20.15h. Gran Árbol de Navidad.",
@@ -3559,29 +3623,8 @@
       "fecha_orden": "2027-01-02",
       "karma": 45,
       "categorias": [
-        "Infantil",
+        "Teatro",
         "Música"
-      ]
-    },
-    {
-      "titulo": "Actuación La Pandilla de Drilo en La Glorieta",
-      "subtitulo": "Espectáculo familiar",
-      "descripcion": "La programación de Navidad 2026-2027 ofrece más de 350 actividades y vuelve a transformar las calles, plazas y jardines del municipio en espacios de encuentro y convivencia para vecinos y visitantes. 12.45h. Actuación La Pandilla de Drilo. Glorieta de España. Mercadillo de Navidad. NAVIDAD Y REYES MAGOS 2026-2027 Sábado 2 de enero 11 h Visita del Cartero Real para recoger las cartas de los niños de la pedanía Plaza de la Constitución. La Ñora 11 a 14 y 17 a 20h. Gran Árbol de Navidad. Talleres en familia y Ludoteca baby (2 a 6 años). Plaza Circular. 12h. Títeres. “Queridos Reyes Magos…” de la Cía Los Claveles. Teatro. Duración: 45 m. Público Familiar a partir de 3 años. Ayuntamiento de Murcia. Sala Glorieta UNO. 12 h Actuación de magia familiar. Juan Mucha Magia Plaza de la Constitución. La Ñora 13h. Gran Árbol de Navidad. Espectáculo Magia en el Árbol. Plaza Circular. 17 h La Comitiva de SSMM los Reyes Magos saldrán de la Plaza de la Constitución por la C/ Mayor hasta la iglesia donde realizarán la Adoración al Niño. La Alberca. 17 y 19.30h. Musical familiar ‘Blancanieves, el musical’. Venta de entradas en la web y en taquilla del teatro. Teatro Romea. 17 a 20 h Visita del Rey Mago Melchor y su Cartero Real. También los días 3 y 4. Centro Comercial Thader 17.30h. Obra ‘Caperucita Roja’ de la Cía Pupaclown. Duración: 50 min. A partir de 3 años. Información: www.pupaclown.org. Centro Escénico Pupaclown. 17.30h. Títeres. “Queridos Reyes Magos…” de la Cía Los Claveles. Teatro. Duración: 45 m. Público Familiar a partir de 3 años. Ayuntamiento de Murcia. Sala Glorieta UNO. 17.30h. Filmo en Familia. Matilda (Danny DeVito, 1996) Estados Unidos. 98’. VE . Entradas en taquilla. Filmoteca Regional Francisco Rabal. Sala A. 18h. Concierto de un Grupo de Cámara de la OJCM: Cuarteto de cuerda. Salón de Plenos. Ayuntamiento de Murcia. 18 a 21 h Campamento Real. La magia de Oriente llega al Carmen. Deja tu carta al Paje Real.",
-      "fecha_inicio": "2027-01-02",
-      "fecha_fin": "2027-01-02",
-      "fecha_texto": "2027-01-02",
-      "horario": "12:45",
-      "lugar": "Ayuntamiento de Murcia, Murcia",
-      "localidad": "Sala Glorieta UNO",
-      "precio": "Gratis",
-      "enlace_entradas": null,
-      "enlace": "https://eventos.murcia.es/164321/detail/actuacion-la-pandilla-de-drilo-en-la-glorieta.html",
-      "fuente": "eventos.murcia.es",
-      "fecha_orden": "2027-01-02",
-      "karma": 37,
-      "categorias": [
-        "Visitas",
-        "Infantil"
       ]
     },
     {
@@ -3599,7 +3642,7 @@
       "enlace": "https://www.teatrocircomurcia.es/programacion/categoria/0/filtro/0/li/0/evento/2128",
       "fuente": "teatrocircomurcia.es",
       "fecha_orden": "2027-01-03",
-      "karma": 86,
+      "karma": 100,
       "categorias": [
         "Música",
         "Navidad"
@@ -3620,10 +3663,31 @@
       "enlace": "https://www.auditoriomurcia.org/agenda/concierto-de-ano-nuevo-navidad-con-fundacion-cajamurcia-53495",
       "fuente": "auditoriomurcia.org",
       "fecha_orden": "2027-01-03",
-      "karma": 81,
+      "karma": 96,
       "categorias": [
         "Música",
         "Navidad"
+      ]
+    },
+    {
+      "titulo": "Concierto de Perico Cánovas en La Glorieta",
+      "subtitulo": "Concierto",
+      "descripcion": "La programación de Navidad 2026-2027 ofrece más de 350 actividades y vuelve a transformar las calles, plazas y jardines del municipio en espacios de encuentro y convivencia para vecinos y visitantes. 20h. Concierto de Perico Cánovas. Glorieta de España. Escenario Talento Joven. NAVIDAD Y REYES MAGOS 2026-2027 Domingo 3 de enero 11 a 14h. Gran Árbol de Navidad. Talleres en familia y Ludoteca baby (2 a 6 años). Plaza Circular. 12h. Obra ‘Caperucita Roja’ Duración: 50 min. A partir de 3 años. Información: www.pupaclown.org. Centro Escénico Pupaclown. 12h. Acordes de Navidad. Concierto de la Agrupación Musical de Puente Tocinos. Plaza Apóstoles. 13h. Gran Árbol de Navidad. Cuentacuentos ‘Una Navidad de cuento’. Plaza Circular. 17 h Cabalgata de Reyes Magos por la calle Mayor. A su término, en el recinto de fiestas, sus majestades los reyes se dirigirán a todos los asistentes y los niños entregaran sus cartas. Santa Cruz. 17 y 19.30h. Musical Familiar “Blancanieves, el musical”. Venta de entradas en la web y taquillas del teatro. Teatro Romea. 17.30h. Títeres. “Queridos Reyes Magos…” de la Cía Los Claveles Teatro. Duración: 45 m. Público Familiar a partir de 3 años. Ayuntamiento de Murcia. Sala Glorieta UNO. 18h. Concierto de Grupo de Cámara de la OJCM: Dúo de Violonchelo y piano. Salón de Plenos. Ayuntamiento de Murcia. 18.30 h Cabalgata Reyes Magos. Itinerario:C/ Sierra de Carrascoy, Avda. Los Jerónimos, C/ San Jerónimo, C/ Mayor, finalizando en la Plaza de la Iglesia. A su término los Reyes adorarán al niño en la Iglesia y recibirán a los niños de la pedanía. Durante la recepción se obsequiará con Roscón de Reyes y chocolate La Ñora 19h. Navilandia. Actuación. Bella y Bestia. Recinto Ferial La Fica. 19 h Encuentro de los Reyes Magos con los niños, degustación de chocolate con monas, reparto de juguetes. Cabezo de la plata. Centro Municipal 19.30h. Espectáculo piromusical. Margen del río entre Pasarela Miguel Caballero y Puente Nuevo. 20.15h. Gran Árbol de Navidad.",
+      "fecha_inicio": "2027-01-03",
+      "fecha_fin": "2027-01-03",
+      "fecha_texto": "2027-01-03",
+      "horario": "20:00",
+      "lugar": "Ayuntamiento de Murcia, Murcia",
+      "localidad": "Sala Glorieta UNO",
+      "precio": "Gratis",
+      "enlace_entradas": null,
+      "enlace": "https://eventos.murcia.es/164353/detail/concierto-de-perico-canovas-en-la-glorieta.html",
+      "fuente": "eventos.murcia.es",
+      "fecha_orden": "2027-01-03",
+      "karma": 60,
+      "categorias": [
+        "Circo y magia",
+        "Música"
       ]
     },
     {
@@ -3643,27 +3707,6 @@
       "fecha_orden": "2027-01-03",
       "karma": 45,
       "categorias": [
-        "Música"
-      ]
-    },
-    {
-      "titulo": "Concierto de Perico Cánovas en La Glorieta",
-      "subtitulo": "Concierto",
-      "descripcion": "La programación de Navidad 2026-2027 ofrece más de 350 actividades y vuelve a transformar las calles, plazas y jardines del municipio en espacios de encuentro y convivencia para vecinos y visitantes. 20h. Concierto de Perico Cánovas. Glorieta de España. Escenario Talento Joven. NAVIDAD Y REYES MAGOS 2026-2027 Domingo 3 de enero 11 a 14h. Gran Árbol de Navidad. Talleres en familia y Ludoteca baby (2 a 6 años). Plaza Circular. 12h. Obra ‘Caperucita Roja’ Duración: 50 min. A partir de 3 años. Información: www.pupaclown.org. Centro Escénico Pupaclown. 12h. Acordes de Navidad. Concierto de la Agrupación Musical de Puente Tocinos. Plaza Apóstoles. 13h. Gran Árbol de Navidad. Cuentacuentos ‘Una Navidad de cuento’. Plaza Circular. 17 h Cabalgata de Reyes Magos por la calle Mayor. A su término, en el recinto de fiestas, sus majestades los reyes se dirigirán a todos los asistentes y los niños entregaran sus cartas. Santa Cruz. 17 y 19.30h. Musical Familiar “Blancanieves, el musical”. Venta de entradas en la web y taquillas del teatro. Teatro Romea. 17.30h. Títeres. “Queridos Reyes Magos…” de la Cía Los Claveles Teatro. Duración: 45 m. Público Familiar a partir de 3 años. Ayuntamiento de Murcia. Sala Glorieta UNO. 18h. Concierto de Grupo de Cámara de la OJCM: Dúo de Violonchelo y piano. Salón de Plenos. Ayuntamiento de Murcia. 18.30 h Cabalgata Reyes Magos. Itinerario:C/ Sierra de Carrascoy, Avda. Los Jerónimos, C/ San Jerónimo, C/ Mayor, finalizando en la Plaza de la Iglesia. A su término los Reyes adorarán al niño en la Iglesia y recibirán a los niños de la pedanía. Durante la recepción se obsequiará con Roscón de Reyes y chocolate La Ñora 19h. Navilandia. Actuación. Bella y Bestia. Recinto Ferial La Fica. 19 h Encuentro de los Reyes Magos con los niños, degustación de chocolate con monas, reparto de juguetes. Cabezo de la plata. Centro Municipal 19.30h. Espectáculo piromusical. Margen del río entre Pasarela Miguel Caballero y Puente Nuevo. 20.15h. Gran Árbol de Navidad.",
-      "fecha_inicio": "2027-01-03",
-      "fecha_fin": "2027-01-03",
-      "fecha_texto": "2027-01-03",
-      "horario": "20:00",
-      "lugar": "Ayuntamiento de Murcia, Murcia",
-      "localidad": "Sala Glorieta UNO",
-      "precio": "Gratis",
-      "enlace_entradas": null,
-      "enlace": "https://eventos.murcia.es/164353/detail/concierto-de-perico-canovas-en-la-glorieta.html",
-      "fuente": "eventos.murcia.es",
-      "fecha_orden": "2027-01-03",
-      "karma": 45,
-      "categorias": [
-        "Circo y magia",
         "Música"
       ]
     },
@@ -3785,10 +3828,51 @@
       "enlace": "https://www.murciocio.es/content/lunes-4-de-enero-de-2027#y-entonces-cataplan-centro-escenico-pupaclown-murcia-17-30",
       "fuente": "murciocio.es",
       "fecha_orden": "2027-01-04",
-      "karma": 59,
+      "karma": 74,
       "categorias": [
         "Circo y magia",
         "Infantil"
+      ]
+    },
+    {
+      "titulo": "Epifanía. La estrella que cambió la historia",
+      "subtitulo": "500 drones sobre el río Segura",
+      "descripcion": "Espectáculo de drones sobre el río Segura que recrea el viaje de los Reyes Magos guiados por la estrella de Oriente. Cientos de luces dibujarán en el cielo una historia de esperanza, emoción y tradición, transformando la noche murciana en una experiencia única para disfrutar en familia. 20h. EPIFANÍA. La estrella que cambió la historia. Paseo Fluvial. Murcia Río. NAVIDAD Y REYES MAGOS 2026-2027 Lunes 4 de enero Jornada de donación de sangre y médula. De 9.30h a 14h. y de 16h a 21h. Sala Glorieta UNO. Ayuntamiento de Murcia. 11 a 14 y de 17 a 20h. Gran Árbol de Navidad. Talleres en familia y Ludoteca baby (2 a 6 años). Plaza Circular. 11h. Degustación ‘El gran Roscón del Árbol’. Gran Árbol de Navidad. Plaza Circular. 11.30h. Taller ‘Bienvenida a los Reyes Magos’. El Corte Inglés Gran Vía Salzillo. Sala de Ámbito Cultural. 13h. Gran Árbol de Navidad. Espectáculo de Magia en el Árbol. Plaza Circular. 17 y 19.30h. Musical familiar “Blancanieves, el musical”. Venta de entradas en la web y taquillas del teatro. Teatro Romea. 17.30h. Obra ‘Y entonces….cataplán’. Duración: 50 min. Público Familiar. Información: www.pupaclown.org. Centro Escénico Pupaclown. 17.30 h Cabalgata de los Reyes Magos con carruajes a caballos en San Antón. Con la colaboración de la Hermandad del Rocío de Murcia. Distrito Norte 18h. Llegada del Emisario Real. Recorrido: Molinos del Río, Hernández del Águila, Pasarela Miguel Caballero, Martínez Tornel, Tomás Maestre, Glorieta de España (donde será recibido por la Sra. alcaldesa quien le entregará las llaves de la ciudad), Plaza del Cardenal Belluga, Salzillo, Trapería, Santo Domingo, Basabé donde se podrá depositar las cartas a los Carteros Reales. Glorieta de España. 20.15h. Gran Árbol de Navidad. Concierto Peña Huertana L´Artesa (Grupo Virgen de Los Peligros): Coplas p´al 27. Plaza Circular.",
+      "fecha_inicio": "2027-01-04",
+      "fecha_fin": "2027-01-04",
+      "fecha_texto": "2027-01-04",
+      "horario": "20:00",
+      "lugar": "Murcia",
+      "localidad": "Murcia",
+      "precio": "Gratis",
+      "enlace_entradas": null,
+      "enlace": "https://eventos.murcia.es/163724/detail/epifania-la-estrella-que-cambio-la-historia.html",
+      "fuente": "eventos.murcia.es",
+      "fecha_orden": "2027-01-04",
+      "karma": 60,
+      "categorias": [
+        "Circo y magia",
+        "Música"
+      ]
+    },
+    {
+      "titulo": "Concierto Peña Huertana L´Artesa",
+      "subtitulo": "Música tradicional",
+      "descripcion": "La programación de Navidad 2026-2027 ofrece más de 350 actividades y vuelve a transformar las calles, plazas y jardines del municipio en espacios de encuentro y convivencia para vecinos y visitantes. 20.15h. Gran Árbol de Navidad. Concierto Peña Huertana L´Artesa : Coplas p´al 27. Plaza Circular. NAVIDAD Y REYES MAGOS 2026-2027(https://eventos.murcia.es/getFiles/hash/ZyYmMxETYmljY3YTOiJDOlJTZ1ITY5Q2MMjYjVDOkZD:YWZaeUlNUHpYeVUvVnd0N1lHTjRhK0JXclpJZFZ1ZEhqMjZXY3dpOW02OS84TWYzaDdpNDB6cnFRbkhEUjIrYTl6NW92b1h5bXJGQitNMTJrRVNlS3h3TFg1UUFjSFUrb0hyeVhnMTV6SlMvL0lVZjJUZUIrMnhyazBoM0wxWndjNFBmTDhidFdTOTVENEdnclFnMC8wTFlsL245enFHTDF1VGZ4aExqT2ZQZCtQOHZwWWZXeHF2NFNhaGFOQzJ5VW5LWXZSVFdPVjRwaFc1RzhZVE8vYnowUVRDcWU0QUtjWDZLUkUvS2ZyMD0=) Lunes 4 de enero Jornada de donación de sangre y médula. De 9.30h a 14h. y de 16h a 21h. Sala Glorieta UNO. Ayuntamiento de Murcia. 11 a 14 y de 17 a 20h. Gran Árbol de Navidad. Talleres en familia y Ludoteca baby (2 a 6 años). Plaza Circular. 11h. Degustación ‘El gran Roscón del Árbol’. Gran Árbol de Navidad. Plaza Circular. 11.30h. Taller ‘Bienvenida a los Reyes Magos’. El Corte Inglés Gran Vía Salzillo. Sala de Ámbito Cultural. 13h. Gran Árbol de Navidad. Espectáculo de Magia en el Árbol. Plaza Circular. 17 y 19.30h. Musical familiar “Blancanieves, el musical”. Venta de entradas en la web y taquillas del teatro. Teatro Romea. 17.30h. Obra ‘Y entonces….cataplán’. Duración: 50 min. Público Familiar. Información: www.pupaclown.org. Centro Escénico Pupaclown. 17.30 h Cabalgata de los Reyes Magos con carruajes a caballos en San Antón. Con la colaboración de la Hermandad del Rocío de Murcia. Distrito Norte 18h. Llegada del Emisario Real. Recorrido: Molinos del Río, Hernández del Águila, Pasarela Miguel Caballero, Martínez Tornel, Tomás Maestre, Glorieta de España (donde será recibido por la Sra.",
+      "fecha_inicio": "2027-01-04",
+      "fecha_fin": "2027-01-04",
+      "fecha_texto": "2027-01-04",
+      "horario": "20:15",
+      "lugar": "Plaza Circular, Murcia",
+      "localidad": "Murcia",
+      "precio": "Gratis",
+      "enlace_entradas": null,
+      "enlace": "https://eventos.murcia.es/164359/detail/concierto-pena-huertana-laartesa.html",
+      "fuente": "eventos.murcia.es",
+      "fecha_orden": "2027-01-04",
+      "karma": 60,
+      "categorias": [
+        "Música"
       ]
     },
     {
@@ -3833,47 +3917,6 @@
       ]
     },
     {
-      "titulo": "Epifanía. La estrella que cambió la historia",
-      "subtitulo": "500 drones sobre el río Segura",
-      "descripcion": "Espectáculo de drones sobre el río Segura que recrea el viaje de los Reyes Magos guiados por la estrella de Oriente. Cientos de luces dibujarán en el cielo una historia de esperanza, emoción y tradición, transformando la noche murciana en una experiencia única para disfrutar en familia. 20h. EPIFANÍA. La estrella que cambió la historia. Paseo Fluvial. Murcia Río. NAVIDAD Y REYES MAGOS 2026-2027 Lunes 4 de enero Jornada de donación de sangre y médula. De 9.30h a 14h. y de 16h a 21h. Sala Glorieta UNO. Ayuntamiento de Murcia. 11 a 14 y de 17 a 20h. Gran Árbol de Navidad. Talleres en familia y Ludoteca baby (2 a 6 años). Plaza Circular. 11h. Degustación ‘El gran Roscón del Árbol’. Gran Árbol de Navidad. Plaza Circular. 11.30h. Taller ‘Bienvenida a los Reyes Magos’. El Corte Inglés Gran Vía Salzillo. Sala de Ámbito Cultural. 13h. Gran Árbol de Navidad. Espectáculo de Magia en el Árbol. Plaza Circular. 17 y 19.30h. Musical familiar “Blancanieves, el musical”. Venta de entradas en la web y taquillas del teatro. Teatro Romea. 17.30h. Obra ‘Y entonces….cataplán’. Duración: 50 min. Público Familiar. Información: www.pupaclown.org. Centro Escénico Pupaclown. 17.30 h Cabalgata de los Reyes Magos con carruajes a caballos en San Antón. Con la colaboración de la Hermandad del Rocío de Murcia. Distrito Norte 18h. Llegada del Emisario Real. Recorrido: Molinos del Río, Hernández del Águila, Pasarela Miguel Caballero, Martínez Tornel, Tomás Maestre, Glorieta de España (donde será recibido por la Sra. alcaldesa quien le entregará las llaves de la ciudad), Plaza del Cardenal Belluga, Salzillo, Trapería, Santo Domingo, Basabé donde se podrá depositar las cartas a los Carteros Reales. Glorieta de España. 20.15h. Gran Árbol de Navidad. Concierto Peña Huertana L´Artesa (Grupo Virgen de Los Peligros): Coplas p´al 27. Plaza Circular.",
-      "fecha_inicio": "2027-01-04",
-      "fecha_fin": "2027-01-04",
-      "fecha_texto": "2027-01-04",
-      "horario": "20:00",
-      "lugar": "Murcia",
-      "localidad": "Murcia",
-      "precio": "Gratis",
-      "enlace_entradas": null,
-      "enlace": "https://eventos.murcia.es/163724/detail/epifania-la-estrella-que-cambio-la-historia.html",
-      "fuente": "eventos.murcia.es",
-      "fecha_orden": "2027-01-04",
-      "karma": 45,
-      "categorias": [
-        "Circo y magia",
-        "Música"
-      ]
-    },
-    {
-      "titulo": "Concierto Peña Huertana L´Artesa",
-      "subtitulo": "Música tradicional",
-      "descripcion": "La programación de Navidad 2026-2027 ofrece más de 350 actividades y vuelve a transformar las calles, plazas y jardines del municipio en espacios de encuentro y convivencia para vecinos y visitantes. 20.15h. Gran Árbol de Navidad. Concierto Peña Huertana L´Artesa : Coplas p´al 27. Plaza Circular. NAVIDAD Y REYES MAGOS 2026-2027(https://eventos.murcia.es/getFiles/hash/ZyYmMxETYmljY3YTOiJDOlJTZ1ITY5Q2MMjYjVDOkZD:YWZaeUlNUHpYeVUvVnd0N1lHTjRhK0JXclpJZFZ1ZEhqMjZXY3dpOW02OS84TWYzaDdpNDB6cnFRbkhEUjIrYTl6NW92b1h5bXJGQitNMTJrRVNlS3h3TFg1UUFjSFUrb0hyeVhnMTV6SlMvL0lVZjJUZUIrMnhyazBoM0wxWndjNFBmTDhidFdTOTVENEdnclFnMC8wTFlsL245enFHTDF1VGZ4aExqT2ZQZCtQOHZwWWZXeHF2NFNhaGFOQzJ5VW5LWXZSVFdPVjRwaFc1RzhZVE8vYnowUVRDcWU0QUtjWDZLUkUvS2ZyMD0=) Lunes 4 de enero Jornada de donación de sangre y médula. De 9.30h a 14h. y de 16h a 21h. Sala Glorieta UNO. Ayuntamiento de Murcia. 11 a 14 y de 17 a 20h. Gran Árbol de Navidad. Talleres en familia y Ludoteca baby (2 a 6 años). Plaza Circular. 11h. Degustación ‘El gran Roscón del Árbol’. Gran Árbol de Navidad. Plaza Circular. 11.30h. Taller ‘Bienvenida a los Reyes Magos’. El Corte Inglés Gran Vía Salzillo. Sala de Ámbito Cultural. 13h. Gran Árbol de Navidad. Espectáculo de Magia en el Árbol. Plaza Circular. 17 y 19.30h. Musical familiar “Blancanieves, el musical”. Venta de entradas en la web y taquillas del teatro. Teatro Romea. 17.30h. Obra ‘Y entonces….cataplán’. Duración: 50 min. Público Familiar. Información: www.pupaclown.org. Centro Escénico Pupaclown. 17.30 h Cabalgata de los Reyes Magos con carruajes a caballos en San Antón. Con la colaboración de la Hermandad del Rocío de Murcia. Distrito Norte 18h. Llegada del Emisario Real. Recorrido: Molinos del Río, Hernández del Águila, Pasarela Miguel Caballero, Martínez Tornel, Tomás Maestre, Glorieta de España (donde será recibido por la Sra.",
-      "fecha_inicio": "2027-01-04",
-      "fecha_fin": "2027-01-04",
-      "fecha_texto": "2027-01-04",
-      "horario": "20:15",
-      "lugar": "Plaza Circular, Murcia",
-      "localidad": "Murcia",
-      "precio": "Gratis",
-      "enlace_entradas": null,
-      "enlace": "https://eventos.murcia.es/164359/detail/concierto-pena-huertana-laartesa.html",
-      "fuente": "eventos.murcia.es",
-      "fecha_orden": "2027-01-04",
-      "karma": 45,
-      "categorias": [
-        "Música"
-      ]
-    },
-    {
       "titulo": "Degustación 'El Gran Roscón del Árbol'",
       "subtitulo": null,
       "descripcion": "La programación de Navidad 2026-2027 ofrece más de 350 actividades y vuelve a transformar las calles, plazas y jardines del municipio en espacios de encuentro y convivencia para vecinos y visitantes. 11h. Degustación ‘El Gran Roscón del Árbol’. Gran Árbol de Navidad. Plaza Circular. NAVIDAD Y REYES MAGOS 2026-2027 Lunes 4 de enero Jornada de donación de sangre y médula. De 9.30h a 14h. y de 16h a 21h. Sala Glorieta UNO. Ayuntamiento de Murcia. 11 a 14 y de 17 a 20h. Gran Árbol de Navidad. Talleres en familia y Ludoteca baby (2 a 6 años). Plaza Circular. 11.30h. Taller ‘Bienvenida a los Reyes Magos’. El Corte Inglés Gran Vía Salzillo. Sala de Ámbito Cultural. 13h. Gran Árbol de Navidad. Espectáculo de Magia en el Árbol. Plaza Circular. 17 y 19.30h. Musical familiar “Blancanieves, el musical”. Venta de entradas en la web y taquillas del teatro. Teatro Romea. 17.30h. Obra ‘Y entonces….cataplán’. Duración: 50 min. Público Familiar. Información: www.pupaclown.org. Centro Escénico Pupaclown. 17.30 h Cabalgata de los Reyes Magos con carruajes a caballos en San Antón. Con la colaboración de la Hermandad del Rocío de Murcia. Distrito Norte 18h. Llegada del Emisario Real. Recorrido: Molinos del Río, Hernández del Águila, Pasarela Miguel Caballero, Martínez Tornel, Tomás Maestre, Glorieta de España (donde será recibido por la Sra. alcaldesa quien le entregará las llaves de la ciudad), Plaza del Cardenal Belluga, Salzillo, Trapería, Santo Domingo, Basabé donde se podrá depositar las cartas a los Carteros Reales. Glorieta de España. 20h. EPIFANÍA. La estrella que cambió la historia. Espectáculo de drones sobre el río Segura que recrea el viaje de los Reyes Magos guiados por la estrella de Oriente. Cientos de luces dibujarán en el cielo una historia de esperanza, emoción y tradición, transformando la noche murciana en una experiencia única para disfrutar en familia. Paseo Fluvial. Murcia Río. 20.15h. Gran Árbol de Navidad.",
@@ -3909,7 +3952,7 @@
       "enlace": "https://compralaentrada.com/event/cabalgata-de-reyes-magos-2027-murcia-2027",
       "fuente": "compralaentrada.com",
       "fecha_orden": "2027-01-05",
-      "karma": 53,
+      "karma": 68,
       "categorias": [
         "Circo y magia",
         "Navidad"
@@ -3957,6 +4000,27 @@
       ]
     },
     {
+      "titulo": "Auto de Reyes Magos",
+      "subtitulo": "Teatro: Asociación del Auto de Churra",
+      "descripcion": "A cargo de la Asociación del Auto de los Reyes Magos de Churra. 18h. Auto de Reyes Magos, Plaza del Cardenal Belluga. NAVIDAD Y REYES MAGOS 2026-2027 Miércoles 6 de enero 9 h Misa cantada de aguilando con la participación de la Campana de Auroros de Santa Cruz Santa Cruz Ermita Vieja. Navilandia. ‘Día del niño’ todas las atracciones al 50 %. Recinto Ferial La Fica.11 h Representación del Auto Sacramental de los Reyes Magos. Rincón de Beniscornia. Parroquia Ntra. Sra. de los Remedios. 11 h Cabalgata de Los Reyes Magos por los barrios de San Basilio y El Ranero visitando las residencias de mayores Distrito Norte 22h. Gran Árbol de Navidad. Clausura Plaza Circular.",
+      "fecha_inicio": "2027-01-06",
+      "fecha_fin": "2027-01-06",
+      "fecha_texto": "2027-01-06",
+      "horario": "18:00",
+      "lugar": "Plaza del Cardenal Belluga, Murcia",
+      "localidad": "Murcia",
+      "precio": "Gratis",
+      "enlace_entradas": null,
+      "enlace": "https://eventos.murcia.es/164382/detail/auto-de-reyes-magos.html",
+      "fuente": "eventos.murcia.es",
+      "fecha_orden": "2027-01-06",
+      "karma": 57,
+      "categorias": [
+        "Circo y magia",
+        "Navidad"
+      ]
+    },
+    {
       "titulo": "Navilandia. 'Día del niño'",
       "subtitulo": null,
       "descripcion": "La programación de Navidad 2026-2027 ofrece más de 350 actividades y vuelve a transformar las calles, plazas y jardines del municipio en espacios de encuentro y convivencia para vecinos y visitantes. Navilandia. ‘Día del niño’ todas las atracciones al 50 %. Recinto Ferial La Fica. NAVIDAD Y REYES MAGOS 2026-2027 Miércoles 6 de enero 9 h Misa cantada de aguilando con la participación de la Campana de Auroros de Santa Cruz Santa Cruz Ermita Vieja. 11 h Representación del Auto Sacramental de los Reyes Magos. Rincón de Beniscornia. Parroquia Ntra. Sra. de los Remedios. 11 h Cabalgata de Los Reyes Magos por los barrios de San Basilio y El Ranero visitando las residencias de mayores Distrito Norte 18h. Auto de Reyes Magos, a cargo de la Asociación del Auto de los Reyes Magos de Churra. Plaza del Cardenal Belluga. 22h. Gran Árbol de Navidad. Clausura Plaza Circular.",
@@ -3977,27 +4041,6 @@
       ]
     },
     {
-      "titulo": "Auto de Reyes Magos",
-      "subtitulo": "Teatro: Asociación del Auto de Churra",
-      "descripcion": "A cargo de la Asociación del Auto de los Reyes Magos de Churra. 18h. Auto de Reyes Magos, Plaza del Cardenal Belluga. NAVIDAD Y REYES MAGOS 2026-2027 Miércoles 6 de enero 9 h Misa cantada de aguilando con la participación de la Campana de Auroros de Santa Cruz Santa Cruz Ermita Vieja. Navilandia. ‘Día del niño’ todas las atracciones al 50 %. Recinto Ferial La Fica.11 h Representación del Auto Sacramental de los Reyes Magos. Rincón de Beniscornia. Parroquia Ntra. Sra. de los Remedios. 11 h Cabalgata de Los Reyes Magos por los barrios de San Basilio y El Ranero visitando las residencias de mayores Distrito Norte 22h. Gran Árbol de Navidad. Clausura Plaza Circular.",
-      "fecha_inicio": "2027-01-06",
-      "fecha_fin": "2027-01-06",
-      "fecha_texto": "2027-01-06",
-      "horario": "18:00",
-      "lugar": "Plaza del Cardenal Belluga, Murcia",
-      "localidad": "Murcia",
-      "precio": "Gratis",
-      "enlace_entradas": null,
-      "enlace": "https://eventos.murcia.es/164382/detail/auto-de-reyes-magos.html",
-      "fuente": "eventos.murcia.es",
-      "fecha_orden": "2027-01-06",
-      "karma": 42,
-      "categorias": [
-        "Circo y magia",
-        "Navidad"
-      ]
-    },
-    {
       "titulo": "Gran Gala de Navidad Estrellas de la Danza",
       "subtitulo": "Espectáculo",
       "descripcion": null,
@@ -4012,7 +4055,7 @@
       "enlace": "https://www.auditoriomurcia.org/agenda/gran-gala-de-navidad-estrellas-de-la-danza-53359",
       "fuente": "auditoriomurcia.org",
       "fecha_orden": "2027-01-07",
-      "karma": 86,
+      "karma": 100,
       "categorias": [
         "Danza",
         "Navidad"
@@ -4060,26 +4103,6 @@
       ]
     },
     {
-      "titulo": "Café Quijano Gira Final Miami Tour 2027",
-      "subtitulo": "Espectáculo",
-      "descripcion": null,
-      "fecha_inicio": "2027-01-08",
-      "fecha_fin": "2027-01-08",
-      "fecha_texto": "2027-01-08",
-      "horario": "20:30",
-      "lugar": "Auditorio Víctor Villegas, Murcia",
-      "localidad": "Murcia",
-      "precio": "De 30€ a 45€",
-      "enlace_entradas": "https://www.bacantix.com/Entradas/WebForms/Forms/Venta.aspx?id=AuMurcia&codigo=000002001002452003039",
-      "enlace": "https://www.auditoriomurcia.org/agenda/cafe-quijano-gira-final-miami-tour-2027-53491",
-      "fuente": "auditoriomurcia.org",
-      "fecha_orden": "2027-01-08",
-      "karma": 90,
-      "categorias": [
-        "Música"
-      ]
-    },
-    {
       "titulo": "Giselle",
       "subtitulo": "Compañía LGAM y Worldwide Ballet Theatre",
       "descripcion": null,
@@ -4094,9 +4117,49 @@
       "enlace": "https://www.teatroromea.es/Evento.aspx?frmid=1758",
       "fuente": "teatroromea.es",
       "fecha_orden": "2027-01-08",
-      "karma": 86,
+      "karma": 100,
       "categorias": [
         "Danza"
+      ]
+    },
+    {
+      "titulo": "Café Quijano Gira Final Miami Tour 2027",
+      "subtitulo": "Espectáculo",
+      "descripcion": null,
+      "fecha_inicio": "2027-01-08",
+      "fecha_fin": "2027-01-08",
+      "fecha_texto": "2027-01-08",
+      "horario": "20:30",
+      "lugar": "Auditorio Víctor Villegas, Murcia",
+      "localidad": "Murcia",
+      "precio": "De 30€ a 45€",
+      "enlace_entradas": "https://www.bacantix.com/Entradas/WebForms/Forms/Venta.aspx?id=AuMurcia&codigo=000002001002452003039",
+      "enlace": "https://www.auditoriomurcia.org/agenda/cafe-quijano-gira-final-miami-tour-2027-53491",
+      "fuente": "auditoriomurcia.org",
+      "fecha_orden": "2027-01-08",
+      "karma": 100,
+      "categorias": [
+        "Música"
+      ]
+    },
+    {
+      "titulo": "Tributo a El Último de la Fila y Manolo García",
+      "subtitulo": null,
+      "descripcion": null,
+      "fecha_inicio": "2027-01-08",
+      "fecha_fin": "2027-01-08",
+      "fecha_texto": "2027-01-08",
+      "horario": "22:00",
+      "lugar": "Sala Mamba, Murcia",
+      "localidad": "Murcia",
+      "precio": "Anticipada: 10€; Taquilla 15€",
+      "enlace_entradas": "https://salamamba.compralaentrada.com/eventos/22500/26618",
+      "enlace": "https://salamamba.compralaentrada.com/eventos/22500/26618",
+      "fuente": "salamamba.com",
+      "fecha_orden": "2027-01-08",
+      "karma": 88,
+      "categorias": [
+        "Música"
       ]
     },
     {
@@ -4117,26 +4180,6 @@
       "karma": 78,
       "categorias": [
         "Danza"
-      ]
-    },
-    {
-      "titulo": "Tributo a El Último de la Fila y Manolo García",
-      "subtitulo": null,
-      "descripcion": null,
-      "fecha_inicio": "2027-01-08",
-      "fecha_fin": "2027-01-08",
-      "fecha_texto": "2027-01-08",
-      "horario": "22:00",
-      "lugar": "Sala Mamba, Murcia",
-      "localidad": "Murcia",
-      "precio": "Anticipada: 10€; Taquilla 15€",
-      "enlace_entradas": "https://salamamba.compralaentrada.com/eventos/22500/26618",
-      "enlace": "https://salamamba.compralaentrada.com/eventos/22500/26618",
-      "fuente": "salamamba.com",
-      "fecha_orden": "2027-01-08",
-      "karma": 73,
-      "categorias": [
-        "Música"
       ]
     },
     {
@@ -4254,7 +4297,7 @@
       "enlace": "https://www.teatroromea.es/Evento.aspx?frmid=1759",
       "fuente": "teatroromea.es",
       "fecha_orden": "2027-01-09",
-      "karma": 77,
+      "karma": 100,
       "categorias": [
         "Teatro"
       ]
@@ -4274,7 +4317,7 @@
       "enlace": "https://salamamba.compralaentrada.com/eventos/21925/25198/tributo-a-extremoduro-murcia-2027",
       "fuente": "salamamba.com",
       "fecha_orden": "2027-01-09",
-      "karma": 73,
+      "karma": 88,
       "categorias": [
         "Música"
       ]
@@ -4294,9 +4337,29 @@
       "enlace": "https://www.teatroromea.es/Evento.aspx?frmid=1781",
       "fuente": "teatroromea.es",
       "fecha_orden": "2027-01-09",
-      "karma": 72,
+      "karma": 87,
       "categorias": [
         "Teatro"
+      ]
+    },
+    {
+      "titulo": "Mescalina",
+      "subtitulo": "Concierto: (homenajes a Radio Futura, Héroes y El Último",
+      "descripcion": null,
+      "fecha_inicio": "2027-01-09",
+      "fecha_fin": "2027-01-09",
+      "fecha_texto": "2027-01-09",
+      "horario": "21:30",
+      "lugar": "Sala REM, Murcia",
+      "localidad": "Murcia",
+      "precio": "Desde 17.34 €",
+      "enlace_entradas": "https://compralaentrada.com/event/mescalina-murcia-2027",
+      "enlace": "https://compralaentrada.com/event/mescalina-murcia-2027",
+      "fuente": "compralaentrada.com",
+      "fecha_orden": "2027-01-09",
+      "karma": 84,
+      "categorias": [
+        "Música"
       ]
     },
     {
@@ -4320,23 +4383,44 @@
       ]
     },
     {
-      "titulo": "Mescalina",
-      "subtitulo": "Concierto: (homenajes a Radio Futura, Héroes y El Último",
-      "descripcion": null,
-      "fecha_inicio": "2027-01-09",
-      "fecha_fin": "2027-01-09",
-      "fecha_texto": "2027-01-09",
-      "horario": "21:30",
-      "lugar": "Sala REM, Murcia",
+      "titulo": "Xavi Daura",
+      "subtitulo": "BÁILENLO",
+      "descripcion": "Vivimos tiempos locos en los que o nos vamos de turismo al espacio o nos quedamos en la Tierra bailando. Xavi Daura es del segundo grupo, como la mayoría, y no solo baila sino que también ofrece este nuevo monólogo llamado “Báilenlo”, una hora y pico de material nuevo de su característico humor ácido y surreal. Dejaos llevar de la mano de este cómico tan tonto que no lo puede plagiar una IA, tan absurdo que puede que se salte los límites del humor sin ser consciente de ello, bailando feliz sobre un campo de minas. Xavi Daura es conocido sobre todo por ser uno de los integrantes del dúo cómico Venga Monjas, famosos por sus vídeos de humor absurdo en YouTube. Su carrera arrancó muy pronto y de forma casi orgánica, improvisando, y entró en el mundo de la televisión en 2010 como guionista de la sitcom \"Museo Coconut\". Desde entonces ha colaborado en proyectos de entretenimiento como \"APM?\", \"Da Suisa\", \"Comedy Central News\", \"La Resistencia\", y en plataformas como Netflix y Amazon Prime Video. Actualmente trabaja de guionista en el late show \"La Revuelta\" y hace gira con su propio espectáculo de stand up. XAVI DAURA BÁILENLO TEATRO CIRCO MURCIA 10 ENE 2027. 19:00 h Precio: 16€ COMPRAR ENTRADAS (https://compralaentrada.com/event/xavi-daura-murcia-2027)",
+      "fecha_inicio": "2027-01-10",
+      "fecha_fin": "2027-01-10",
+      "fecha_texto": "2027-01-10",
+      "horario": "19:00",
+      "lugar": "Teatro Circo, Murcia",
       "localidad": "Murcia",
-      "precio": "Desde 17.34 €",
-      "enlace_entradas": "https://compralaentrada.com/event/mescalina-murcia-2027",
-      "enlace": "https://compralaentrada.com/event/mescalina-murcia-2027",
-      "fuente": "compralaentrada.com",
-      "fecha_orden": "2027-01-09",
-      "karma": 69,
+      "precio": "16€",
+      "enlace_entradas": "https://compralaentrada.com/event/xavi-daura-murcia-2027",
+      "enlace": "https://www.teatrocircomurcia.es/programacion/categoria/0/filtro/0/li/0/evento/2087",
+      "fuente": "teatrocircomurcia.es",
+      "fecha_orden": "2027-01-10",
+      "karma": 100,
       "categorias": [
         "Música"
+      ]
+    },
+    {
+      "titulo": "Cuento de Navidad",
+      "subtitulo": "Teatro familiar: MV y Willy Producciones",
+      "descripcion": "Scrooge era un hombre muy trabajador, pero al mismo tiempo era una persona malvada, codiciosa, cruel y tacaña que no sabía qué significaba la generosidad. Tras el rechazo continuo de muestras de afecto navideño, Scrooge recibe la visita de tres fantasmas: el fantasma de las navidades pasadas, las navidades presentes y las navidades futuras. Cada uno de ellos le mostrará una realidad donde su propio yo se ve envuelto en distintas situaciones, lo que le hace reflexionar y recuperar la ilusión por la Navidad. CUENTO DE NAVIDAD Domingo 10 enero 2027. 12:00h. Teatro Bernal MV PRODUCCIÓN Y DISTRIBUCIÓN & WILLY PRODUCCIONES | 5 EUROS | 55 MINUTOS | +6 AÑOS Producción y distribución: MV Producción y Distribución & Willy Producciones FICHA ARTÍSTICA: Texto original: Charles Dickens Versión y dirección escénica: York Alexander Elenco: Pablo Guzmán, Rocío Rocamora, Gabriel Márquez, Marta Villalgordo Vestuario y marionetas: Maritza Castillo Escenografía: Manolo Cabrera Diseño de iluminación: Santiago Molina Ilustración: Victoria Ferrández Espacio sonoro: York Alexander Diseño gráfico: Menacho Studio Fotografía: Álex Guerra Vídeo: Joaquín Pérez",
+      "fecha_inicio": "2027-01-10",
+      "fecha_fin": "2027-01-10",
+      "fecha_texto": "2027-01-10",
+      "horario": "12:00",
+      "lugar": "Teatro Bernal, Murcia",
+      "localidad": "Murcia",
+      "precio": "Desde 5 €",
+      "enlace_entradas": "https://compralaentrada.com/event/cuento-de-navidad-murcia-2027",
+      "enlace": "https://compralaentrada.com/event/cuento-de-navidad-murcia-2027",
+      "fuente": "compralaentrada.com",
+      "fecha_orden": "2027-01-10",
+      "karma": 93,
+      "categorias": [
+        "Infantil",
+        "Navidad"
       ]
     },
     {
@@ -4361,26 +4445,6 @@
       ]
     },
     {
-      "titulo": "Xavi Daura",
-      "subtitulo": "BÁILENLO",
-      "descripcion": "Vivimos tiempos locos en los que o nos vamos de turismo al espacio o nos quedamos en la Tierra bailando. Xavi Daura es del segundo grupo, como la mayoría, y no solo baila sino que también ofrece este nuevo monólogo llamado “Báilenlo”, una hora y pico de material nuevo de su característico humor ácido y surreal. Dejaos llevar de la mano de este cómico tan tonto que no lo puede plagiar una IA, tan absurdo que puede que se salte los límites del humor sin ser consciente de ello, bailando feliz sobre un campo de minas. Xavi Daura es conocido sobre todo por ser uno de los integrantes del dúo cómico Venga Monjas, famosos por sus vídeos de humor absurdo en YouTube. Su carrera arrancó muy pronto y de forma casi orgánica, improvisando, y entró en el mundo de la televisión en 2010 como guionista de la sitcom \"Museo Coconut\". Desde entonces ha colaborado en proyectos de entretenimiento como \"APM?\", \"Da Suisa\", \"Comedy Central News\", \"La Resistencia\", y en plataformas como Netflix y Amazon Prime Video. Actualmente trabaja de guionista en el late show \"La Revuelta\" y hace gira con su propio espectáculo de stand up. XAVI DAURA BÁILENLO TEATRO CIRCO MURCIA 10 ENE 2027. 19:00 h Precio: 16€ COMPRAR ENTRADAS (https://compralaentrada.com/event/xavi-daura-murcia-2027)",
-      "fecha_inicio": "2027-01-10",
-      "fecha_fin": "2027-01-10",
-      "fecha_texto": "2027-01-10",
-      "horario": "19:00",
-      "lugar": "Teatro Circo, Murcia",
-      "localidad": "Murcia",
-      "precio": "16€",
-      "enlace_entradas": "https://compralaentrada.com/event/xavi-daura-murcia-2027",
-      "enlace": "https://www.teatrocircomurcia.es/programacion/categoria/0/filtro/0/li/0/evento/2087",
-      "fuente": "teatrocircomurcia.es",
-      "fecha_orden": "2027-01-10",
-      "karma": 81,
-      "categorias": [
-        "Música"
-      ]
-    },
-    {
       "titulo": "Vive Beethoven!",
       "subtitulo": "Espectáculo",
       "descripcion": null,
@@ -4398,27 +4462,6 @@
       "karma": 73,
       "categorias": [
         "Música"
-      ]
-    },
-    {
-      "titulo": "Cuento de Navidad",
-      "subtitulo": "Teatro familiar: MV y Willy Producciones",
-      "descripcion": "Scrooge era un hombre muy trabajador, pero al mismo tiempo era una persona malvada, codiciosa, cruel y tacaña que no sabía qué significaba la generosidad. Tras el rechazo continuo de muestras de afecto navideño, Scrooge recibe la visita de tres fantasmas: el fantasma de las navidades pasadas, las navidades presentes y las navidades futuras. Cada uno de ellos le mostrará una realidad donde su propio yo se ve envuelto en distintas situaciones, lo que le hace reflexionar y recuperar la ilusión por la Navidad. CUENTO DE NAVIDAD Domingo 10 enero 2027. 12:00h. Teatro Bernal MV PRODUCCIÓN Y DISTRIBUCIÓN & WILLY PRODUCCIONES | 5 EUROS | 55 MINUTOS | +6 AÑOS Producción y distribución: MV Producción y Distribución & Willy Producciones FICHA ARTÍSTICA: Texto original: Charles Dickens Versión y dirección escénica: York Alexander Elenco: Pablo Guzmán, Rocío Rocamora, Gabriel Márquez, Marta Villalgordo Vestuario y marionetas: Maritza Castillo Escenografía: Manolo Cabrera Diseño de iluminación: Santiago Molina Ilustración: Victoria Ferrández Espacio sonoro: York Alexander Diseño gráfico: Menacho Studio Fotografía: Álex Guerra Vídeo: Joaquín Pérez",
-      "fecha_inicio": "2027-01-10",
-      "fecha_fin": "2027-01-10",
-      "fecha_texto": "2027-01-10",
-      "horario": "12:00",
-      "lugar": "Teatro Bernal, Murcia",
-      "localidad": "Murcia",
-      "precio": "Desde 5 €",
-      "enlace_entradas": "https://compralaentrada.com/event/cuento-de-navidad-murcia-2027",
-      "enlace": "https://compralaentrada.com/event/cuento-de-navidad-murcia-2027",
-      "fuente": "compralaentrada.com",
-      "fecha_orden": "2027-01-10",
-      "karma": 63,
-      "categorias": [
-        "Infantil",
-        "Navidad"
       ]
     },
     {
@@ -4456,7 +4499,7 @@
       "enlace": "https://www.teatroromea.es/Evento.aspx?frmid=1760",
       "fuente": "teatroromea.es",
       "fecha_orden": "2027-01-13",
-      "karma": 86,
+      "karma": 100,
       "categorias": [
         "Teatro",
         "Música"
@@ -4477,7 +4520,7 @@
       "enlace": "https://www.teatrocircomurcia.es/programacion/categoria/0/filtro/0/li/0/evento/2138",
       "fuente": "teatrocircomurcia.es",
       "fecha_orden": "2027-01-13",
-      "karma": 68,
+      "karma": 98,
       "categorias": [
         "Teatro"
       ]
@@ -4518,7 +4561,7 @@
       "enlace": "https://www.auditoriomurcia.org/agenda/the-book-of-mormon-el-musical-53196",
       "fuente": "auditoriomurcia.org",
       "fecha_orden": "2027-01-14",
-      "karma": 94,
+      "karma": 100,
       "categorias": [
         "Teatro",
         "Música"
@@ -4539,7 +4582,7 @@
       "enlace": "https://salamamba.compralaentrada.com/eventos/21215/24046/los-zigarros-murcia-2027",
       "fuente": "salamamba.com",
       "fecha_orden": "2027-01-15",
-      "karma": 78,
+      "karma": 100,
       "categorias": [
         "Música"
       ]
@@ -4559,7 +4602,27 @@
       "enlace": "https://compralaentrada.com/event/american-rock-punk-tribute-fest-murcia-2027",
       "fuente": "compralaentrada.com",
       "fecha_orden": "2027-01-15",
-      "karma": 69,
+      "karma": 84,
+      "categorias": [
+        "Música"
+      ]
+    },
+    {
+      "titulo": "Sandré",
+      "subtitulo": "Concierto",
+      "descripcion": null,
+      "fecha_inicio": "2027-01-15",
+      "fecha_fin": "2027-01-15",
+      "fecha_texto": "2027-01-15",
+      "horario": "21:30",
+      "lugar": "La Yesería, Murcia",
+      "localidad": "Murcia",
+      "precio": "Desde 10 €",
+      "enlace_entradas": "https://compralaentrada.com/event/sandre-murcia-2027",
+      "enlace": "https://compralaentrada.com/event/sandre-murcia-2027",
+      "fuente": "compralaentrada.com",
+      "fecha_orden": "2027-01-15",
+      "karma": 67,
       "categorias": [
         "Música"
       ]
@@ -4580,26 +4643,6 @@
       "fuente": "murciocio.es",
       "fecha_orden": "2027-01-15",
       "karma": 66,
-      "categorias": [
-        "Música"
-      ]
-    },
-    {
-      "titulo": "Sandré",
-      "subtitulo": "Concierto",
-      "descripcion": null,
-      "fecha_inicio": "2027-01-15",
-      "fecha_fin": "2027-01-15",
-      "fecha_texto": "2027-01-15",
-      "horario": "21:30",
-      "lugar": "La Yesería, Murcia",
-      "localidad": "Murcia",
-      "precio": "Desde 10 €",
-      "enlace_entradas": "https://compralaentrada.com/event/sandre-murcia-2027",
-      "enlace": "https://compralaentrada.com/event/sandre-murcia-2027",
-      "fuente": "compralaentrada.com",
-      "fecha_orden": "2027-01-15",
-      "karma": 52,
       "categorias": [
         "Música"
       ]
@@ -4665,6 +4708,26 @@
       ]
     },
     {
+      "titulo": "Los Secretos de Mr. Stromboli",
+      "subtitulo": "A PIE DE CALLE EL QUE MA QUEDA TEATRE Y L AVALOT",
+      "descripcion": "Mr. Stromboli es un peculiar feriante, un charlatán vendedor de elixires milagrosos que recorre pueblos y ferias presentando sus inventos y sus fenómenos. Con su carro lleno de trastos y chismes, intenta vender remedios milagrosos para todos los males y nos presenta a su troupe de fenómenos, como la señora Stromboli , la bella Úrsula (que de tanto comer alpiste se conviritó en ave), y el simio que recogió en Borneo (al que ha enseñado a hacer trucos de magia). No lo duden ni un momento: ¡pasen y vean y descubran los secreto de Mr. Stromboli! LOS SECRETOS DE MR. STROMBOLI A PIE DE CALLE EL QUE MA QUEDA TEATRE Y L AVALOT TEATRO CIRCO MURCIA 16 ENE 2027. 12 h Precio: GRATUITO / ESPECTÁCULO DE CALLE ESPECTÁCULO DE CALLE - JARDÍN FLORIDABLANCA (MURCIA)",
+      "fecha_inicio": "2027-01-16",
+      "fecha_fin": "2027-01-16",
+      "fecha_texto": "2027-01-16",
+      "horario": "12:00",
+      "lugar": "Teatro Circo, Murcia",
+      "localidad": "Murcia",
+      "precio": "Gratis",
+      "enlace_entradas": "https://www.teatroromea.es/Evento.aspx?frmid=1799",
+      "enlace": "https://www.teatrocircomurcia.es/programacion/categoria/0/filtro/0/li/0/evento/2118",
+      "fuente": "teatrocircomurcia.es",
+      "fecha_orden": "2027-01-16",
+      "karma": 100,
+      "categorias": [
+        "Circo y magia"
+      ]
+    },
+    {
       "titulo": "Carlos Núñez",
       "subtitulo": "30º ANIVERSARIO GRAMMY SANTIAGO",
       "descripcion": "Carlos Núñez regresa a los escenarios con un concepto histórico e irrepetible: \"El Séptimo Chieftain\". Se cumplen 30 años del premio Grammy por el álbum \"Santiago\". Este galardón fue un hito sin precedentes que consagró la conexión musical entre nuestra tradición y el mundo. Durante aquellos años frenéticos y mágicos entre 1995 y 1997, Carlos se unió a la mítica banda irlandesa The Chieftains, fundiéndose con ellos en los estudios de grabación y convirtiéndose de facto en un miembro más de la familia en las giras mundiales más multitudinarias de su carrera, con colaboraciones con grandes artistas universales de todos los géneros. CARLOS NÚÑEZ 30º ANIVERSARIO GRAMMY SANTIAGO 16 ENE 2027. 20:00 h Precio: 18/20/25€ COMPRAR ENTRADAS(https://compralaentrada.com/event/carlos-nunez-murcia-2027)",
@@ -4679,27 +4742,7 @@
       "enlace": "https://www.teatrocircomurcia.es/programacion/categoria/0/filtro/0/li/0/evento/2113",
       "fuente": "teatrocircomurcia.es",
       "fecha_orden": "2027-01-16",
-      "karma": 86,
-      "categorias": [
-        "Música"
-      ]
-    },
-    {
-      "titulo": "Javi Medina",
-      "subtitulo": "Concierto",
-      "descripcion": null,
-      "fecha_inicio": "2027-01-16",
-      "fecha_fin": "2027-01-16",
-      "fecha_texto": "2027-01-16",
-      "horario": "22:00",
-      "lugar": "Sala Mamba, Murcia",
-      "localidad": "Murcia",
-      "precio": "Anticipada: 27,50€",
-      "enlace_entradas": "https://www.enterticket.es/eventos/javi-medina-en-murcia-sala-mamba-716485",
-      "enlace": "https://www.enterticket.es/eventos/javi-medina-en-murcia-sala-mamba-716485",
-      "fuente": "salamamba.com",
-      "fecha_orden": "2027-01-16",
-      "karma": 78,
+      "karma": 100,
       "categorias": [
         "Música"
       ]
@@ -4719,9 +4762,29 @@
       "enlace": "https://www.teatroromea.es/Evento.aspx?frmid=1761",
       "fuente": "teatroromea.es",
       "fecha_orden": "2027-01-16",
-      "karma": 77,
+      "karma": 100,
       "categorias": [
         "Teatro"
+      ]
+    },
+    {
+      "titulo": "Javi Medina",
+      "subtitulo": "Concierto",
+      "descripcion": null,
+      "fecha_inicio": "2027-01-16",
+      "fecha_fin": "2027-01-16",
+      "fecha_texto": "2027-01-16",
+      "horario": "22:00",
+      "lugar": "Sala Mamba, Murcia",
+      "localidad": "Murcia",
+      "precio": "Anticipada: 27,50€",
+      "enlace_entradas": "https://www.enterticket.es/eventos/javi-medina-en-murcia-sala-mamba-716485",
+      "enlace": "https://www.enterticket.es/eventos/javi-medina-en-murcia-sala-mamba-716485",
+      "fuente": "salamamba.com",
+      "fecha_orden": "2027-01-16",
+      "karma": 93,
+      "categorias": [
+        "Música"
       ]
     },
     {
@@ -4739,29 +4802,29 @@
       "enlace": "https://www.teatroromea.es/Evento.aspx?frmid=1782",
       "fuente": "teatroromea.es",
       "fecha_orden": "2027-01-16",
-      "karma": 72,
+      "karma": 87,
       "categorias": [
         "Teatro"
       ]
     },
     {
-      "titulo": "Los Secretos de Mr. Stromboli",
-      "subtitulo": "A PIE DE CALLE EL QUE MA QUEDA TEATRE Y L AVALOT",
-      "descripcion": "Mr. Stromboli es un peculiar feriante, un charlatán vendedor de elixires milagrosos que recorre pueblos y ferias presentando sus inventos y sus fenómenos. Con su carro lleno de trastos y chismes, intenta vender remedios milagrosos para todos los males y nos presenta a su troupe de fenómenos, como la señora Stromboli , la bella Úrsula (que de tanto comer alpiste se conviritó en ave), y el simio que recogió en Borneo (al que ha enseñado a hacer trucos de magia). No lo duden ni un momento: ¡pasen y vean y descubran los secreto de Mr. Stromboli! LOS SECRETOS DE MR. STROMBOLI A PIE DE CALLE EL QUE MA QUEDA TEATRE Y L AVALOT TEATRO CIRCO MURCIA 16 ENE 2027. 12 h Precio: GRATUITO / ESPECTÁCULO DE CALLE ESPECTÁCULO DE CALLE - JARDÍN FLORIDABLANCA (MURCIA)",
+      "titulo": "Vorágine",
+      "subtitulo": null,
+      "descripcion": "Vorágine es un monólogo dramático escrito por Dany Visiedo y dirigido por Fran Bermejo, interpretado por Anastasia Z.R. La obra nos sumerge en la mente de Taras, una mujer ucraniana atrapada en un episodio de ansiedad y descontrol emocional tras haber asesinado a su pareja. Mientras espera a que llegue la policía, trata de ordenar pensamientos, sentimientos y heridas, contactando con personas importantes de su vida a través de llamadas y audios. La pieza mezcla el drama con el humor negro, y construye una narración tan íntima como afilada sobre la salud mental, la violencia simbólica, la identidad, el abandono y la herencia emocional. Vorágine también explora con naturalidad y crudeza la vivencia LGTBI+, los mandatos sociales hacia las mujeres y la lucha por ser libre. Todo ello desde una escritura cargada de ritmo, verdad y emoción. VORÁGINE Monólogo Sábado 16 enero 2027. 20:00h. Auditorio de Algezares START PLAY | 7 EUROS(https://compralaentrada.com/event/voragine-murcia-2027) | 70 MINUTOS | +14 AÑOS FICHA ARTÍSTICA Texto: Dany Visiedo Dirección: Fran Bermejo Interpretación: Anastasia Zayats Producción: start Play Vestuario: Fran Bermejo Diseño Gráfico: Rojolover – María José Puche Diseño De Iluminación: Quino Tomás Técnico De Iluminación: Quino Tomás Y Paula Alemán",
       "fecha_inicio": "2027-01-16",
       "fecha_fin": "2027-01-16",
       "fecha_texto": "2027-01-16",
-      "horario": "12:00",
-      "lugar": "Teatro Circo, Murcia",
+      "horario": "20:00",
+      "lugar": "Auditorio de Algezares, Murcia",
       "localidad": "Murcia",
-      "precio": "Gratis",
-      "enlace_entradas": "https://www.teatroromea.es/Evento.aspx?frmid=1799",
-      "enlace": "https://www.teatrocircomurcia.es/programacion/categoria/0/filtro/0/li/0/evento/2118",
-      "fuente": "teatrocircomurcia.es",
+      "precio": "Desde 7 €",
+      "enlace_entradas": "https://compralaentrada.com/event/voragine-murcia-2027",
+      "enlace": "https://compralaentrada.com/event/voragine-murcia-2027",
+      "fuente": "compralaentrada.com",
       "fecha_orden": "2027-01-16",
-      "karma": 70,
+      "karma": 75,
       "categorias": [
-        "Circo y magia"
+        "Comedia"
       ]
     },
     {
@@ -4785,26 +4848,6 @@
       ]
     },
     {
-      "titulo": "Vorágine",
-      "subtitulo": null,
-      "descripcion": "Vorágine es un monólogo dramático escrito por Dany Visiedo y dirigido por Fran Bermejo, interpretado por Anastasia Z.R. La obra nos sumerge en la mente de Taras, una mujer ucraniana atrapada en un episodio de ansiedad y descontrol emocional tras haber asesinado a su pareja. Mientras espera a que llegue la policía, trata de ordenar pensamientos, sentimientos y heridas, contactando con personas importantes de su vida a través de llamadas y audios. La pieza mezcla el drama con el humor negro, y construye una narración tan íntima como afilada sobre la salud mental, la violencia simbólica, la identidad, el abandono y la herencia emocional. Vorágine también explora con naturalidad y crudeza la vivencia LGTBI+, los mandatos sociales hacia las mujeres y la lucha por ser libre. Todo ello desde una escritura cargada de ritmo, verdad y emoción. VORÁGINE Monólogo Sábado 16 enero 2027. 20:00h. Auditorio de Algezares START PLAY | 7 EUROS(https://compralaentrada.com/event/voragine-murcia-2027) | 70 MINUTOS | +14 AÑOS FICHA ARTÍSTICA Texto: Dany Visiedo Dirección: Fran Bermejo Interpretación: Anastasia Zayats Producción: start Play Vestuario: Fran Bermejo Diseño Gráfico: Rojolover – María José Puche Diseño De Iluminación: Quino Tomás Técnico De Iluminación: Quino Tomás Y Paula Alemán",
-      "fecha_inicio": "2027-01-16",
-      "fecha_fin": "2027-01-16",
-      "fecha_texto": "2027-01-16",
-      "horario": "20:00",
-      "lugar": "Auditorio de Algezares, Murcia",
-      "localidad": "Murcia",
-      "precio": "Desde 7 €",
-      "enlace_entradas": "https://compralaentrada.com/event/voragine-murcia-2027",
-      "enlace": "https://compralaentrada.com/event/voragine-murcia-2027",
-      "fuente": "compralaentrada.com",
-      "fecha_orden": "2027-01-16",
-      "karma": 60,
-      "categorias": [
-        "Comedia"
-      ]
-    },
-    {
       "titulo": "Ángel Calvo",
       "subtitulo": "Concierto",
       "descripcion": null,
@@ -4819,7 +4862,7 @@
       "enlace": "https://compralaentrada.com/event/angel-calvo-murcia-2027",
       "fuente": "compralaentrada.com",
       "fecha_orden": "2027-01-16",
-      "karma": 52,
+      "karma": 67,
       "categorias": [
         "Música"
       ]
@@ -4859,7 +4902,7 @@
       "enlace": "https://www.teatrocircomurcia.es/programacion/categoria/0/filtro/0/li/0/evento/2088",
       "fuente": "teatrocircomurcia.es",
       "fecha_orden": "2027-01-17",
-      "karma": 79,
+      "karma": 100,
       "categorias": [
         "Comedia"
       ]
@@ -4879,7 +4922,7 @@
       "enlace": "https://compralaentrada.com/event/quo-no-vadis-murcia-2027",
       "fuente": "compralaentrada.com",
       "fecha_orden": "2027-01-17",
-      "karma": 62,
+      "karma": 77,
       "categorias": [
         "Teatro"
       ]
@@ -4919,7 +4962,7 @@
       "enlace": "https://www.auditoriomurcia.org/agenda/maika-makovski-20-anos-20-ciudades-53512",
       "fuente": "auditoriomurcia.org",
       "fecha_orden": "2027-01-21",
-      "karma": 73,
+      "karma": 88,
       "categorias": [
         "Infantil"
       ]
@@ -4939,7 +4982,7 @@
       "enlace": "https://compralaentrada.com/event/rupatrupa-murcia-2027",
       "fuente": "compralaentrada.com",
       "fecha_orden": "2027-01-21",
-      "karma": 69,
+      "karma": 84,
       "categorias": [
         "Música"
       ]
@@ -4959,7 +5002,7 @@
       "enlace": "https://www.auditoriomurcia.org/agenda/nadine-sierra-y-la-orchestre-de-l-opera-royal-de-versailles-53379",
       "fuente": "auditoriomurcia.org",
       "fecha_orden": "2027-01-22",
-      "karma": 90,
+      "karma": 100,
       "categorias": [
         "Música"
       ]
@@ -4979,7 +5022,7 @@
       "enlace": "https://www.teatroromea.es/Evento.aspx?frmid=1762",
       "fuente": "teatroromea.es",
       "fecha_orden": "2027-01-22",
-      "karma": 82,
+      "karma": 100,
       "categorias": [
         "Teatro"
       ]
@@ -4999,9 +5042,30 @@
       "enlace": "https://salamamba.compralaentrada.com/eventos/23001/27882/me-cuesta-tanto-olvidarte-murcia-2027",
       "fuente": "salamamba.com",
       "fecha_orden": "2027-01-22",
-      "karma": 78,
+      "karma": 93,
       "categorias": [
         "Música"
+      ]
+    },
+    {
+      "titulo": "Claramonte",
+      "subtitulo": null,
+      "descripcion": "Incapaz de comprender su reciente ruptura, Alejandra transforma su caos emocional en una investigación minuciosa centrada en Andrés de Claramonte: se sumerge así en archivos, métricas y rastros lingüísticos. Sin embargo, tanto la búsqueda como la incertidumbre de la vida asfixian. Solo en la ficción, en La Estrella de Sevilla, ¡presuntamente atribuida al dramaturgo en cuestión!, los personajes encontrarán un espacio para mirarse, entenderse y, finalmente, respirar. CLARAMONTE Teatro Viernes 22 enero 2027. 20:00h. Auditorio de Cabezo de Torres ENTRADAS(https://compralaentrada.com/event/claramonte-murcia-2027) ARENA TEATRO Y DANZA, ELPRECIODELPEINE CIRCUITO PROFESIONAL DE ARTES ESCÉNICAS Y MÚSICA – REGIÓN DE MURCIA FICHA ARTÍSTICA: Elenco: Alejandra Lifante, Marcos Montagud, Joan Serrano Dirección: María Rodríguez Texto: elpreciodelpeine Ayudantía de dirección: Mariángeles Rodríguez Escenografía e iluminación: Jorge Fullana Música original: Eliseo Garrido Producción musical: Mario Salas de Rueda y Samuel Asensio Vestuario: Juanjo Herrera y Mariángeles Rodríguez Realización de vestuario: Juanjo Herrera y Ana María Mateos Fotografía: Rafa Márquez Audiovisual: Filmamento Redes: elpreciodelpeine Jefe de producción: Carlos Hellín Gestión: Vicenta Hellín Distribución: Arena Teatro y Danza Una producción de elpreciodelpeine y Arena Teatro y Danza con el apoyo del Programa Residencia Artística Teatro Victoria",
+      "fecha_inicio": "2027-01-22",
+      "fecha_fin": "2027-01-22",
+      "fecha_texto": "2027-01-22",
+      "horario": "20:00",
+      "lugar": "Auditorio de Cabezo de Torres, Murcia",
+      "localidad": "Murcia",
+      "precio": "Desde 7 €",
+      "enlace_entradas": "https://compralaentrada.com/event/claramonte-murcia-2027",
+      "enlace": "https://compralaentrada.com/event/claramonte-murcia-2027",
+      "fuente": "compralaentrada.com",
+      "fecha_orden": "2027-01-22",
+      "karma": 77,
+      "categorias": [
+        "Teatro",
+        "Danza"
       ]
     },
     {
@@ -5022,27 +5086,6 @@
       "karma": 69,
       "categorias": [
         "Música"
-      ]
-    },
-    {
-      "titulo": "Claramonte",
-      "subtitulo": null,
-      "descripcion": "Incapaz de comprender su reciente ruptura, Alejandra transforma su caos emocional en una investigación minuciosa centrada en Andrés de Claramonte: se sumerge así en archivos, métricas y rastros lingüísticos. Sin embargo, tanto la búsqueda como la incertidumbre de la vida asfixian. Solo en la ficción, en La Estrella de Sevilla, ¡presuntamente atribuida al dramaturgo en cuestión!, los personajes encontrarán un espacio para mirarse, entenderse y, finalmente, respirar. CLARAMONTE Teatro Viernes 22 enero 2027. 20:00h. Auditorio de Cabezo de Torres ENTRADAS(https://compralaentrada.com/event/claramonte-murcia-2027) ARENA TEATRO Y DANZA, ELPRECIODELPEINE CIRCUITO PROFESIONAL DE ARTES ESCÉNICAS Y MÚSICA – REGIÓN DE MURCIA FICHA ARTÍSTICA: Elenco: Alejandra Lifante, Marcos Montagud, Joan Serrano Dirección: María Rodríguez Texto: elpreciodelpeine Ayudantía de dirección: Mariángeles Rodríguez Escenografía e iluminación: Jorge Fullana Música original: Eliseo Garrido Producción musical: Mario Salas de Rueda y Samuel Asensio Vestuario: Juanjo Herrera y Mariángeles Rodríguez Realización de vestuario: Juanjo Herrera y Ana María Mateos Fotografía: Rafa Márquez Audiovisual: Filmamento Redes: elpreciodelpeine Jefe de producción: Carlos Hellín Gestión: Vicenta Hellín Distribución: Arena Teatro y Danza Una producción de elpreciodelpeine y Arena Teatro y Danza con el apoyo del Programa Residencia Artística Teatro Victoria",
-      "fecha_inicio": "2027-01-22",
-      "fecha_fin": "2027-01-22",
-      "fecha_texto": "2027-01-22",
-      "horario": "20:00",
-      "lugar": "Auditorio de Cabezo de Torres, Murcia",
-      "localidad": "Murcia",
-      "precio": "Desde 7 €",
-      "enlace_entradas": "https://compralaentrada.com/event/claramonte-murcia-2027",
-      "enlace": "https://compralaentrada.com/event/claramonte-murcia-2027",
-      "fuente": "compralaentrada.com",
-      "fecha_orden": "2027-01-22",
-      "karma": 62,
-      "categorias": [
-        "Teatro",
-        "Danza"
       ]
     },
     {
@@ -5161,7 +5204,7 @@
       "enlace": "https://www.teatrocircomurcia.es/programacion/categoria/0/filtro/0/li/0/evento/2089",
       "fuente": "teatrocircomurcia.es",
       "fecha_orden": "2027-01-23",
-      "karma": 81,
+      "karma": 100,
       "categorias": [
         "Música"
       ]
@@ -5181,9 +5224,49 @@
       "enlace": "https://www.bringthenoise.events/evento/nina-polaca-murcia-2027/",
       "fuente": "salamamba.com",
       "fecha_orden": "2027-01-23",
-      "karma": 73,
+      "karma": 88,
       "categorias": [
         "Música"
+      ]
+    },
+    {
+      "titulo": "The Fussy Little Mouse (La Ratita Presumida)",
+      "subtitulo": null,
+      "descripcion": null,
+      "fecha_inicio": "2027-01-23",
+      "fecha_fin": "2027-01-23",
+      "fecha_texto": "2027-01-23",
+      "horario": "12:00",
+      "lugar": "Teatro Romea, Murcia",
+      "localidad": "Murcia",
+      "precio": "7 €",
+      "enlace_entradas": "https://www.teatroromea.es/Evento.aspx?frmid=1783",
+      "enlace": "https://www.teatroromea.es/Evento.aspx?frmid=1783",
+      "fuente": "teatroromea.es",
+      "fecha_orden": "2027-01-23",
+      "karma": 87,
+      "categorias": [
+        "Teatro"
+      ]
+    },
+    {
+      "titulo": "Une Partie de Soi",
+      "subtitulo": "A PIE DE CALLE O ÚLTIMO MOMENTO",
+      "descripcion": "Une partie de soi es un recorrido vertical que relaciona el viaje de una vida y muestra al individuo más allá del acróbata. En un círculo y en proximidad, en un espacio reducido para el hombre, el mástil y el círculo, João Paulo Santos despliega una coreografía densa y poderosa, hecha de ritornelos y tiempo extendido. Como si estuviera en una cinta transportadora, sin tocar nunca el suelo, muestra el mástil chino como rara vez se ve. Siéntate, déjate llevar, el cuerpo te cuenta la historia del alma. UNE PARTIE DE SOI A PIE DE CALLE O ÚLTIMO MOMENTO 23 ENE 2027. 12 h Precio: GRATUITO / ESPECTÁCULO DE CALLE ESPECTÁCULO DE CALLE - PLAZA DE LA TORRECILLA FICHA TÉCNICO-ARTÍSTICA Creación e interpretación: João Paulo Santos. Mirada artística: Nathan Israël. Acompañamiento en la investigación y calidad del movimiento: Marie-Anne Michel. Acompañamiento en la creación: Elsa Caillat. Creación musical: Tiago Cerqueira. Diseño de iluminación: Enzo Giordana. Producción, administración: Anaïs Longiéras-Eric le Pottier. Fotografía: Philippe Laurençon.",
+      "fecha_inicio": "2027-01-23",
+      "fecha_fin": "2027-01-23",
+      "fecha_texto": "2027-01-23",
+      "horario": "12:00",
+      "lugar": "Plaza de la Torrecilla, Murcia",
+      "localidad": "Murcia",
+      "precio": "Gratis",
+      "enlace_entradas": "https://www.teatroromea.es/Evento.aspx?frmid=1800",
+      "enlace": "https://eventos.murcia.es/163207/detail/une-partie-de-soi-ciclo-a-pie-de-calle.html",
+      "fuente": "teatrocircomurcia.es",
+      "fecha_orden": "2027-01-23",
+      "karma": 80,
+      "categorias": [
+        "Circo y magia"
       ]
     },
     {
@@ -5205,26 +5288,6 @@
       "categorias": [
         "Danza",
         "Música"
-      ]
-    },
-    {
-      "titulo": "The Fussy Little Mouse (La Ratita Presumida)",
-      "subtitulo": null,
-      "descripcion": null,
-      "fecha_inicio": "2027-01-23",
-      "fecha_fin": "2027-01-23",
-      "fecha_texto": "2027-01-23",
-      "horario": "12:00",
-      "lugar": "Teatro Romea, Murcia",
-      "localidad": "Murcia",
-      "precio": "7 €",
-      "enlace_entradas": "https://www.teatroromea.es/Evento.aspx?frmid=1783",
-      "enlace": "https://www.teatroromea.es/Evento.aspx?frmid=1783",
-      "fuente": "teatroromea.es",
-      "fecha_orden": "2027-01-23",
-      "karma": 72,
-      "categorias": [
-        "Teatro"
       ]
     },
     {
@@ -5268,26 +5331,6 @@
       ]
     },
     {
-      "titulo": "Une Partie de Soi",
-      "subtitulo": "A PIE DE CALLE O ÚLTIMO MOMENTO",
-      "descripcion": "Une partie de soi es un recorrido vertical que relaciona el viaje de una vida y muestra al individuo más allá del acróbata. En un círculo y en proximidad, en un espacio reducido para el hombre, el mástil y el círculo, João Paulo Santos despliega una coreografía densa y poderosa, hecha de ritornelos y tiempo extendido. Como si estuviera en una cinta transportadora, sin tocar nunca el suelo, muestra el mástil chino como rara vez se ve. Siéntate, déjate llevar, el cuerpo te cuenta la historia del alma. UNE PARTIE DE SOI A PIE DE CALLE O ÚLTIMO MOMENTO 23 ENE 2027. 12 h Precio: GRATUITO / ESPECTÁCULO DE CALLE ESPECTÁCULO DE CALLE - PLAZA DE LA TORRECILLA FICHA TÉCNICO-ARTÍSTICA Creación e interpretación: João Paulo Santos. Mirada artística: Nathan Israël. Acompañamiento en la investigación y calidad del movimiento: Marie-Anne Michel. Acompañamiento en la creación: Elsa Caillat. Creación musical: Tiago Cerqueira. Diseño de iluminación: Enzo Giordana. Producción, administración: Anaïs Longiéras-Eric le Pottier. Fotografía: Philippe Laurençon.",
-      "fecha_inicio": "2027-01-23",
-      "fecha_fin": "2027-01-23",
-      "fecha_texto": "2027-01-23",
-      "horario": "12:00",
-      "lugar": "Plaza de la Torrecilla, Murcia",
-      "localidad": "Murcia",
-      "precio": "Gratis",
-      "enlace_entradas": "https://www.teatroromea.es/Evento.aspx?frmid=1800",
-      "enlace": "https://eventos.murcia.es/163207/detail/une-partie-de-soi-ciclo-a-pie-de-calle.html",
-      "fuente": "teatrocircomurcia.es",
-      "fecha_orden": "2027-01-23",
-      "karma": 50,
-      "categorias": [
-        "Circo y magia"
-      ]
-    },
-    {
       "titulo": "Rafa Forner",
       "subtitulo": "Monólogos de humor: \"Érase otra vez\"",
       "descripcion": null,
@@ -5308,6 +5351,26 @@
       ]
     },
     {
+      "titulo": "Tuyo Cid",
+      "subtitulo": null,
+      "descripcion": "Tuyo Cid, por un lado, es un homenaje al origen de mi oficio, los juglares, esos primeros cómicos que difundían en las plazas la tradición oral narrando gestas, hazañas, leyendas… Y, por otro, una comedia que repasa los inicios de nuestra historia de la literatura y ofrece una mirada muy desenfada del primer texto escrito en castellano conocido, el Poema de Mio Cid. Respetando el argumento original, mediante la actualización de datos, el humor, la interacción, la utilización de sencillos efectos especiales y algunos otros recursos escénicos, se busca despertar el interés por uno de nuestros clásicos más representativos… TUYO CID Teatro CIRCUITO PROFESIONAL DE ARTES ESCÉNICAS Y MÚSICA – REGIÓN DE MURCIA CICLO CLÁSICOS EN ENERO Domingo 24 enero 2027. 12:00h. Auditorio de La Alberca MALAJE SOLO | 5 EUROS | 60 MIN | +12 AÑOS ENTRADAS(https://compralaentrada.com/event/tuyo-cid-murcia-2027) FICHA ARTÍSTICA: Guión, dirección e interpretación: José Antonio Aguilar Iluminación y sonido: Lola López Fotografía y video: Gerardo Imprenta: Artigama Gracias a Fernando García Produce: Cía. Malaje Sólo NOMINACIONES Y PREMIOS OBTENIDOS: Malaje Sólo: Cía. más solicitada Red Andaluza de Teatros con cuatro montajes anteriores Animalaje, Fiesta, Humor Platónico y Mucho Shakespeare Espectáculo para adultos de otra comunidad más solicitado en la Red de Teatros de Castilla La Mancha en otoño 2025 y primavera 2026",
+      "fecha_inicio": "2027-01-24",
+      "fecha_fin": "2027-01-24",
+      "fecha_texto": "2027-01-24",
+      "horario": "12:00",
+      "lugar": "Auditorio Municipal La Alberca, Murcia",
+      "localidad": "Murcia",
+      "precio": "Desde 5 €",
+      "enlace_entradas": "https://compralaentrada.com/event/tuyo-cid-murcia-2027",
+      "enlace": "https://compralaentrada.com/event/tuyo-cid-murcia-2027",
+      "fuente": "compralaentrada.com",
+      "fecha_orden": "2027-01-24",
+      "karma": 77,
+      "categorias": [
+        "Teatro"
+      ]
+    },
+    {
       "titulo": "Francisco",
       "subtitulo": "Concierto",
       "descripcion": null,
@@ -5325,26 +5388,6 @@
       "karma": 74,
       "categorias": [
         "Música"
-      ]
-    },
-    {
-      "titulo": "Tuyo Cid",
-      "subtitulo": null,
-      "descripcion": "Tuyo Cid, por un lado, es un homenaje al origen de mi oficio, los juglares, esos primeros cómicos que difundían en las plazas la tradición oral narrando gestas, hazañas, leyendas… Y, por otro, una comedia que repasa los inicios de nuestra historia de la literatura y ofrece una mirada muy desenfada del primer texto escrito en castellano conocido, el Poema de Mio Cid. Respetando el argumento original, mediante la actualización de datos, el humor, la interacción, la utilización de sencillos efectos especiales y algunos otros recursos escénicos, se busca despertar el interés por uno de nuestros clásicos más representativos… TUYO CID Teatro CIRCUITO PROFESIONAL DE ARTES ESCÉNICAS Y MÚSICA – REGIÓN DE MURCIA CICLO CLÁSICOS EN ENERO Domingo 24 enero 2027. 12:00h. Auditorio de La Alberca MALAJE SOLO | 5 EUROS | 60 MIN | +12 AÑOS ENTRADAS(https://compralaentrada.com/event/tuyo-cid-murcia-2027) FICHA ARTÍSTICA: Guión, dirección e interpretación: José Antonio Aguilar Iluminación y sonido: Lola López Fotografía y video: Gerardo Imprenta: Artigama Gracias a Fernando García Produce: Cía. Malaje Sólo NOMINACIONES Y PREMIOS OBTENIDOS: Malaje Sólo: Cía. más solicitada Red Andaluza de Teatros con cuatro montajes anteriores Animalaje, Fiesta, Humor Platónico y Mucho Shakespeare Espectáculo para adultos de otra comunidad más solicitado en la Red de Teatros de Castilla La Mancha en otoño 2025 y primavera 2026",
-      "fecha_inicio": "2027-01-24",
-      "fecha_fin": "2027-01-24",
-      "fecha_texto": "2027-01-24",
-      "horario": "12:00",
-      "lugar": "Auditorio Municipal La Alberca, Murcia",
-      "localidad": "Murcia",
-      "precio": "Desde 5 €",
-      "enlace_entradas": "https://compralaentrada.com/event/tuyo-cid-murcia-2027",
-      "enlace": "https://compralaentrada.com/event/tuyo-cid-murcia-2027",
-      "fuente": "compralaentrada.com",
-      "fecha_orden": "2027-01-24",
-      "karma": 62,
-      "categorias": [
-        "Teatro"
       ]
     },
     {
@@ -5382,7 +5425,7 @@
       "enlace": "https://www.teatroromea.es/Evento.aspx?frmid=1804",
       "fuente": "teatroromea.es",
       "fecha_orden": "2027-01-27",
-      "karma": 81,
+      "karma": 100,
       "categorias": [
         "Música"
       ]
@@ -5402,7 +5445,7 @@
       "enlace": "https://www.auditoriomurcia.org/agenda/orquesta-sinfonica-de-la-region-de-murcia-vi-53476",
       "fuente": "auditoriomurcia.org",
       "fecha_orden": "2027-01-28",
-      "karma": 73,
+      "karma": 88,
       "categorias": [
         "Música"
       ]
@@ -5422,7 +5465,7 @@
       "enlace": "https://www.auditoriomurcia.org/agenda/ballet-clasico-internacional-53356",
       "fuente": "auditoriomurcia.org",
       "fecha_orden": "2027-01-29",
-      "karma": 86,
+      "karma": 100,
       "categorias": [
         "Danza"
       ]
@@ -5442,7 +5485,7 @@
       "enlace": "https://www.teatrocircomurcia.es/programacion/categoria/0/filtro/0/li/0/evento/2098",
       "fuente": "teatrocircomurcia.es",
       "fecha_orden": "2027-01-29",
-      "karma": 74,
+      "karma": 100,
       "categorias": [
         "Circo y magia"
       ]
@@ -5508,6 +5551,26 @@
       ]
     },
     {
+      "titulo": "R&j",
+      "subtitulo": "William Shakespeare",
+      "descripcion": null,
+      "fecha_inicio": "2027-01-30",
+      "fecha_fin": "2027-01-30",
+      "fecha_texto": "2027-01-30",
+      "horario": "20:00",
+      "lugar": "Teatro Romea, Murcia",
+      "localidad": "Murcia",
+      "precio": "12/15/18 €",
+      "enlace_entradas": "https://www.teatroromea.es/Evento.aspx?frmid=1764",
+      "enlace": "https://www.teatroromea.es/Evento.aspx?frmid=1764",
+      "fuente": "teatroromea.es",
+      "fecha_orden": "2027-01-30",
+      "karma": 100,
+      "categorias": [
+        "Teatro"
+      ]
+    },
+    {
       "titulo": "MORRICONE y 100 AÑOS DE CINE",
       "subtitulo": "Espectáculo",
       "descripcion": null,
@@ -5522,10 +5585,30 @@
       "enlace": "https://www.auditoriomurcia.org/agenda/morricone-y-100-anos-de-cine-53166",
       "fuente": "auditoriomurcia.org",
       "fecha_orden": "2027-01-30",
-      "karma": 82,
+      "karma": 97,
       "categorias": [
         "Cine",
         "Infantil"
+      ]
+    },
+    {
+      "titulo": "Laura Sam: Subir la Dosis",
+      "subtitulo": "POESÍA A ESCENA",
+      "descripcion": null,
+      "fecha_inicio": "2027-01-30",
+      "fecha_fin": "2027-01-30",
+      "fecha_texto": "2027-01-30",
+      "horario": "20:00",
+      "lugar": "Teatro Circo, Murcia",
+      "localidad": "Murcia",
+      "precio": "10€",
+      "enlace_entradas": "https://compralaentrada.com/event/subir-la-dosis-murcia-2027",
+      "enlace": "https://www.teatrocircomurcia.es/programacion/categoria/0/filtro/0/li/0/evento/2099",
+      "fuente": "teatrocircomurcia.es",
+      "fecha_orden": "2027-01-30",
+      "karma": 94,
+      "categorias": [
+        "Literatura"
       ]
     },
     {
@@ -5543,29 +5626,49 @@
       "enlace": "https://salamamba.compralaentrada.com/eventos/21280/24109/queen-forever-tribute-murcia-2027",
       "fuente": "salamamba.com",
       "fecha_orden": "2027-01-30",
-      "karma": 78,
+      "karma": 93,
       "categorias": [
         "Música"
       ]
     },
     {
-      "titulo": "R&j",
-      "subtitulo": "William Shakespeare",
+      "titulo": "Triángulo de Amor Bizarro",
+      "subtitulo": "Concierto",
       "descripcion": null,
       "fecha_inicio": "2027-01-30",
       "fecha_fin": "2027-01-30",
       "fecha_texto": "2027-01-30",
-      "horario": "20:00",
-      "lugar": "Teatro Romea, Murcia",
+      "horario": "22:00",
+      "lugar": "Sala REM, Murcia",
       "localidad": "Murcia",
-      "precio": "12/15/18 €",
-      "enlace_entradas": "https://www.teatroromea.es/Evento.aspx?frmid=1764",
-      "enlace": "https://www.teatroromea.es/Evento.aspx?frmid=1764",
-      "fuente": "teatroromea.es",
+      "precio": "Desde 20 €",
+      "enlace_entradas": "https://compralaentrada.com/event/triangulo-de-amor-bizarro-murcia-2027",
+      "enlace": "https://compralaentrada.com/event/triangulo-de-amor-bizarro-murcia-2027",
+      "fuente": "compralaentrada.com",
       "fecha_orden": "2027-01-30",
-      "karma": 77,
+      "karma": 84,
       "categorias": [
-        "Teatro"
+        "Música"
+      ]
+    },
+    {
+      "titulo": "L Appel Du Vide",
+      "subtitulo": "A PIE DE CALLE CÍA. SIROCO",
+      "descripcion": null,
+      "fecha_inicio": "2027-01-30",
+      "fecha_fin": "2027-01-30",
+      "fecha_texto": "2027-01-30",
+      "horario": "12:00",
+      "lugar": "Cuartel de Artillería, Murcia",
+      "localidad": "Murcia",
+      "precio": "Gratis",
+      "enlace_entradas": "https://www.teatroromea.es/Evento.aspx?frmid=1801",
+      "enlace": "https://www.murciocio.es/content/sabado-30-de-enero-de-2027#l-appel-du-vide-cuartel-de-artilleria-murcia-12-00",
+      "fuente": "teatrocircomurcia.es",
+      "fecha_orden": "2027-01-30",
+      "karma": 76,
+      "categorias": [
+        "Circo y magia"
       ]
     },
     {
@@ -5589,46 +5692,6 @@
       ]
     },
     {
-      "titulo": "Triángulo de Amor Bizarro",
-      "subtitulo": "Concierto",
-      "descripcion": null,
-      "fecha_inicio": "2027-01-30",
-      "fecha_fin": "2027-01-30",
-      "fecha_texto": "2027-01-30",
-      "horario": "22:00",
-      "lugar": "Sala REM, Murcia",
-      "localidad": "Murcia",
-      "precio": "Desde 20 €",
-      "enlace_entradas": "https://compralaentrada.com/event/triangulo-de-amor-bizarro-murcia-2027",
-      "enlace": "https://compralaentrada.com/event/triangulo-de-amor-bizarro-murcia-2027",
-      "fuente": "compralaentrada.com",
-      "fecha_orden": "2027-01-30",
-      "karma": 69,
-      "categorias": [
-        "Música"
-      ]
-    },
-    {
-      "titulo": "Laura Sam: Subir la Dosis",
-      "subtitulo": "POESÍA A ESCENA",
-      "descripcion": null,
-      "fecha_inicio": "2027-01-30",
-      "fecha_fin": "2027-01-30",
-      "fecha_texto": "2027-01-30",
-      "horario": "20:00",
-      "lugar": "Teatro Circo, Murcia",
-      "localidad": "Murcia",
-      "precio": "10€",
-      "enlace_entradas": "https://compralaentrada.com/event/subir-la-dosis-murcia-2027",
-      "enlace": "https://www.teatrocircomurcia.es/programacion/categoria/0/filtro/0/li/0/evento/2099",
-      "fuente": "teatrocircomurcia.es",
-      "fecha_orden": "2027-01-30",
-      "karma": 64,
-      "categorias": [
-        "Literatura"
-      ]
-    },
-    {
       "titulo": "Koki",
       "subtitulo": null,
       "descripcion": null,
@@ -5649,26 +5712,6 @@
       ]
     },
     {
-      "titulo": "L Appel Du Vide",
-      "subtitulo": "A PIE DE CALLE CÍA. SIROCO",
-      "descripcion": null,
-      "fecha_inicio": "2027-01-30",
-      "fecha_fin": "2027-01-30",
-      "fecha_texto": "2027-01-30",
-      "horario": "12:00",
-      "lugar": "Cuartel de Artillería, Murcia",
-      "localidad": "Murcia",
-      "precio": "Gratis",
-      "enlace_entradas": "https://www.teatroromea.es/Evento.aspx?frmid=1801",
-      "enlace": "https://www.murciocio.es/content/sabado-30-de-enero-de-2027#l-appel-du-vide-cuartel-de-artilleria-murcia-12-00",
-      "fuente": "teatrocircomurcia.es",
-      "fecha_orden": "2027-01-30",
-      "karma": 46,
-      "categorias": [
-        "Circo y magia"
-      ]
-    },
-    {
       "titulo": "Crossing The Road: a New Beatles Experience",
       "subtitulo": "METEÓRICA ENTERTAINMENT",
       "descripcion": null,
@@ -5683,7 +5726,7 @@
       "enlace": "https://www.teatrocircomurcia.es/programacion/categoria/0/filtro/0/li/0/evento/2090",
       "fuente": "teatrocircomurcia.es",
       "fecha_orden": "2027-01-31",
-      "karma": 77,
+      "karma": 92,
       "categorias": [
         "Música"
       ]
@@ -5703,7 +5746,7 @@
       "enlace": "https://www.teatrocircomurcia.es/programacion/categoria/0/filtro/0/li/0/evento/2130",
       "fuente": "teatrocircomurcia.es",
       "fecha_orden": "2027-02-04",
-      "karma": 76,
+      "karma": 100,
       "categorias": [
         "Música"
       ]
@@ -5723,7 +5766,7 @@
       "enlace": "https://www.teatroromea.es/Evento.aspx?frmid=1811",
       "fuente": "teatroromea.es",
       "fecha_orden": "2027-02-05",
-      "karma": 86,
+      "karma": 100,
       "categorias": [
         "Teatro"
       ]
@@ -5743,7 +5786,27 @@
       "enlace": "https://www.auditoriomurcia.org/agenda/raul-refree-maria-mazzotta-el-pantorrillas-53665",
       "fuente": "auditoriomurcia.org",
       "fecha_orden": "2027-02-05",
-      "karma": 81,
+      "karma": 96,
+      "categorias": [
+        "Música"
+      ]
+    },
+    {
+      "titulo": "Melodic Hard Rock Tribute Fest",
+      "subtitulo": "Concierto: (homenajes a Bon Jovi, Queen, Journey y White Snake)",
+      "descripcion": null,
+      "fecha_inicio": "2027-02-05",
+      "fecha_fin": "2027-02-05",
+      "fecha_texto": "2027-02-05",
+      "horario": "22:00",
+      "lugar": "Garaje Beat Club, Murcia",
+      "localidad": "Murcia",
+      "precio": "Desde 18 €",
+      "enlace_entradas": "https://compralaentrada.com/event/melodic-hard-rock-tribute-fest-murcia-2027",
+      "enlace": "https://compralaentrada.com/event/melodic-hard-rock-tribute-fest-murcia-2027",
+      "fuente": "compralaentrada.com",
+      "fecha_orden": "2027-02-05",
+      "karma": 84,
       "categorias": [
         "Música"
       ]
@@ -5769,22 +5832,23 @@
       ]
     },
     {
-      "titulo": "Melodic Hard Rock Tribute Fest",
-      "subtitulo": "Concierto: (homenajes a Bon Jovi, Queen, Journey y White Snake)",
+      "titulo": "Comic Sans",
+      "subtitulo": "Concierto",
       "descripcion": null,
       "fecha_inicio": "2027-02-05",
       "fecha_fin": "2027-02-05",
       "fecha_texto": "2027-02-05",
-      "horario": "22:00",
-      "lugar": "Garaje Beat Club, Murcia",
+      "horario": "21:30",
+      "lugar": "La Yesería, Murcia",
       "localidad": "Murcia",
-      "precio": "Desde 18 €",
-      "enlace_entradas": "https://compralaentrada.com/event/melodic-hard-rock-tribute-fest-murcia-2027",
-      "enlace": "https://compralaentrada.com/event/melodic-hard-rock-tribute-fest-murcia-2027",
+      "precio": "Desde 10 €",
+      "enlace_entradas": "https://compralaentrada.com/event/comic-sans-murcia-2027",
+      "enlace": "https://compralaentrada.com/event/comic-sans-murcia-2027",
       "fuente": "compralaentrada.com",
       "fecha_orden": "2027-02-05",
-      "karma": 69,
+      "karma": 67,
       "categorias": [
+        "Comedia",
         "Música"
       ]
     },
@@ -5806,27 +5870,6 @@
       "karma": 55,
       "categorias": [
         "Comedia"
-      ]
-    },
-    {
-      "titulo": "Comic Sans",
-      "subtitulo": "Concierto",
-      "descripcion": null,
-      "fecha_inicio": "2027-02-05",
-      "fecha_fin": "2027-02-05",
-      "fecha_texto": "2027-02-05",
-      "horario": "21:30",
-      "lugar": "La Yesería, Murcia",
-      "localidad": "Murcia",
-      "precio": "Desde 10 €",
-      "enlace_entradas": "https://compralaentrada.com/event/comic-sans-murcia-2027",
-      "enlace": "https://compralaentrada.com/event/comic-sans-murcia-2027",
-      "fuente": "compralaentrada.com",
-      "fecha_orden": "2027-02-05",
-      "karma": 52,
-      "categorias": [
-        "Comedia",
-        "Música"
       ]
     },
     {
@@ -5884,7 +5927,7 @@
       "enlace": "https://www.auditoriomurcia.org/agenda/mercedes-peon-tua-53666",
       "fuente": "auditoriomurcia.org",
       "fecha_orden": "2027-02-06",
-      "karma": 81,
+      "karma": 96,
       "categorias": [
         "Música"
       ]
@@ -5904,7 +5947,7 @@
       "enlace": "https://compralaentrada.com/event/gritando-en-silencio-kamikazes-murcia-2027",
       "fuente": "compralaentrada.com",
       "fecha_orden": "2027-02-06",
-      "karma": 69,
+      "karma": 84,
       "categorias": [
         "Música"
       ]
@@ -5964,7 +6007,7 @@
       "enlace": "https://www.teatrocircomurcia.es/programacion/categoria/0/filtro/0/li/0/evento/2131",
       "fuente": "teatrocircomurcia.es",
       "fecha_orden": "2027-02-07",
-      "karma": 82,
+      "karma": 100,
       "categorias": [
         "Música"
       ]
@@ -6005,7 +6048,7 @@
       "enlace": "https://www.auditoriomurcia.org/agenda/yuja-wang-53381",
       "fuente": "auditoriomurcia.org",
       "fecha_orden": "2027-02-09",
-      "karma": 90,
+      "karma": 100,
       "categorias": [
         "Música"
       ]
@@ -6025,7 +6068,7 @@
       "enlace": "https://compralaentrada.com/event/clearwater-creedence-revival-murcia-2027",
       "fuente": "compralaentrada.com",
       "fecha_orden": "2027-02-10",
-      "karma": 74,
+      "karma": 89,
       "categorias": [
         "Música"
       ]
@@ -6085,7 +6128,7 @@
       "enlace": "https://www.auditoriomurcia.org/agenda/orfeon-ciudad-de-murcia-53633",
       "fuente": "auditoriomurcia.org",
       "fecha_orden": "2027-02-12",
-      "karma": 76,
+      "karma": 91,
       "categorias": [
         "Música"
       ]
@@ -6185,7 +6228,7 @@
       "enlace": "https://salamamba.compralaentrada.com/eventos/21703/24982/xoel-lopez-murcia-2027",
       "fuente": "salamamba.com",
       "fecha_orden": "2027-02-13",
-      "karma": 78,
+      "karma": 100,
       "categorias": [
         "Música"
       ]
@@ -6205,9 +6248,29 @@
       "enlace": "https://www.teatroromea.es/Evento.aspx?frmid=1784",
       "fuente": "teatroromea.es",
       "fecha_orden": "2027-02-13",
-      "karma": 72,
+      "karma": 87,
       "categorias": [
         "Teatro"
+      ]
+    },
+    {
+      "titulo": "Las Dianas",
+      "subtitulo": "Concierto",
+      "descripcion": null,
+      "fecha_inicio": "2027-02-13",
+      "fecha_fin": "2027-02-13",
+      "fecha_texto": "2027-02-13",
+      "horario": "21:30",
+      "lugar": "La Yesería, Murcia",
+      "localidad": "Murcia",
+      "precio": "Desde 15 €",
+      "enlace_entradas": "https://compralaentrada.com/event/las-dianas-murcia-2027",
+      "enlace": "https://compralaentrada.com/event/las-dianas-murcia-2027",
+      "fuente": "compralaentrada.com",
+      "fecha_orden": "2027-02-13",
+      "karma": 72,
+      "categorias": [
+        "Música"
       ]
     },
     {
@@ -6251,26 +6314,6 @@
       ]
     },
     {
-      "titulo": "Las Dianas",
-      "subtitulo": "Concierto",
-      "descripcion": null,
-      "fecha_inicio": "2027-02-13",
-      "fecha_fin": "2027-02-13",
-      "fecha_texto": "2027-02-13",
-      "horario": "21:30",
-      "lugar": "La Yesería, Murcia",
-      "localidad": "Murcia",
-      "precio": "Desde 15 €",
-      "enlace_entradas": "https://compralaentrada.com/event/las-dianas-murcia-2027",
-      "enlace": "https://compralaentrada.com/event/las-dianas-murcia-2027",
-      "fuente": "compralaentrada.com",
-      "fecha_orden": "2027-02-13",
-      "karma": 57,
-      "categorias": [
-        "Música"
-      ]
-    },
-    {
       "titulo": "Amor a Primera Aria",
       "subtitulo": "Espectáculo",
       "descripcion": null,
@@ -6285,7 +6328,7 @@
       "enlace": "https://www.auditoriomurcia.org/agenda/amor-a-primera-aria-53540",
       "fuente": "auditoriomurcia.org",
       "fecha_orden": "2027-02-14",
-      "karma": 76,
+      "karma": 91,
       "categorias": [
         "Música",
         "Infantil"
@@ -6306,7 +6349,7 @@
       "enlace": "https://www.teatroromea.es/Evento.aspx?frmid=1805",
       "fuente": "teatroromea.es",
       "fecha_orden": "2027-02-17",
-      "karma": 81,
+      "karma": 100,
       "categorias": [
         "Música"
       ]
@@ -6346,7 +6389,7 @@
       "enlace": "https://www.teatrocircomurcia.es/programacion/categoria/0/filtro/0/li/0/evento/2122",
       "fuente": "teatrocircomurcia.es",
       "fecha_orden": "2027-02-19",
-      "karma": 82,
+      "karma": 100,
       "categorias": [
         "Música"
       ]
@@ -6366,7 +6409,7 @@
       "enlace": "https://salamamba.compralaentrada.com/eventos/21884/25157/al-safir-murcia-2027",
       "fuente": "salamamba.com",
       "fecha_orden": "2027-02-19",
-      "karma": 78,
+      "karma": 100,
       "categorias": [
         "Música"
       ]
@@ -6466,7 +6509,7 @@
       "enlace": "https://salamamba.compralaentrada.com/eventos/23681/29054/andres-suarez-murcia-2027",
       "fuente": "salamamba.com",
       "fecha_orden": "2027-02-20",
-      "karma": 78,
+      "karma": 93,
       "categorias": [
         "Música"
       ]
@@ -6486,7 +6529,7 @@
       "enlace": "https://www.teatroromea.es/Evento.aspx?frmid=1785",
       "fuente": "teatroromea.es",
       "fecha_orden": "2027-02-20",
-      "karma": 72,
+      "karma": 87,
       "categorias": [
         "Teatro",
         "Música"
@@ -6547,7 +6590,7 @@
       "enlace": "https://compralaentrada.com/event/marky-ramones-blitzkrieg-murcia-2027",
       "fuente": "compralaentrada.com",
       "fecha_orden": "2027-02-21",
-      "karma": 74,
+      "karma": 89,
       "categorias": [
         "Música"
       ]
@@ -6593,26 +6636,6 @@
       ]
     },
     {
-      "titulo": "Orquesta Sinfónica de la Región de Murcia - VIII",
-      "subtitulo": "Espectáculo",
-      "descripcion": null,
-      "fecha_inicio": "2027-02-26",
-      "fecha_fin": "2027-02-26",
-      "fecha_texto": "2027-02-26",
-      "horario": "20:00",
-      "lugar": "Auditorio Víctor Villegas, Murcia",
-      "localidad": "Murcia",
-      "precio": "10€-15€",
-      "enlace_entradas": "https://www.bacantix.com/Entradas/WebForms/Forms/Venta.aspx?id=AuMurcia&codigo=000002001002443003028",
-      "enlace": "https://www.auditoriomurcia.org/agenda/orquesta-sinfonica-de-la-region-de-murcia-viii-53478",
-      "fuente": "auditoriomurcia.org",
-      "fecha_orden": "2027-02-26",
-      "karma": 81,
-      "categorias": [
-        "Música"
-      ]
-    },
-    {
       "titulo": "Funambulista",
       "subtitulo": "Concierto",
       "descripcion": null,
@@ -6627,7 +6650,27 @@
       "enlace": "https://salamamba.compralaentrada.com/eventos/22749/26878",
       "fuente": "salamamba.com",
       "fecha_orden": "2027-02-26",
-      "karma": 78,
+      "karma": 100,
+      "categorias": [
+        "Música"
+      ]
+    },
+    {
+      "titulo": "Orquesta Sinfónica de la Región de Murcia - VIII",
+      "subtitulo": "Espectáculo",
+      "descripcion": null,
+      "fecha_inicio": "2027-02-26",
+      "fecha_fin": "2027-02-26",
+      "fecha_texto": "2027-02-26",
+      "horario": "20:00",
+      "lugar": "Auditorio Víctor Villegas, Murcia",
+      "localidad": "Murcia",
+      "precio": "10€-15€",
+      "enlace_entradas": "https://www.bacantix.com/Entradas/WebForms/Forms/Venta.aspx?id=AuMurcia&codigo=000002001002443003028",
+      "enlace": "https://www.auditoriomurcia.org/agenda/orquesta-sinfonica-de-la-region-de-murcia-viii-53478",
+      "fuente": "auditoriomurcia.org",
+      "fecha_orden": "2027-02-26",
+      "karma": 96,
       "categorias": [
         "Música"
       ]
@@ -6653,6 +6696,26 @@
       ]
     },
     {
+      "titulo": "Niños",
+      "subtitulo": "Concierto",
+      "descripcion": null,
+      "fecha_inicio": "2027-02-26",
+      "fecha_fin": "2027-02-26",
+      "fecha_texto": "2027-02-26",
+      "horario": "21:30",
+      "lugar": "La Yesería, Murcia",
+      "localidad": "Murcia",
+      "precio": "Desde 16 €",
+      "enlace_entradas": "https://compralaentrada.com/event/ninos-murcia-2027",
+      "enlace": "https://compralaentrada.com/event/ninos-murcia-2027",
+      "fuente": "compralaentrada.com",
+      "fecha_orden": "2027-02-26",
+      "karma": 72,
+      "categorias": [
+        "Música"
+      ]
+    },
+    {
       "titulo": "Sons Of Aguirre & Scila",
       "subtitulo": "Concierto",
       "descripcion": null,
@@ -6668,26 +6731,6 @@
       "fuente": "murciocio.es",
       "fecha_orden": "2027-02-26",
       "karma": 66,
-      "categorias": [
-        "Música"
-      ]
-    },
-    {
-      "titulo": "Niños",
-      "subtitulo": "Concierto",
-      "descripcion": null,
-      "fecha_inicio": "2027-02-26",
-      "fecha_fin": "2027-02-26",
-      "fecha_texto": "2027-02-26",
-      "horario": "21:30",
-      "lugar": "La Yesería, Murcia",
-      "localidad": "Murcia",
-      "precio": "Desde 16 €",
-      "enlace_entradas": "https://compralaentrada.com/event/ninos-murcia-2027",
-      "enlace": "https://compralaentrada.com/event/ninos-murcia-2027",
-      "fuente": "compralaentrada.com",
-      "fecha_orden": "2027-02-26",
-      "karma": 57,
       "categorias": [
         "Música"
       ]
@@ -6749,7 +6792,7 @@
       "enlace": "https://www.auditoriomurcia.org/agenda/antonito-molina-53627",
       "fuente": "auditoriomurcia.org",
       "fecha_orden": "2027-02-27",
-      "karma": 94,
+      "karma": 100,
       "categorias": [
         "Música"
       ]
@@ -6769,7 +6812,7 @@
       "enlace": "https://www.teatroromea.es/Evento.aspx?frmid=1786",
       "fuente": "teatroromea.es",
       "fecha_orden": "2027-02-27",
-      "karma": 72,
+      "karma": 87,
       "categorias": [
         "Teatro"
       ]
@@ -6849,7 +6892,7 @@
       "enlace": "https://www.teatrocircomurcia.es/programacion/categoria/0/filtro/0/li/0/evento/2121",
       "fuente": "teatrocircomurcia.es",
       "fecha_orden": "2027-03-05",
-      "karma": 82,
+      "karma": 100,
       "categorias": [
         "Música"
       ]
@@ -6869,7 +6912,7 @@
       "enlace": "https://astolaentradas.com/#gira-mi-guitarra-y-yo-2-0-alejandro-astola-murcia",
       "fuente": "salamamba.com",
       "fecha_orden": "2027-03-05",
-      "karma": 78,
+      "karma": 93,
       "categorias": [
         "Música"
       ]
@@ -7050,7 +7093,7 @@
       "enlace": "https://www.teatroromea.es/Evento.aspx?frmid=1806",
       "fuente": "teatroromea.es",
       "fecha_orden": "2027-03-10",
-      "karma": 81,
+      "karma": 100,
       "categorias": [
         "Música"
       ]
@@ -7070,7 +7113,7 @@
       "enlace": "https://compralaentrada.com/event/gon-abril-murcia-2027",
       "fuente": "compralaentrada.com",
       "fecha_orden": "2027-03-11",
-      "karma": 57,
+      "karma": 72,
       "categorias": [
         "Música"
       ]
@@ -7090,7 +7133,7 @@
       "enlace": "https://salamamba.compralaentrada.com/eventos/23163/28052",
       "fuente": "salamamba.com",
       "fecha_orden": "2027-03-12",
-      "karma": 73,
+      "karma": 88,
       "categorias": [
         "Música"
       ]
@@ -7191,7 +7234,7 @@
       "enlace": "https://www.teatrocircomurcia.es/programacion/categoria/0/filtro/0/li/0/evento/2120",
       "fuente": "teatrocircomurcia.es",
       "fecha_orden": "2027-03-13",
-      "karma": 82,
+      "karma": 100,
       "categorias": [
         "Música"
       ]
@@ -7211,7 +7254,7 @@
       "enlace": "https://salamamba.compralaentrada.com/eventos/21763/25041/raule-murcia-2027",
       "fuente": "salamamba.com",
       "fecha_orden": "2027-03-13",
-      "karma": 78,
+      "karma": 100,
       "categorias": [
         "Música"
       ]
@@ -7252,7 +7295,7 @@
       "enlace": "https://compralaentrada.com/event/anabel-lee-murcia-2027",
       "fuente": "compralaentrada.com",
       "fecha_orden": "2027-03-13",
-      "karma": 57,
+      "karma": 72,
       "categorias": [
         "Música"
       ]
@@ -7298,6 +7341,26 @@
       ]
     },
     {
+      "titulo": "De La Ghetto",
+      "subtitulo": "Concierto",
+      "descripcion": null,
+      "fecha_inicio": "2027-03-18",
+      "fecha_fin": "2027-03-18",
+      "fecha_texto": "2027-03-18",
+      "horario": "21:00",
+      "lugar": "Sala Mamba, Murcia",
+      "localidad": "Murcia",
+      "precio": "Anticipada:",
+      "enlace_entradas": "https://delaghettotickets.com/",
+      "enlace": "https://delaghettotickets.com/",
+      "fuente": "salamamba.com",
+      "fecha_orden": "2027-03-18",
+      "karma": 80,
+      "categorias": [
+        "Música"
+      ]
+    },
+    {
       "titulo": "Xolo Voces Blancas",
       "subtitulo": "Espectáculo",
       "descripcion": null,
@@ -7333,26 +7396,6 @@
       "fuente": "compralaentrada.com",
       "fecha_orden": "2027-03-18",
       "karma": 69,
-      "categorias": [
-        "Música"
-      ]
-    },
-    {
-      "titulo": "De La Ghetto",
-      "subtitulo": "Concierto",
-      "descripcion": null,
-      "fecha_inicio": "2027-03-18",
-      "fecha_fin": "2027-03-18",
-      "fecha_texto": "2027-03-18",
-      "horario": "21:00",
-      "lugar": "Sala Mamba, Murcia",
-      "localidad": "Murcia",
-      "precio": "Anticipada:",
-      "enlace_entradas": "https://delaghettotickets.com/",
-      "enlace": "https://delaghettotickets.com/",
-      "fuente": "salamamba.com",
-      "fecha_orden": "2027-03-18",
-      "karma": 65,
       "categorias": [
         "Música"
       ]
@@ -7412,7 +7455,7 @@
       "enlace": "https://www.enterticket.es/eventos/j-abdiel-en-murcia-144802",
       "fuente": "salamamba.com",
       "fecha_orden": "2027-03-19",
-      "karma": 78,
+      "karma": 93,
       "categorias": [
         "Música"
       ]
@@ -7452,7 +7495,7 @@
       "enlace": "https://compralaentrada.com/event/angela-hoodoo-murcia-2027",
       "fuente": "compralaentrada.com",
       "fecha_orden": "2027-03-19",
-      "karma": 52,
+      "karma": 67,
       "categorias": [
         "Música"
       ]
@@ -7513,7 +7556,7 @@
       "enlace": "https://salamamba.compralaentrada.com/eventos/23372/28690",
       "fuente": "salamamba.com",
       "fecha_orden": "2027-03-20",
-      "karma": 73,
+      "karma": 88,
       "categorias": [
         "Música"
       ]
@@ -7533,7 +7576,7 @@
       "enlace": "https://compralaentrada.com/event/pinpilinpussies-murcia-2027",
       "fuente": "compralaentrada.com",
       "fecha_orden": "2027-03-20",
-      "karma": 52,
+      "karma": 67,
       "categorias": [
         "Música"
       ]
@@ -7653,7 +7696,7 @@
       "enlace": "https://salamamba.compralaentrada.com/eventos/22911/27071/mda-murcia-2027",
       "fuente": "salamamba.com",
       "fecha_orden": "2027-04-02",
-      "karma": 78,
+      "karma": 100,
       "categorias": [
         "Música"
       ]
@@ -7733,7 +7776,7 @@
       "enlace": "https://www.teatrocircomurcia.es/programacion/categoria/0/filtro/0/li/0/evento/2144",
       "fuente": "teatrocircomurcia.es",
       "fecha_orden": "2027-04-10",
-      "karma": 82,
+      "karma": 97,
       "categorias": [
         "Música"
       ]
@@ -7753,7 +7796,7 @@
       "enlace": "https://www.entradas.com/event/lucho-rk-sordo-de-un-pie-tour-sala-mamba-22056353/?affiliate=TTZ",
       "fuente": "salamamba.com",
       "fecha_orden": "2027-04-10",
-      "karma": 78,
+      "karma": 93,
       "categorias": [
         "Música"
       ]
@@ -7813,7 +7856,7 @@
       "enlace": "https://www.teatroromea.es/Evento.aspx?frmid=1807",
       "fuente": "teatroromea.es",
       "fecha_orden": "2027-04-15",
-      "karma": 81,
+      "karma": 100,
       "categorias": [
         "Música"
       ]
@@ -7900,6 +7943,26 @@
       ]
     },
     {
+      "titulo": "Marwan",
+      "subtitulo": "Concierto",
+      "descripcion": null,
+      "fecha_inicio": "2027-04-17",
+      "fecha_fin": "2027-04-17",
+      "fecha_texto": "2027-04-17",
+      "horario": "22:00",
+      "lugar": "Sala Mamba, Murcia",
+      "localidad": "Murcia",
+      "precio": "Anticipada: 30€",
+      "enlace_entradas": "https://www.enterticket.es/eventos/marwan-en-murcia-gira-adrenalina-2027-544799",
+      "enlace": "https://www.enterticket.es/eventos/marwan-en-murcia-gira-adrenalina-2027-544799",
+      "fuente": "salamamba.com",
+      "fecha_orden": "2027-04-17",
+      "karma": 93,
+      "categorias": [
+        "Música"
+      ]
+    },
+    {
       "titulo": "Walls",
       "subtitulo": "Concierto",
       "descripcion": null,
@@ -7915,26 +7978,6 @@
       "fuente": "murciocio.es",
       "fecha_orden": "2027-04-17",
       "karma": 90,
-      "categorias": [
-        "Música"
-      ]
-    },
-    {
-      "titulo": "Marwan",
-      "subtitulo": "Concierto",
-      "descripcion": null,
-      "fecha_inicio": "2027-04-17",
-      "fecha_fin": "2027-04-17",
-      "fecha_texto": "2027-04-17",
-      "horario": "22:00",
-      "lugar": "Sala Mamba, Murcia",
-      "localidad": "Murcia",
-      "precio": "Anticipada: 30€",
-      "enlace_entradas": "https://www.enterticket.es/eventos/marwan-en-murcia-gira-adrenalina-2027-544799",
-      "enlace": "https://www.enterticket.es/eventos/marwan-en-murcia-gira-adrenalina-2027-544799",
-      "fuente": "salamamba.com",
-      "fecha_orden": "2027-04-17",
-      "karma": 78,
       "categorias": [
         "Música"
       ]
@@ -7994,7 +8037,7 @@
       "enlace": "https://compralaentrada.com/event/ginebras-murcia-2027",
       "fuente": "salamamba.com",
       "fecha_orden": "2027-04-23",
-      "karma": 78,
+      "karma": 100,
       "categorias": [
         "Música"
       ]
@@ -8054,7 +8097,7 @@
       "enlace": "https://www.teatrocircomurcia.es/programacion/categoria/0/filtro/0/li/0/evento/2129",
       "fuente": "teatrocircomurcia.es",
       "fecha_orden": "2027-04-29",
-      "karma": 84,
+      "karma": 99,
       "categorias": [
         "Festivales",
         "Música"
@@ -8143,6 +8186,26 @@
       ]
     },
     {
+      "titulo": "Rulo y la Contrabanda",
+      "subtitulo": "Concierto",
+      "descripcion": null,
+      "fecha_inicio": "2027-05-08",
+      "fecha_fin": "2027-05-08",
+      "fecha_texto": "2027-05-08",
+      "horario": "22:00",
+      "lugar": "Sala Mamba, Murcia",
+      "localidad": "Murcia",
+      "precio": "Anticipada:",
+      "enlace_entradas": "https://www.enterticket.es/eventos/rulo-y-la-contrabanda-zona-cero-tour-en-murcia-802998",
+      "enlace": "https://www.enterticket.es/eventos/rulo-y-la-contrabanda-zona-cero-tour-en-murcia-802998",
+      "fuente": "salamamba.com",
+      "fecha_orden": "2027-05-08",
+      "karma": 95,
+      "categorias": [
+        "Música"
+      ]
+    },
+    {
       "titulo": "Guxo",
       "subtitulo": null,
       "descripcion": null,
@@ -8158,26 +8221,6 @@
       "fuente": "compralaentrada.com",
       "fecha_orden": "2027-05-08",
       "karma": 69,
-      "categorias": [
-        "Música"
-      ]
-    },
-    {
-      "titulo": "Rulo y la Contrabanda",
-      "subtitulo": "Concierto",
-      "descripcion": null,
-      "fecha_inicio": "2027-05-08",
-      "fecha_fin": "2027-05-08",
-      "fecha_texto": "2027-05-08",
-      "horario": "22:00",
-      "lugar": "Sala Mamba, Murcia",
-      "localidad": "Murcia",
-      "precio": "Anticipada:",
-      "enlace_entradas": "https://www.enterticket.es/eventos/rulo-y-la-contrabanda-zona-cero-tour-en-murcia-802998",
-      "enlace": "https://www.enterticket.es/eventos/rulo-y-la-contrabanda-zona-cero-tour-en-murcia-802998",
-      "fuente": "salamamba.com",
-      "fecha_orden": "2027-05-08",
-      "karma": 65,
       "categorias": [
         "Música"
       ]
@@ -8204,26 +8247,6 @@
       ]
     },
     {
-      "titulo": "Álex Ubago",
-      "subtitulo": "25º ANIVERSARIO ¿QUÉ PIDES TÚ?",
-      "descripcion": null,
-      "fecha_inicio": "2027-05-14",
-      "fecha_fin": "2027-05-14",
-      "fecha_texto": "2027-05-14",
-      "horario": "20:00",
-      "lugar": "Teatro Circo, Murcia",
-      "localidad": "Murcia",
-      "precio": "25/33/35€",
-      "enlace_entradas": "https://www.compralaentrada.com/event/alex-ubago-murcia-2027",
-      "enlace": "https://www.teatrocircomurcia.es/programacion/categoria/0/filtro/0/li/0/evento/2141",
-      "fuente": "teatrocircomurcia.es",
-      "fecha_orden": "2027-05-14",
-      "karma": 82,
-      "categorias": [
-        "Música"
-      ]
-    },
-    {
       "titulo": "Burning",
       "subtitulo": "Concierto",
       "descripcion": null,
@@ -8238,7 +8261,27 @@
       "enlace": "https://salamamba.compralaentrada.com/eventos/22515/26633",
       "fuente": "salamamba.com",
       "fecha_orden": "2027-05-14",
-      "karma": 78,
+      "karma": 100,
+      "categorias": [
+        "Música"
+      ]
+    },
+    {
+      "titulo": "Álex Ubago",
+      "subtitulo": "25º ANIVERSARIO ¿QUÉ PIDES TÚ?",
+      "descripcion": null,
+      "fecha_inicio": "2027-05-14",
+      "fecha_fin": "2027-05-14",
+      "fecha_texto": "2027-05-14",
+      "horario": "20:00",
+      "lugar": "Teatro Circo, Murcia",
+      "localidad": "Murcia",
+      "precio": "25/33/35€",
+      "enlace_entradas": "https://www.compralaentrada.com/event/alex-ubago-murcia-2027",
+      "enlace": "https://www.teatrocircomurcia.es/programacion/categoria/0/filtro/0/li/0/evento/2141",
+      "fuente": "teatrocircomurcia.es",
+      "fecha_orden": "2027-05-14",
+      "karma": 97,
       "categorias": [
         "Música"
       ]
@@ -8319,7 +8362,7 @@
       "enlace": "https://nilmoliner.com/",
       "fuente": "salamamba.com",
       "fecha_orden": "2027-05-15",
-      "karma": 78,
+      "karma": 100,
       "categorias": [
         "Música"
       ]
@@ -8359,7 +8402,7 @@
       "enlace": "https://www.teatroromea.es/Evento.aspx?frmid=1808",
       "fuente": "teatroromea.es",
       "fecha_orden": "2027-05-18",
-      "karma": 81,
+      "karma": 100,
       "categorias": [
         "Música"
       ]
@@ -8439,7 +8482,7 @@
       "enlace": "https://salamamba.compralaentrada.com/eventos/23289/28183/the-cat-empire-murcia-2027",
       "fuente": "salamamba.com",
       "fecha_orden": "2027-05-26",
-      "karma": 78,
+      "karma": 100,
       "categorias": [
         "Música"
       ]
@@ -8519,7 +8562,7 @@
       "enlace": "https://compralaentrada.com/event/siempre-asi-murcia-2027",
       "fuente": "compralaentrada.com",
       "fecha_orden": "2027-06-04",
-      "karma": 62,
+      "karma": 77,
       "categorias": [
         "Música"
       ]
@@ -8545,6 +8588,26 @@
       ]
     },
     {
+      "titulo": "M-Clan",
+      "subtitulo": "Concierto",
+      "descripcion": null,
+      "fecha_inicio": "2027-06-05",
+      "fecha_fin": "2027-06-05",
+      "fecha_texto": "2027-06-05",
+      "horario": "22:00",
+      "lugar": "Cuartel de Artillería, Murcia",
+      "localidad": "Murcia",
+      "precio": "Desde 38 €",
+      "enlace_entradas": "https://compralaentrada.com/event/m-clan-murcia-2027",
+      "enlace": "https://compralaentrada.com/event/m-clan-murcia-2027",
+      "fuente": "compralaentrada.com",
+      "fecha_orden": "2027-06-05",
+      "karma": 77,
+      "categorias": [
+        "Música"
+      ]
+    },
+    {
       "titulo": "Los Secretos",
       "subtitulo": "Espectáculo",
       "descripcion": null,
@@ -8565,26 +8628,6 @@
       ]
     },
     {
-      "titulo": "M-Clan",
-      "subtitulo": "Concierto",
-      "descripcion": null,
-      "fecha_inicio": "2027-06-05",
-      "fecha_fin": "2027-06-05",
-      "fecha_texto": "2027-06-05",
-      "horario": "22:00",
-      "lugar": "Cuartel de Artillería, Murcia",
-      "localidad": "Murcia",
-      "precio": "Desde 38 €",
-      "enlace_entradas": "https://compralaentrada.com/event/m-clan-murcia-2027",
-      "enlace": "https://compralaentrada.com/event/m-clan-murcia-2027",
-      "fuente": "compralaentrada.com",
-      "fecha_orden": "2027-06-05",
-      "karma": 62,
-      "categorias": [
-        "Música"
-      ]
-    },
-    {
       "titulo": "Awakate",
       "subtitulo": "Concierto",
       "descripcion": null,
@@ -8599,7 +8642,7 @@
       "enlace": "https://compralaentrada.com/event/awakate-murcia-2027",
       "fuente": "compralaentrada.com",
       "fecha_orden": "2027-06-11",
-      "karma": 57,
+      "karma": 72,
       "categorias": [
         "Música"
       ]
@@ -8639,7 +8682,27 @@
       "enlace": "https://compralaentrada.com/event/wilco-murcia-2027",
       "fuente": "compralaentrada.com",
       "fecha_orden": "2027-06-15",
-      "karma": 66,
+      "karma": 81,
+      "categorias": [
+        "Música"
+      ]
+    },
+    {
+      "titulo": "El Barrio",
+      "subtitulo": "Concierto",
+      "descripcion": null,
+      "fecha_inicio": "2027-06-19",
+      "fecha_fin": "2027-06-19",
+      "fecha_texto": "2027-06-19",
+      "horario": "22:00",
+      "lugar": "Espacio Norte, Murcia",
+      "localidad": "Murcia",
+      "precio": "Desde 5 €",
+      "enlace_entradas": "https://compralaentrada.com/event/el-barrio-murcia-2027",
+      "enlace": "https://compralaentrada.com/event/el-barrio-murcia-2027",
+      "fuente": "compralaentrada.com",
+      "fecha_orden": "2027-06-19",
+      "karma": 91,
       "categorias": [
         "Música"
       ]
@@ -8665,26 +8728,6 @@
       ]
     },
     {
-      "titulo": "El Barrio",
-      "subtitulo": "Concierto",
-      "descripcion": null,
-      "fecha_inicio": "2027-06-19",
-      "fecha_fin": "2027-06-19",
-      "fecha_texto": "2027-06-19",
-      "horario": "22:00",
-      "lugar": "Espacio Norte, Murcia",
-      "localidad": "Murcia",
-      "precio": "Desde 5 €",
-      "enlace_entradas": "https://compralaentrada.com/event/el-barrio-murcia-2027",
-      "enlace": "https://compralaentrada.com/event/el-barrio-murcia-2027",
-      "fuente": "compralaentrada.com",
-      "fecha_orden": "2027-06-19",
-      "karma": 76,
-      "categorias": [
-        "Música"
-      ]
-    },
-    {
       "titulo": "Sean Frutos",
       "subtitulo": "Concierto",
       "descripcion": null,
@@ -8699,7 +8742,7 @@
       "enlace": "https://compralaentrada.com/event/sean-frutos-murcia-2027",
       "fuente": "compralaentrada.com",
       "fecha_orden": "2027-06-19",
-      "karma": 62,
+      "karma": 77,
       "categorias": [
         "Música"
       ]
@@ -8759,7 +8802,7 @@
       "enlace": "https://compralaentrada.com/event/don-omar-murcia-2027",
       "fuente": "compralaentrada.com",
       "fecha_orden": "2027-07-11",
-      "karma": 76,
+      "karma": 91,
       "categorias": [
         "Música"
       ]
@@ -8779,7 +8822,7 @@
       "enlace": "https://compralaentrada.com/event/interpol-murcia-2027",
       "fuente": "compralaentrada.com",
       "fecha_orden": "2027-07-11",
-      "karma": 66,
+      "karma": 81,
       "categorias": [
         "Música"
       ]
@@ -8840,7 +8883,7 @@
       "enlace": "https://www.ticketmaster.es/event/camilo-entradas/2036660260",
       "fuente": "ticketmaster.es",
       "fecha_orden": "2027-07-15",
-      "karma": 98,
+      "karma": 100,
       "categorias": [
         "Música"
       ]
@@ -8860,7 +8903,7 @@
       "enlace": "https://compralaentrada.com/event/editors-murcia-2027",
       "fuente": "compralaentrada.com",
       "fecha_orden": "2027-07-22",
-      "karma": 66,
+      "karma": 81,
       "categorias": [
         "Música"
       ]
@@ -8900,7 +8943,7 @@
       "enlace": "https://salamamba.com/#programacion",
       "fuente": "salamamba.com",
       "fecha_orden": "2027-09-20",
-      "karma": 78,
+      "karma": 93,
       "categorias": [
         "Música"
       ]
