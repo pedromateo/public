@@ -1,5 +1,112 @@
 [
   {
+    "date": "2026-12-16",
+    "sentimiento_general": "Cautela",
+    "summary_snippet": "• El sentimiento general del mercado bascula de forma acusada hacia la cautela y la aversión al riesgo, tras semanas de deterioro técnico en Wall Street que comienzan a contagiar a los parqués europeos.\n• Se confirma un ...",
+    "top_stocks": [
+      "Banco Santander (6)",
+      "Inditex (4)",
+      "IAG (3)",
+      "Telefónica (3)"
+    ],
+    "detail_url": "reports/html/report-2026-12-16.html",
+    "pdf_url": "reports/pdf/informe-2026-12-16.pdf",
+    "audio_url": "reports/audio/podcast-2026-12-16.mp3",
+    "videos_count": 10,
+    "fuentes_consultadas": [
+      {
+        "id": "MJ56-hL-6_E",
+        "title": "#Consultorio | V. Galán apuesta por este otro valor del motor ante las caídas de Stellantis",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-16",
+        "url": "https://www.youtube.com/watch?v=MJ56-hL-6_E",
+        "char_count": 22900,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "eFIb4JK19F4",
+        "title": "Consultorio | Soportes en Europa y caídas para comprar ahora: el análisis de G. Ortega",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-16",
+        "url": "https://www.youtube.com/watch?v=eFIb4JK19F4",
+        "char_count": 22639,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "3PErPKgwBLU",
+        "title": "Nvidia y banca en zona peligrosa: ¿corrección o caída mayor? Con R. Moro",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-16",
+        "url": "https://www.youtube.com/watch?v=3PErPKgwBLU",
+        "char_count": 18248,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "NfFRh1Hist0",
+        "title": "#Consultorio | Bitcoin, \"extremadamente débil\", ¿soportes clave? Lo explica D. Galán",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-15",
+        "url": "https://www.youtube.com/watch?v=NfFRh1Hist0",
+        "char_count": 21011,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "VRqvHtiESzg",
+        "title": "#Consultorio | ¿Se acaba la mala racha de Acerinox? Esto dice Pinto de XTB",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-15",
+        "url": "https://www.youtube.com/watch?v=VRqvHtiESzg",
+        "char_count": 29405,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "EPjqsHr0b8Y",
+        "title": "Qué anticipan los gráficos del 2027 en los mercados, con G. Ortega",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-15",
+        "url": "https://www.youtube.com/watch?v=EPjqsHr0b8Y",
+        "char_count": 52147,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "Oj5SYXSFvPc",
+        "title": "Consultorio | Fondos para la recta final del año, con M. Barrero",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-15",
+        "url": "https://www.youtube.com/watch?v=Oj5SYXSFvPc",
+        "char_count": 19080,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "v7QVy9u5ntQ",
+        "title": "#Consultorio | Iturralde advierte de una caída en la banca con posible contagio a otros sectores",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-14",
+        "url": "https://www.youtube.com/watch?v=v7QVy9u5ntQ",
+        "char_count": 23108,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "pJJqQ8Ciadw",
+        "title": "Consultorio | IAG tras tocar máximos históricos, ¿es hora de vender? Con E. Bolinches",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-14",
+        "url": "https://www.youtube.com/watch?v=pJJqQ8Ciadw",
+        "char_count": 25006,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "QfjHMWwpxRo",
+        "title": "Cuatro ideas de inversión para proteger tu patrimonio a fin de año, con J. M. Luna",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-14",
+        "url": "https://www.youtube.com/watch?v=QfjHMWwpxRo",
+        "char_count": 23153,
+        "status": "Transcrito completo"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "sentimiento_general": "Cautela",
     "summary_snippet": "• El tono dominante en los parqués se inclina hacia la cautela y la toma de beneficios defensiva tras cuatro meses de corrección y divergencias acusadas entre Wall Street y Europa.\n• Existe una clara desincronización geo...",
