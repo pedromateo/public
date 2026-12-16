@@ -225,7 +225,11 @@
    "José Corbacho y David Fernández": "Comedia",
    "Aquí": "Teatro",
    "Benjamin Clementine": "Música",
-   "Carlos Ares": "Música"
+   "Carlos Ares": "Música",
+   "Maximiliano Calvo": "Música",
+   "Amaia Miranda": "Música",
+   "Ke Lepo + Alai": "Música",
+   "Carlapérezvas": "Música"
   },
   "excluir": [
    "Clinic de Navidad",
@@ -278,7 +282,8 @@
    "sala glorieta uno": "Ayuntamiento de Murcia",
    "pasarela miguel caballero y puente nuevo": "Pasarela Miguel Caballero",
    "antiguo - thader - sala 13": "Neocine Thader - Sala 13",
-   "teatro romea - salon de los espejos": "Teatro Romea"
+   "teatro romea - salon de los espejos": "Teatro Romea",
+   "plaza circular.": "Plaza Circular"
   }
  },
  "karma": {
