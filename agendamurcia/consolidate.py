@@ -89,6 +89,10 @@ def same_event(a, b):
     if same_day and a.get("horario") and a["horario"] == b.get("horario"):
         return True
     ta, tb = tokens(a["titulo"]), tokens(b["titulo"])
+    if a["fecha_inicio"] == b["fecha_inicio"] and a.get("horario") and _hours_compatible(a, b):
+        da, db = tokens(a.get("descripcion")), tokens(b.get("descripcion"))
+        if (len(ta) >= 3 and len(ta & db) / len(ta) >= 0.6) or (len(tb) >= 3 and len(tb & da) / len(tb) >= 0.6):
+            return True
     if set(ACRONYMS["osrm"]) <= (ta & tb):
         return True
     tributo_a = "tributo" in ta or "tribute" in ta or "homenaje" in norm(a.get("subtitulo"))

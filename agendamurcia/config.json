@@ -255,7 +255,8 @@
    "La Sabiduría de los Pájaros": "Teatro",
    "Fanum": "Danza",
    "Viva!": "Teatro",
-   "Nuestras Bodas": "Teatro"
+   "Nuestras Bodas": "Teatro",
+   "Las Brujas de Salem": "Teatro"
   },
   "excluir": [
    "Clinic de Navidad",
@@ -310,7 +311,9 @@
    "pasarela miguel caballero y puente nuevo": "Pasarela Miguel Caballero",
    "antiguo - thader - sala 13": "Neocine Thader - Sala 13",
    "teatro romea - salon de los espejos": "Teatro Romea",
-   "plaza circular.": "Plaza Circular"
+   "plaza circular.": "Plaza Circular",
+   "plaza de la torrecilla": "Plaza de la Torrecilla",
+   "salón de plenos del ayuntamiento de murcia": "Salón de Plenos. Ayuntamiento de Murcia"
   }
  },
  "karma": {

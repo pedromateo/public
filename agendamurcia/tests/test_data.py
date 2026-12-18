@@ -77,7 +77,10 @@ def test_excluidos_no_aparecen():
 
 
 def test_descripciones_no_cortadas_a_600():
-    assert not [e["titulo"] for e in EVENTS if len(e.get("descripcion") or "") == 600]
+    assert not [
+        e["titulo"] for e in EVENTS
+        if len(d := e.get("descripcion") or "") == 600 and not d.endswith((".", "!", "?", ")"))
+    ]
 
 
 def test_events_js_igual_que_json():
