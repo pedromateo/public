@@ -256,7 +256,8 @@
    "Fanum": "Danza",
    "Viva!": "Teatro",
    "Nuestras Bodas": "Teatro",
-   "Las Brujas de Salem": "Teatro"
+   "Las Brujas de Salem": "Teatro",
+   "USUS FRUCTUS ABUSUS_La Blanche et la Noire. Gloria Oyarzabal": "Exposiciones"
   },
   "excluir": [
    "Clinic de Navidad",
@@ -273,7 +274,9 @@
    "c/ victorio 36": "Sala Revólver",
    "c/ santa quiteria 22": "La Yesería",
    "c/ puerta nueva 33": "Sala REM",
-   "calle puerta nueva 33": "Sala REM"
+   "calle puerta nueva 33": "Sala REM",
+   "- san martín de porres 3": "Bar La Puerta Falsa",
+   "san martín de porres 3": "Bar La Puerta Falsa"
   },
   "alias": {
    "sala garaje beat club": "Garaje Beat Club",
@@ -293,6 +296,7 @@
    "auditorio municipal miguel ángel clares": "Auditorio de Algezares",
    "sala rem": "Sala REM",
    "auditorio municipal de la alberca": "Auditorio Municipal La Alberca",
+   "auditorio de la alberca": "Auditorio Municipal La Alberca",
    "plaza de toros de la condomina": "Plaza de Toros",
    "cárcel vieja": "La Cárcel Vieja - Centro de Cultura Contemporánea",
    "plaza belluga": "Plaza del Cardenal Belluga",
@@ -312,6 +316,7 @@
    "antiguo - thader - sala 13": "Neocine Thader - Sala 13",
    "teatro romea - salon de los espejos": "Teatro Romea",
    "plaza circular.": "Plaza Circular",
+   "plaza de la circular": "Plaza Circular",
    "plaza de la torrecilla": "Plaza de la Torrecilla",
    "salón de plenos del ayuntamiento de murcia": "Salón de Plenos. Ayuntamiento de Murcia"
   }
