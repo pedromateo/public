@@ -80,7 +80,14 @@ def same_event(a, b):
             return True
         # Los teatros municipales (Circo/Romea) publican en su web espectáculos de calle ("A Pie de Calle")
         cross_theater = a.get("fuente") in THEATER_CROSS_SOURCES or b.get("fuente") in THEATER_CROSS_SOURCES
-        return bool(cross_theater and related_titles(a["titulo"], b["titulo"]) and _hours_compatible(a, b))
+        if cross_theater and related_titles(a["titulo"], b["titulo"]) and _hours_compatible(a, b):
+            return True
+        # Mismo día, misma hora exacta y título idéntico aunque una fuente dé otro recinto (p. ej. cambio de sala)
+        same_day = a["fecha_inicio"] == b["fecha_inicio"] == a["fecha_fin"] == b["fecha_fin"]
+        return bool(
+            same_day and a.get("horario") and b.get("horario")
+            and a["horario"] == b["horario"] and norm(a["titulo"]) == norm(b["titulo"])
+        )
     if related_titles(a["titulo"], b["titulo"]):
         return True
     if SequenceMatcher(None, norm(a["titulo"]), norm(b["titulo"])).ratio() >= 0.85:
