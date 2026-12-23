@@ -1,5 +1,103 @@
 [
   {
+    "date": "2026-12-23",
+    "sentimiento_general": "Cautela",
+    "summary_snippet": "• El sentimiento predominante entre los analistas oscila entre un optimismo técnico de corto plazo impulsado por el posible rally de fin de año y una profunda cautela estructural de cara al inicio de 2027.\n• Se aprecia u...",
+    "top_stocks": [
+      "Nvidia (5)",
+      "Alphabet (4)",
+      "Telefónica (3)",
+      "Enagás (3)"
+    ],
+    "detail_url": "reports/html/report-2026-12-23.html",
+    "pdf_url": "reports/pdf/informe-2026-12-23.pdf",
+    "audio_url": "reports/audio/podcast-2026-12-23.mp3",
+    "videos_count": 9,
+    "fuentes_consultadas": [
+      {
+        "id": "S9UWaCSTHXI",
+        "title": "Consultorio | Valores Nasdaq a vigilar ya para comprar, con V. Galán",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-23",
+        "url": "https://www.youtube.com/watch?v=S9UWaCSTHXI",
+        "char_count": 24347,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "ov7KCmK0Zdk",
+        "title": "Consultorio | R. Moro: \"Los bancos los dejaría atrás\"",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-23",
+        "url": "https://www.youtube.com/watch?v=ov7KCmK0Zdk",
+        "char_count": 14667,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "6cGObZZsza4",
+        "title": "Si Empezara a Invertir en Bolsa en 2027, Esto es lo que NO Haría (y lo que SÍ)",
+        "channel": "Visionarios Bolsa",
+        "date_formatted": "2026-12-23",
+        "url": "https://www.youtube.com/watch?v=6cGObZZsza4",
+        "char_count": 13882,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "NhLeg0Bb1i0",
+        "title": "Cuidado con la banca en 2027, ¿error histórico de Christine Lagarde?",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-22",
+        "url": "https://www.youtube.com/watch?v=NhLeg0Bb1i0",
+        "char_count": 29752,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "OnlSlv1iiMY",
+        "title": "#Consultorio | Dónde invertir en ciberseguridad: esto dice D. Galán",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-22",
+        "url": "https://www.youtube.com/watch?v=OnlSlv1iiMY",
+        "char_count": 17743,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "ljjhSRFdErQ",
+        "title": "Dinamita en Bolsa para 2027 con A. Iturralde y Miguel Méndez",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-22",
+        "url": "https://www.youtube.com/watch?v=ljjhSRFdErQ",
+        "char_count": 51022,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "_vQ6ageSlv0",
+        "title": "#Consultorio | Iturralde avisa: el rally de fin de año es una trampa y anticipa una crisis bancaria",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-21",
+        "url": "https://www.youtube.com/watch?v=_vQ6ageSlv0",
+        "char_count": 24323,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "J67I4vRZmlI",
+        "title": "Consultorio: ¿Cómo operar con Enagás tras el desplome de hoy?",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-21",
+        "url": "https://www.youtube.com/watch?v=J67I4vRZmlI",
+        "char_count": 26032,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "Cl3CrIDB_gM",
+        "title": "Fondos para arrancar tu cartera de 2027, con J. M. Luna",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-21",
+        "url": "https://www.youtube.com/watch?v=Cl3CrIDB_gM",
+        "char_count": 24273,
+        "status": "Transcrito completo"
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "sentimiento_general": "Cautela",
     "summary_snippet": "• Los consultorios de bolsa reflejan un tono general de extrema cautela, dominado por la proximidad de los vencimientos de derivados de fin de año (cuádruple hora bruja) y la ausencia del esperado rally navideño. \n• La c...",
