@@ -17,6 +17,10 @@ VENUES = [  # (clave, patrón sobre el lugar normalizado)
 ]
 STOP = set("de del la el los las y en con a al un una por para the of".split())
 ACRONYMS = {"osrm": ("orquesta", "sinfonica", "region", "murcia")}
+NUM_WORDS = {
+    "uno": "1", "dos": "2", "tres": "3", "cuatro": "4", "cinco": "5",
+    "seis": "6", "siete": "7", "ocho": "8", "nueve": "9", "diez": "10",
+}
 
 
 def norm(s):
@@ -36,7 +40,9 @@ def tokens(title):
     for t in re.findall(r"[a-z0-9]+", norm(title)):
         if t in ACRONYMS:
             out.update(ACRONYMS[t])
-        elif t not in STOP and len(t) > 1:
+        elif t in NUM_WORDS:
+            out.add(NUM_WORDS[t])
+        elif t not in STOP and (t.isdigit() or len(t) > 1):
             out.add(t)
     return out
 
