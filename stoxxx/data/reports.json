@@ -1,5 +1,67 @@
 [
   {
+    "date": "2026-12-25",
+    "sentimiento_general": "Cautela",
+    "summary_snippet": "• Los mercados se mueven en un escenario de indefinición y transición técnica, con los principales índices probando resistencias clave tras evitar correcciones mayores.\n• Existe un claro contraste de relato mediático: mi...",
+    "top_stocks": [
+      "Banco Santander (4)",
+      "Nvidia (4)",
+      "Telefónica (3)",
+      "CaixaBank (3)"
+    ],
+    "detail_url": "reports/html/report-2026-12-25.html",
+    "pdf_url": "reports/pdf/informe-2026-12-25.pdf",
+    "audio_url": "reports/audio/podcast-2026-12-25.mp3",
+    "videos_count": 5,
+    "fuentes_consultadas": [
+      {
+        "id": "otgtfpp8Xw4",
+        "title": "La caída de la banca frente al ruido tecnológico, con A. Iturralde | Lo Mejor del Consultorio",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-25",
+        "url": "https://www.youtube.com/watch?v=otgtfpp8Xw4",
+        "char_count": 6228,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "Fpg8yfNMcyI",
+        "title": "El valor que J. Alfayate regala a los inversores por Navidad",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-24",
+        "url": "https://www.youtube.com/watch?v=Fpg8yfNMcyI",
+        "char_count": 22046,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "S9UWaCSTHXI",
+        "title": "Consultorio | Valores Nasdaq a vigilar ya para comprar, con V. Galán",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-23",
+        "url": "https://www.youtube.com/watch?v=S9UWaCSTHXI",
+        "char_count": 24347,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "ov7KCmK0Zdk",
+        "title": "Consultorio | R. Moro: \"Los bancos los dejaría atrás\"",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-23",
+        "url": "https://www.youtube.com/watch?v=ov7KCmK0Zdk",
+        "char_count": 14667,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "6cGObZZsza4",
+        "title": "Si Empezara a Invertir en Bolsa en 2027, Esto es lo que NO Haría (y lo que SÍ)",
+        "channel": "Visionarios Bolsa",
+        "date_formatted": "2026-12-23",
+        "url": "https://www.youtube.com/watch?v=6cGObZZsza4",
+        "char_count": 13882,
+        "status": "Transcrito completo"
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "sentimiento_general": "Cautela",
     "summary_snippet": "• El sentimiento predominante entre los analistas oscila entre un optimismo técnico de corto plazo impulsado por el posible rally de fin de año y una profunda cautela estructural de cara al inicio de 2027.\n• Se aprecia u...",
