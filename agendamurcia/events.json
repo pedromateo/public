@@ -1506,10 +1506,10 @@
       "enlace": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53712-DETALLE_EVENTO",
       "fuente": "filmotecamurcia.carm.es",
       "fecha_orden": "2026-12-30",
+      "karma": 41,
       "categorias": [
         "Cine"
-      ],
-      "karma": 41
+      ]
     },
     {
       "titulo": "Peña el Tablacho",
@@ -4778,26 +4778,6 @@
       ]
     },
     {
-      "titulo": "The Yummy Fur",
-      "subtitulo": "Microsonidos 27",
-      "descripcion": null,
-      "fecha_inicio": "2027-02-11",
-      "fecha_fin": "2027-02-11",
-      "fecha_texto": "2027-02-11",
-      "horario": "21:30",
-      "lugar": "La Yesería, Murcia",
-      "localidad": "Murcia",
-      "precio": "Desde 15 €",
-      "enlace_entradas": "https://compralaentrada.com/event/the-yummy-fur-murcia-2027",
-      "enlace": "https://compralaentrada.com/event/the-yummy-fur-murcia-2027",
-      "fuente": "compralaentrada.com",
-      "fecha_orden": "2027-02-11",
-      "karma": 72,
-      "categorias": [
-        "Música"
-      ]
-    },
-    {
       "titulo": "ILL Pekeño & Ergo Pro",
       "subtitulo": "Concierto",
       "descripcion": null,
@@ -4813,6 +4793,26 @@
       "fuente": "murciocio.es",
       "fecha_orden": "2027-02-11",
       "karma": 66,
+      "categorias": [
+        "Música"
+      ]
+    },
+    {
+      "titulo": "The Yummy Fur",
+      "subtitulo": "Microsonidos 27",
+      "descripcion": null,
+      "fecha_inicio": "2027-02-11",
+      "fecha_fin": "2027-02-11",
+      "fecha_texto": "2027-02-11",
+      "horario": "21:30",
+      "lugar": "La Yesería, Murcia",
+      "localidad": "Murcia",
+      "precio": "Desde 15 €",
+      "enlace_entradas": "https://compralaentrada.com/event/the-yummy-fur-murcia-2027",
+      "enlace": "https://compralaentrada.com/event/the-yummy-fur-murcia-2027",
+      "fuente": "compralaentrada.com",
+      "fecha_orden": "2027-02-11",
+      "karma": 57,
       "categorias": [
         "Música"
       ]
@@ -4873,6 +4873,26 @@
       "fuente": "auditoriomurcia.org",
       "fecha_orden": "2027-02-12",
       "karma": 91,
+      "categorias": [
+        "Música"
+      ]
+    },
+    {
+      "titulo": "Metrika",
+      "subtitulo": null,
+      "descripcion": null,
+      "fecha_inicio": "2027-02-12",
+      "fecha_fin": "2027-02-12",
+      "fecha_texto": "2027-02-12",
+      "horario": "22:00",
+      "lugar": "Sala Mamba, Murcia",
+      "localidad": "Murcia",
+      "precio": "Anticipada:",
+      "enlace_entradas": "https://www.ticketmaster.es/event/125643007?brand=base_mb_es",
+      "enlace": "https://www.ticketmaster.es/event/125643007?brand=base_mb_es",
+      "fuente": "salamamba.com",
+      "fecha_orden": "2027-02-12",
+      "karma": 80,
       "categorias": [
         "Música"
       ]
@@ -4955,26 +4975,6 @@
       "fuente": "compralaentrada.com",
       "fecha_orden": "2027-02-12",
       "karma": 67,
-      "categorias": [
-        "Música"
-      ]
-    },
-    {
-      "titulo": "Metrika",
-      "subtitulo": null,
-      "descripcion": null,
-      "fecha_inicio": "2027-02-12",
-      "fecha_fin": "2027-02-12",
-      "fecha_texto": "2027-02-12",
-      "horario": "22:00",
-      "lugar": "Sala Mamba, Murcia",
-      "localidad": "Murcia",
-      "precio": "Anticipada:",
-      "enlace_entradas": "https://www.ticketmaster.es/event/125643007?brand=base_mb_es",
-      "enlace": "https://www.ticketmaster.es/event/125643007?brand=base_mb_es",
-      "fuente": "salamamba.com",
-      "fecha_orden": "2027-02-12",
-      "karma": 65,
       "categorias": [
         "Música"
       ]
@@ -5947,6 +5947,26 @@
       ]
     },
     {
+      "titulo": "Niños",
+      "subtitulo": "Microsonidos 27",
+      "descripcion": null,
+      "fecha_inicio": "2027-02-26",
+      "fecha_fin": "2027-02-26",
+      "fecha_texto": "2027-02-26",
+      "horario": "21:30",
+      "lugar": "La Yesería, Murcia",
+      "localidad": "Murcia",
+      "precio": "Desde 16 €",
+      "enlace_entradas": "https://compralaentrada.com/event/ninos-murcia-2027",
+      "enlace": "https://compralaentrada.com/event/ninos-murcia-2027",
+      "fuente": "compralaentrada.com",
+      "fecha_orden": "2027-02-26",
+      "karma": 87,
+      "categorias": [
+        "Música"
+      ]
+    },
+    {
       "titulo": "Puño Dragón",
       "subtitulo": null,
       "descripcion": null,
@@ -5984,26 +6004,6 @@
       "karma": 73,
       "categorias": [
         "Teatro"
-      ]
-    },
-    {
-      "titulo": "Niños",
-      "subtitulo": "Microsonidos 27",
-      "descripcion": null,
-      "fecha_inicio": "2027-02-26",
-      "fecha_fin": "2027-02-26",
-      "fecha_texto": "2027-02-26",
-      "horario": "21:30",
-      "lugar": "La Yesería, Murcia",
-      "localidad": "Murcia",
-      "precio": "Desde 16 €",
-      "enlace_entradas": "https://compralaentrada.com/event/ninos-murcia-2027",
-      "enlace": "https://compralaentrada.com/event/ninos-murcia-2027",
-      "fuente": "compralaentrada.com",
-      "fecha_orden": "2027-02-26",
-      "karma": 72,
-      "categorias": [
-        "Música"
       ]
     },
     {
@@ -7159,6 +7159,26 @@
       ]
     },
     {
+      "titulo": "Anabel Lee",
+      "subtitulo": "Microsonidos 27",
+      "descripcion": null,
+      "fecha_inicio": "2027-03-13",
+      "fecha_fin": "2027-03-13",
+      "fecha_texto": "2027-03-13",
+      "horario": "21:30",
+      "lugar": "La Yesería, Murcia",
+      "localidad": "Murcia",
+      "precio": "Desde 16 €",
+      "enlace_entradas": "https://compralaentrada.com/event/anabel-lee-murcia-2027",
+      "enlace": "https://compralaentrada.com/event/anabel-lee-murcia-2027",
+      "fuente": "compralaentrada.com",
+      "fecha_orden": "2027-03-13",
+      "karma": 87,
+      "categorias": [
+        "Música"
+      ]
+    },
+    {
       "titulo": "XIII Certamen de Chirigotas \"Ciudad de Murcia\"",
       "subtitulo": null,
       "descripcion": null,
@@ -7197,26 +7217,6 @@
       "categorias": [
         "Música",
         "Teatro"
-      ]
-    },
-    {
-      "titulo": "Anabel Lee",
-      "subtitulo": "Microsonidos 27",
-      "descripcion": null,
-      "fecha_inicio": "2027-03-13",
-      "fecha_fin": "2027-03-13",
-      "fecha_texto": "2027-03-13",
-      "horario": "21:30",
-      "lugar": "La Yesería, Murcia",
-      "localidad": "Murcia",
-      "precio": "Desde 16 €",
-      "enlace_entradas": "https://compralaentrada.com/event/anabel-lee-murcia-2027",
-      "enlace": "https://compralaentrada.com/event/anabel-lee-murcia-2027",
-      "fuente": "compralaentrada.com",
-      "fecha_orden": "2027-03-13",
-      "karma": 72,
-      "categorias": [
-        "Música"
       ]
     },
     {
@@ -8327,6 +8327,26 @@
       ]
     },
     {
+      "titulo": "C Marí",
+      "subtitulo": null,
+      "descripcion": null,
+      "fecha_inicio": "2027-04-16",
+      "fecha_fin": "2027-04-16",
+      "fecha_texto": "2027-04-16",
+      "horario": "22:00",
+      "lugar": "Sala Mamba, Murcia",
+      "localidad": "Murcia",
+      "precio": "Anticipada:",
+      "enlace_entradas": "https://www.ticketmaster.es/event/1502775533?brand=base_mb_es",
+      "enlace": "https://www.ticketmaster.es/event/1502775533?brand=base_mb_es",
+      "fuente": "salamamba.com",
+      "fecha_orden": "2027-04-16",
+      "karma": 80,
+      "categorias": [
+        "Música"
+      ]
+    },
+    {
       "titulo": "María Gil",
       "subtitulo": null,
       "descripcion": null,
@@ -8342,26 +8362,6 @@
       "fuente": "compralaentrada.com",
       "fecha_orden": "2027-04-16",
       "karma": 69,
-      "categorias": [
-        "Música"
-      ]
-    },
-    {
-      "titulo": "C Marí",
-      "subtitulo": null,
-      "descripcion": null,
-      "fecha_inicio": "2027-04-16",
-      "fecha_fin": "2027-04-16",
-      "fecha_texto": "2027-04-16",
-      "horario": "22:00",
-      "lugar": "Sala Mamba, Murcia",
-      "localidad": "Murcia",
-      "precio": "Anticipada:",
-      "enlace_entradas": "https://www.ticketmaster.es/event/1502775533?brand=base_mb_es",
-      "enlace": "https://www.ticketmaster.es/event/1502775533?brand=base_mb_es",
-      "fuente": "salamamba.com",
-      "fecha_orden": "2027-04-16",
-      "karma": 65,
       "categorias": [
         "Música"
       ]
