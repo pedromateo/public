@@ -262,7 +262,10 @@
    "Palmeras Negras": "Música",
    "Ramper": "Música",
    "Marc Anthony": "Música",
-   "Días Felices": "Teatro"
+   "Días Felices": "Teatro",
+   "Rumbo a Faraout": "Teatro",
+   "Señora, Córrase": ["Teatro", "Comedia"],
+   "Juicio": "Teatro"
   },
   "excluir": [
    "Clinic de Navidad",
@@ -308,6 +311,7 @@
    "plaza belluga": "Plaza del Cardenal Belluga",
    "plaza de belluga": "Plaza del Cardenal Belluga",
    "sala caballerizas": "Los Molinos del Río. Sala Caballerizas",
+   "los molinos del río-sala caballerizas": "Los Molinos del Río. Sala Caballerizas",
    "plaza de la constitucion monteagudo": "Plaza de la Constitución Monteagudo",
    "16": "Recinto de la FICA",
    "19": "Federación de Peñas Huertanas",
