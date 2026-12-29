@@ -265,7 +265,8 @@
    "Días Felices": "Teatro",
    "Rumbo a Faraout": "Teatro",
    "Señora, Córrase": ["Teatro", "Comedia"],
-   "Juicio": "Teatro"
+   "Juicio": "Teatro",
+   "Chiara": "Música"
   },
   "excluir": [
    "Clinic de Navidad",
@@ -330,7 +331,8 @@
    "plaza de la torrecilla": "Plaza de la Torrecilla",
    "salón de plenos del ayuntamiento de murcia": "Salón de Plenos. Ayuntamiento de Murcia",
    "- san martín de porres 3": "Bar La Puerta Falsa",
-   "auditorio parque fofo": "Auditorio Fofó"
+   "auditorio parque fofo": "Auditorio Fofó",
+   "teatro bernal, el palmar": "Teatro Bernal"
   }
  },
  "karma": {
