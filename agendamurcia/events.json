@@ -1,6 +1,6 @@
 {
   "generado": "2026-12-30",
-  "total": 530,
+  "total": 531,
   "web": {
     "titulo_negrita": "agenda",
     "titulo_resto": ".murcia",
@@ -1300,10 +1300,10 @@
       "enlace": "https://www.murciocio.es/content/sabado-2-de-enero-de-2027#camila-bar-la-boca-del-lobo-murcia-22-00",
       "fuente": "murciocio.es",
       "fecha_orden": "2027-01-02",
+      "karma": 41,
       "categorias": [
         "Música"
-      ],
-      "karma": 41
+      ]
     },
     {
       "titulo": "Concierto Extraordinario de Año Nuevo",
@@ -1649,10 +1649,10 @@
       "enlace": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53758-DETALLE_EVENTO",
       "fuente": "filmotecamurcia.carm.es",
       "fecha_orden": "2027-01-04",
+      "karma": 41,
       "categorias": [
         "Cine"
-      ],
-      "karma": 41
+      ]
     },
     {
       "titulo": "SEPTIEMBRE - Buzón de sugerencias",
@@ -1669,10 +1669,10 @@
       "enlace": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53759-DETALLE_EVENTO",
       "fuente": "filmotecamurcia.carm.es",
       "fecha_orden": "2027-01-04",
+      "karma": 41,
       "categorias": [
         "Cine"
-      ],
-      "karma": 41
+      ]
     },
     {
       "titulo": "Degustación 'El Gran Roscón del Árbol'",
@@ -1772,10 +1772,10 @@
       "enlace": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53760-DETALLE_EVENTO",
       "fuente": "filmotecamurcia.carm.es",
       "fecha_orden": "2027-01-05",
+      "karma": 41,
       "categorias": [
         "Cine"
-      ],
-      "karma": 41
+      ]
     },
     {
       "titulo": "Talleres infantiles (inscripciones hasta el 6 de enero)",
@@ -3064,10 +3064,10 @@
       "enlace": "https://www.murciocio.es/content/viernes-22-de-enero-de-2027#martin-sala-rem-murcia-22-00",
       "fuente": "murciocio.es",
       "fecha_orden": "2027-01-22",
+      "karma": 61,
       "categorias": [
         "Música"
-      ],
-      "karma": 61
+      ]
     },
     {
       "titulo": "Monólogo Rubén Serrano en Neocine Murcia 2027",
@@ -3626,10 +3626,10 @@
       "enlace": "https://www.murciocio.es/content/viernes-29-de-enero-de-2027#shoda-monkas-sala-rem-murcia-22-00",
       "fuente": "murciocio.es",
       "fecha_orden": "2027-01-29",
+      "karma": 61,
       "categorias": [
         "Música"
-      ],
-      "karma": 61
+      ]
     },
     {
       "titulo": "Monólogos All Star en Neocine Murcia | 5 Cómicos 1 Noche",
@@ -4411,10 +4411,10 @@
       "enlace": "https://www.murciocio.es/content/jueves-11-de-febrero-0#mafalda-cardenal-sala-rem-murcia-21-00",
       "fuente": "murciocio.es",
       "fecha_orden": "2027-02-11",
+      "karma": 61,
       "categorias": [
         "Música"
-      ],
-      "karma": 61
+      ]
     },
     {
       "titulo": "Invisible",
@@ -4457,6 +4457,26 @@
       ]
     },
     {
+      "titulo": "Metrika",
+      "subtitulo": "Concierto",
+      "descripcion": null,
+      "fecha_inicio": "2027-02-12",
+      "fecha_fin": "2027-02-12",
+      "fecha_texto": "2027-02-12",
+      "horario": "22:00",
+      "lugar": "Sala Mamba, Murcia",
+      "localidad": "Murcia",
+      "precio": "Anticipada:",
+      "enlace_entradas": "https://www.ticketmaster.es/event/125643007?brand=base_mb_es",
+      "enlace": "https://www.ticketmaster.es/event/125643007?brand=base_mb_es",
+      "fuente": "salamamba.com",
+      "fecha_orden": "2027-02-12",
+      "karma": 95,
+      "categorias": [
+        "Música"
+      ]
+    },
+    {
       "titulo": "Orfeón Ciudad de Murcia",
       "subtitulo": "Espectáculo",
       "descripcion": null,
@@ -4472,26 +4492,6 @@
       "fuente": "auditoriomurcia.org",
       "fecha_orden": "2027-02-12",
       "karma": 91,
-      "categorias": [
-        "Música"
-      ]
-    },
-    {
-      "titulo": "Metrika",
-      "subtitulo": "Concierto",
-      "descripcion": null,
-      "fecha_inicio": "2027-02-12",
-      "fecha_fin": "2027-02-12",
-      "fecha_texto": "2027-02-12",
-      "horario": "22:00",
-      "lugar": "Sala Mamba, Murcia",
-      "localidad": "Murcia",
-      "precio": "Anticipada:",
-      "enlace_entradas": "https://www.ticketmaster.es/event/125643007?brand=base_mb_es",
-      "enlace": "https://www.ticketmaster.es/event/125643007?brand=base_mb_es",
-      "fuente": "salamamba.com",
-      "fecha_orden": "2027-02-12",
-      "karma": 80,
       "categorias": [
         "Música"
       ]
@@ -4874,7 +4874,7 @@
       "enlace": "https://www.auditoriomurcia.org/agenda/amor-a-primera-aria-53540",
       "fuente": "auditoriomurcia.org",
       "fecha_orden": "2027-02-14",
-      "karma": 91,
+      "karma": 76,
       "categorias": [
         "Música",
         "Infantil"
@@ -4895,7 +4895,7 @@
       "enlace": "https://compralaentrada.com/event/popin-popan-murcia-2027",
       "fuente": "compralaentrada.com",
       "fecha_orden": "2027-02-14",
-      "karma": 73,
+      "karma": 58,
       "categorias": [
         "Infantil",
         "Música"
@@ -5586,6 +5586,26 @@
       ]
     },
     {
+      "titulo": "Niños",
+      "subtitulo": "Microsonidos 27",
+      "descripcion": null,
+      "fecha_inicio": "2027-02-26",
+      "fecha_fin": "2027-02-26",
+      "fecha_texto": "2027-02-26",
+      "horario": "21:30",
+      "lugar": "La Yesería, Murcia",
+      "localidad": "Murcia",
+      "precio": "Desde 16 €",
+      "enlace_entradas": "https://compralaentrada.com/event/ninos-murcia-2027",
+      "enlace": "https://compralaentrada.com/event/ninos-murcia-2027",
+      "fuente": "compralaentrada.com",
+      "fecha_orden": "2027-02-26",
+      "karma": 87,
+      "categorias": [
+        "Música"
+      ]
+    },
+    {
       "titulo": "Hilos en el Aire.concha Méndez y Su Mundo",
       "subtitulo": "Teatro familiar: Sinespacio",
       "descripcion": null,
@@ -5603,26 +5623,6 @@
       "karma": 73,
       "categorias": [
         "Teatro"
-      ]
-    },
-    {
-      "titulo": "Niños",
-      "subtitulo": "Microsonidos 27",
-      "descripcion": null,
-      "fecha_inicio": "2027-02-26",
-      "fecha_fin": "2027-02-26",
-      "fecha_texto": "2027-02-26",
-      "horario": "21:30",
-      "lugar": "La Yesería, Murcia",
-      "localidad": "Murcia",
-      "precio": "Desde 16 €",
-      "enlace_entradas": "https://compralaentrada.com/event/ninos-murcia-2027",
-      "enlace": "https://compralaentrada.com/event/ninos-murcia-2027",
-      "fuente": "compralaentrada.com",
-      "fecha_orden": "2027-02-26",
-      "karma": 72,
-      "categorias": [
-        "Música"
       ]
     },
     {
@@ -6268,10 +6268,10 @@
       "enlace": "https://www.murciocio.es/content/viernes-5-de-marzo-0#bribriblibli-los-platero-triscando-la-hierba-sala-garaje-beat-club-murcia-22-30",
       "fuente": "murciocio.es",
       "fecha_orden": "2027-03-05",
+      "karma": 61,
       "categorias": [
         "Música"
-      ],
-      "karma": 61
+      ]
     },
     {
       "titulo": "La Caja",
@@ -6590,10 +6590,10 @@
       "enlace": "https://www.murciocio.es/content/jueves-11-de-marzo-0#tinho-vaamonde-sala-garaje-beat-club-murcia-20-00",
       "fuente": "murciocio.es",
       "fecha_orden": "2027-03-11",
+      "karma": 61,
       "categorias": [
         "Música"
-      ],
-      "karma": 61
+      ]
     },
     {
       "titulo": "Lackecia Benjamin Quartet",
@@ -6752,10 +6752,10 @@
       "enlace": "https://www.murciocio.es/content/viernes-12-de-marzo-0#sho-hai-sala-garaje-beat-club-murcia-23-00",
       "fuente": "murciocio.es",
       "fecha_orden": "2027-03-12",
+      "karma": 66,
       "categorias": [
         "Música"
-      ],
-      "karma": 66
+      ]
     },
     {
       "titulo": "Show de Comedia Mariano y Punto y la Nena en Neocine Murcia",
@@ -6854,6 +6854,26 @@
       "fuente": "salamamba.com",
       "fecha_orden": "2027-03-13",
       "karma": 100,
+      "categorias": [
+        "Música"
+      ]
+    },
+    {
+      "titulo": "Anabel Lee",
+      "subtitulo": "Microsonidos 27",
+      "descripcion": null,
+      "fecha_inicio": "2027-03-13",
+      "fecha_fin": "2027-03-13",
+      "fecha_texto": "2027-03-13",
+      "horario": "21:30",
+      "lugar": "La Yesería, Murcia",
+      "localidad": "Murcia",
+      "precio": "Desde 16 €",
+      "enlace_entradas": "https://compralaentrada.com/event/anabel-lee-murcia-2027",
+      "enlace": "https://compralaentrada.com/event/anabel-lee-murcia-2027",
+      "fuente": "compralaentrada.com",
+      "fecha_orden": "2027-03-13",
+      "karma": 87,
       "categorias": [
         "Música"
       ]
@@ -6960,26 +6980,6 @@
       ]
     },
     {
-      "titulo": "Anabel Lee",
-      "subtitulo": "Microsonidos 27",
-      "descripcion": null,
-      "fecha_inicio": "2027-03-13",
-      "fecha_fin": "2027-03-13",
-      "fecha_texto": "2027-03-13",
-      "horario": "21:30",
-      "lugar": "La Yesería, Murcia",
-      "localidad": "Murcia",
-      "precio": "Desde 16 €",
-      "enlace_entradas": "https://compralaentrada.com/event/anabel-lee-murcia-2027",
-      "enlace": "https://compralaentrada.com/event/anabel-lee-murcia-2027",
-      "fuente": "compralaentrada.com",
-      "fecha_orden": "2027-03-13",
-      "karma": 72,
-      "categorias": [
-        "Música"
-      ]
-    },
-    {
       "titulo": "Carlapérezvas",
       "subtitulo": "Microsonidos 27",
       "descripcion": null,
@@ -7034,10 +7034,10 @@
       "enlace": "https://www.murciocio.es/content/sabado-13-de-marzo-0#roots-sala-garaje-beat-club-murcia-20-30",
       "fuente": "murciocio.es",
       "fecha_orden": "2027-03-13",
+      "karma": 61,
       "categorias": [
         "Música"
-      ],
-      "karma": 61
+      ]
     },
     {
       "titulo": "Siempre Héroes",
@@ -7158,27 +7158,6 @@
       "categorias": [
         "Música"
       ]
-    },
-    {
-      "titulo": "\"El Tendal\"",
-      "subtitulo": "Teatro infantil: Dospatasunbanco",
-      "descripcion": null,
-      "fecha_inicio": "2027-03-14",
-      "fecha_fin": "2027-03-14",
-      "fecha_texto": "2027-03-14",
-      "horario": "12:00",
-      "lugar": "Auditorio de Guadalupe, Murcia",
-      "localidad": "Murcia",
-      "precio": "5€",
-      "enlace_entradas": null,
-      "enlace": "https://www.murciocio.es/content/domingo-14-de-marzo-0#el-tendal-auditorio-de-guadalupe-murcia-12-00",
-      "fuente": "murciocio.es",
-      "fecha_orden": "2027-03-14",
-      "categorias": [
-        "Teatro",
-        "Infantil"
-      ],
-      "karma": 50
     },
     {
       "titulo": "Álex Conde: Paco de Lucía Songbook Septet",
@@ -7437,10 +7416,10 @@
       "enlace": "https://www.murciocio.es/content/viernes-19-de-marzo-0#paula-koops-sala-rem-murcia-22-00",
       "fuente": "murciocio.es",
       "fecha_orden": "2027-03-19",
+      "karma": 61,
       "categorias": [
         "Música"
-      ],
-      "karma": 61
+      ]
     },
     {
       "titulo": "Jaime Caravaca en Neocine Murcia - Especial Bingo Comedy Party",
@@ -7538,10 +7517,10 @@
       "enlace": "https://compralaentrada.com/event/malas-pulgas-u2band-murcia-2027",
       "fuente": "compralaentrada.com",
       "fecha_orden": "2027-03-20",
+      "karma": 69,
       "categorias": [
         "Música"
-      ],
-      "karma": 69
+      ]
     },
     {
       "titulo": "Pinpilinpussies",
@@ -7578,10 +7557,10 @@
       "enlace": "https://www.murciocio.es/content/sabado-20-de-marzo-0#hadadanza-reino-de-hades-xeria-sala-garaje-beat-club-murcia-20-30",
       "fuente": "murciocio.es",
       "fecha_orden": "2027-03-20",
+      "karma": 61,
       "categorias": [
         "Música"
-      ],
-      "karma": 61
+      ]
     },
     {
       "titulo": "Coro del Hospital Reina Sofía",
@@ -7598,10 +7577,10 @@
       "enlace": "https://www.murciocio.es/content/sabado-20-de-marzo-0#coro-del-hospital-reina-sofia-auditorio-de-cabezo-de-torres-murcia-20-00",
       "fuente": "murciocio.es",
       "fecha_orden": "2027-03-20",
+      "karma": 50,
       "categorias": [
         "Música"
-      ],
-      "karma": 50
+      ]
     },
     {
       "titulo": "Matinal de Swing",
@@ -7739,10 +7718,10 @@
       "enlace": "https://murciaturistica.es/es/evento/bando-de-la-huerta-M424171/",
       "fuente": "murciaturistica.es",
       "fecha_orden": "2027-03-30",
+      "karma": 37,
       "categorias": [
         "Fiestas"
-      ],
-      "karma": 37
+      ]
     },
     {
       "titulo": "Sugarpie Covers",
@@ -8040,10 +8019,10 @@
       "enlace": "https://www.murciocio.es/content/sabado-10-de-abril-0#coral-ditirambo-teatro-bernal-el-palmar-20-00",
       "fuente": "murciocio.es",
       "fecha_orden": "2027-04-10",
+      "karma": 54,
       "categorias": [
         "Música"
-      ],
-      "karma": 54
+      ]
     },
     {
       "titulo": "Palo Domado",
@@ -8202,10 +8181,10 @@
       "enlace": "https://www.murciocio.es/content/jueves-15-de-abril-0#me-gustas-tu-sala-rem-murcia-21-30",
       "fuente": "murciocio.es",
       "fecha_orden": "2027-04-15",
+      "karma": 66,
       "categorias": [
         "Música"
-      ],
-      "karma": 66
+      ]
     },
     {
       "titulo": "Elíades Ochoa",
@@ -8223,6 +8202,26 @@
       "fuente": "teatrocircomurcia.es",
       "fecha_orden": "2027-04-16",
       "karma": 100,
+      "categorias": [
+        "Música"
+      ]
+    },
+    {
+      "titulo": "C Marí",
+      "subtitulo": "Concierto",
+      "descripcion": null,
+      "fecha_inicio": "2027-04-16",
+      "fecha_fin": "2027-04-16",
+      "fecha_texto": "2027-04-16",
+      "horario": "22:00",
+      "lugar": "Sala Mamba, Murcia",
+      "localidad": "Murcia",
+      "precio": "Anticipada:",
+      "enlace_entradas": "https://www.ticketmaster.es/event/1502775533?brand=base_mb_es",
+      "enlace": "https://www.ticketmaster.es/event/1502775533?brand=base_mb_es",
+      "fuente": "salamamba.com",
+      "fecha_orden": "2027-04-16",
+      "karma": 95,
       "categorias": [
         "Música"
       ]
@@ -8288,26 +8287,6 @@
       ]
     },
     {
-      "titulo": "C Marí",
-      "subtitulo": "Concierto",
-      "descripcion": null,
-      "fecha_inicio": "2027-04-16",
-      "fecha_fin": "2027-04-16",
-      "fecha_texto": "2027-04-16",
-      "horario": "22:00",
-      "lugar": "Sala Mamba, Murcia",
-      "localidad": "Murcia",
-      "precio": "Anticipada:",
-      "enlace_entradas": "https://www.ticketmaster.es/event/1502775533?brand=base_mb_es",
-      "enlace": "https://www.ticketmaster.es/event/1502775533?brand=base_mb_es",
-      "fuente": "salamamba.com",
-      "fecha_orden": "2027-04-16",
-      "karma": 80,
-      "categorias": [
-        "Música"
-      ]
-    },
-    {
       "titulo": "Autopsia de Una Obra Barata",
       "subtitulo": "Teatro: Teatro Voraz",
       "descripcion": null,
@@ -8342,10 +8321,10 @@
       "enlace": "https://www.murciocio.es/content/viernes-16-de-abril-0#de-acero-sala-garaje-beat-club-murcia-22-30",
       "fuente": "murciocio.es",
       "fecha_orden": "2027-04-16",
+      "karma": 61,
       "categorias": [
         "Música"
-      ],
-      "karma": 61
+      ]
     },
     {
       "titulo": "\"Farsas Contemporáneas\"",
@@ -8362,10 +8341,10 @@
       "enlace": "https://www.murciocio.es/content/viernes-16-de-abril-0#farsas-contemporaneas-auditorio-de-beniajan-murcia-20-00",
       "fuente": "murciocio.es",
       "fecha_orden": "2027-04-16",
+      "karma": 50,
       "categorias": [
         "Teatro"
-      ],
-      "karma": 50
+      ]
     },
     {
       "titulo": "\"Origen y Revolución\"",
@@ -8543,10 +8522,10 @@
       "enlace": "https://www.murciocio.es/content/sabado-17-de-abril-0#vega-sala-rem-murcia-22-00",
       "fuente": "murciocio.es",
       "fecha_orden": "2027-04-17",
+      "karma": 66,
       "categorias": [
         "Música"
-      ],
-      "karma": 66
+      ]
     },
     {
       "titulo": "Cuentas Corrientes, Too Much, Bullet",
@@ -8583,10 +8562,10 @@
       "enlace": "https://www.murciocio.es/content/sabado-17-de-abril-0#dona-rosita-la-soltera-auditorio-de-beniajan-murcia-20-00",
       "fuente": "murciocio.es",
       "fecha_orden": "2027-04-17",
+      "karma": 50,
       "categorias": [
         "Teatro"
-      ],
-      "karma": 50
+      ]
     },
     {
       "titulo": "Canta Italia",
@@ -8623,7 +8602,7 @@
       "enlace": "https://compralaentrada.com/event/nozing-murcia-2027",
       "fuente": "compralaentrada.com",
       "fecha_orden": "2027-04-18",
-      "karma": 77,
+      "karma": 62,
       "categorias": [
         "Teatro",
         "Música"
@@ -8644,7 +8623,7 @@
       "enlace": "https://compralaentrada.com/event/los-viajes-de-la-pequena-genia-murcia-2027",
       "fuente": "compralaentrada.com",
       "fecha_orden": "2027-04-18",
-      "karma": 73,
+      "karma": 58,
       "categorias": [
         "Infantil",
         "Música"
@@ -8805,10 +8784,10 @@
       "enlace": "https://www.murciocio.es/content/sabado-24-de-abril-0#radiobleach-foo-fakers-black-hole-jam-the-roster-project-sala-garaje-beat-club-murcia-20-30",
       "fuente": "murciocio.es",
       "fecha_orden": "2027-04-24",
+      "karma": 61,
       "categorias": [
         "Música"
-      ],
-      "karma": 61
+      ]
     },
     {
       "titulo": "Cris Lora",
@@ -8825,10 +8804,10 @@
       "enlace": "https://www.murciocio.es/content/sabado-24-de-abril-0#cris-lora-sala-rem-murcia-22-00",
       "fuente": "murciocio.es",
       "fecha_orden": "2027-04-24",
+      "karma": 61,
       "categorias": [
         "Música"
-      ],
-      "karma": 61
+      ]
     },
     {
       "titulo": "Donde Crecen los Tarays",
@@ -8947,10 +8926,10 @@
       "enlace": "https://www.murciocio.es/content/viernes-30-de-abril-0#kinky-boy-sala-rem-murcia-22-00",
       "fuente": "murciocio.es",
       "fecha_orden": "2027-04-30",
+      "karma": 66,
       "categorias": [
         "Música"
-      ],
-      "karma": 66
+      ]
     },
     {
       "titulo": "Ausencia",
@@ -9089,10 +9068,10 @@
       "enlace": "https://www.murciocio.es/content/sabado-1-de-mayo-0#vita-imana-morphium-against-the-waves-sala-garaje-beat-club-murcia-21-30",
       "fuente": "murciocio.es",
       "fecha_orden": "2027-05-01",
+      "karma": 66,
       "categorias": [
         "Música"
-      ],
-      "karma": 66
+      ]
     },
     {
       "titulo": "Sentir",
@@ -9297,6 +9276,26 @@
       ]
     },
     {
+      "titulo": "Andy Timmons Band",
+      "subtitulo": "Concierto",
+      "descripcion": null,
+      "fecha_inicio": "2027-05-12",
+      "fecha_fin": "2027-05-12",
+      "fecha_texto": "2027-05-12",
+      "horario": "20:30",
+      "lugar": "Garaje Beat Club, Murcia",
+      "localidad": "Murcia",
+      "precio": "35€ (ant); 40€ (taq)",
+      "enlace_entradas": null,
+      "enlace": "https://www.murciocio.es/content/miercoles-12-de-mayo-0#andy-timmons-band-sala-garaje-beat-club-murcia-20-30",
+      "fuente": "murciocio.es",
+      "fecha_orden": "2027-05-12",
+      "categorias": [
+        "Música"
+      ],
+      "karma": 70
+    },
+    {
       "titulo": "LA NOCHE DE LOS MUSEOS EN MURCIA",
       "subtitulo": "NOCHES ENCENDIDAS",
       "descripcion": "¿Y si una sola noche pudiera llevarte de un siglo a otro y de una obra de arte a otra? Murcia te invita a viajar por su pasado y su presente en una celebración donde la cultura desborda los museos y sale al encuentro de sus visitantes. De las esculturas de Salzillo a las pinturas de Ramón Gaya, pasando por el legado andalusí de Santa Clara o las historias que guarda el Museo de la Ciudad, cada espacio te descubre una Murcia diferente. Visitas guiadas, exposiciones, conciertos, talleres y espectáculos llenan de vida sus rincones durante el mes de mayo. Una noche para dejarse llevar por la curiosidad y descubrir que Murcia tiene mucho arte, también cuando se apaga el día.",
@@ -9412,10 +9411,10 @@
       "enlace": "https://www.murciocio.es/content/viernes-14-de-mayo-0#colectivo-panamera-sala-garaje-beat-club-murcia-21-00",
       "fuente": "murciocio.es",
       "fecha_orden": "2027-05-14",
+      "karma": 66,
       "categorias": [
         "Música"
-      ],
-      "karma": 66
+      ]
     },
     {
       "titulo": "Aquí",
@@ -9679,6 +9678,26 @@
       ]
     },
     {
+      "titulo": "Loncha Velasco",
+      "subtitulo": "Concierto",
+      "descripcion": null,
+      "fecha_inicio": "2027-05-22",
+      "fecha_fin": "2027-05-22",
+      "fecha_texto": "2027-05-22",
+      "horario": "20:30",
+      "lugar": "Garaje Beat Club, Murcia",
+      "localidad": "Murcia",
+      "precio": "Desde 15 €",
+      "enlace_entradas": "https://compralaentrada.com/event/loncha-velasco-murcia-2027",
+      "enlace": "https://compralaentrada.com/event/loncha-velasco-murcia-2027",
+      "fuente": "compralaentrada.com",
+      "fecha_orden": "2027-05-22",
+      "karma": 84,
+      "categorias": [
+        "Música"
+      ]
+    },
+    {
       "titulo": "Pignoise",
       "subtitulo": "Concierto",
       "descripcion": null,
@@ -9719,26 +9738,6 @@
       ]
     },
     {
-      "titulo": "Loncha Velasco",
-      "subtitulo": null,
-      "descripcion": null,
-      "fecha_inicio": "2027-05-22",
-      "fecha_fin": "2027-05-22",
-      "fecha_texto": "2027-05-22",
-      "horario": "20:30",
-      "lugar": "Garaje Beat Club, Murcia",
-      "localidad": "Murcia",
-      "precio": "Desde 15 €",
-      "enlace_entradas": "https://compralaentrada.com/event/loncha-velasco-murcia-2027",
-      "enlace": "https://compralaentrada.com/event/loncha-velasco-murcia-2027",
-      "fuente": "compralaentrada.com",
-      "fecha_orden": "2027-05-22",
-      "karma": 69,
-      "categorias": [
-        "Música"
-      ]
-    },
-    {
       "titulo": "Cientocero",
       "subtitulo": "Concierto: (homenaje a Supersubmarina)",
       "descripcion": null,
@@ -9753,10 +9752,10 @@
       "enlace": "https://www.murciocio.es/content/sabado-22-de-mayo-0#cientocero-sala-rem-murcia-22-00",
       "fuente": "murciocio.es",
       "fecha_orden": "2027-05-22",
+      "karma": 61,
       "categorias": [
         "Música"
-      ],
-      "karma": 61
+      ]
     },
     {
       "titulo": "The Cat Empire y Little Quirks",
@@ -10157,6 +10156,26 @@
       "categorias": [
         "Música"
       ]
+    },
+    {
+      "titulo": "Endernity; Rage Against The Madriz",
+      "subtitulo": "Concierto: (homenajes a Metallica, Pantera; Rage Against the Machine)",
+      "descripcion": null,
+      "fecha_inicio": "2027-06-12",
+      "fecha_fin": "2027-06-12",
+      "fecha_texto": "2027-06-12",
+      "horario": "21:30",
+      "lugar": "Garaje Beat Club, Murcia",
+      "localidad": "Murcia",
+      "precio": "15€ (ant); 20€ (taq)",
+      "enlace_entradas": null,
+      "enlace": "https://www.murciocio.es/content/sabado-12-de-junio-0#endernity-rage-against-the-madriz-sala-garaje-beat-club-murcia-21-30",
+      "fuente": "murciocio.es",
+      "fecha_orden": "2027-06-12",
+      "categorias": [
+        "Música"
+      ],
+      "karma": 61
     },
     {
       "titulo": "Wilco",
