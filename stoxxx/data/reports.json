@@ -1,5 +1,76 @@
 [
   {
+    "date": "2026-12-30",
+    "sentimiento_general": "Cautela",
+    "summary_snippet": "• El sentimiento general de los analistas en este cierre de año es de extrema cautela, priorizando la liquidez y la gestión activa frente al optimismo ciego.\n• Se advierte que el mercado se encuentra en un entorno técnic...",
+    "top_stocks": [
+      "Nvidia (4)",
+      "Repsol (3)",
+      "Grifols (3)",
+      "Ferrari (3)"
+    ],
+    "detail_url": "reports/html/report-2026-12-30.html",
+    "pdf_url": "reports/pdf/informe-2026-12-30.pdf",
+    "audio_url": "reports/audio/podcast-2026-12-30.mp3",
+    "videos_count": 6,
+    "fuentes_consultadas": [
+      {
+        "id": "WDI7IPOKZ8Q",
+        "title": "#Consultorio | ¿Hora de entrar en farmacéuticas? Las europeas a vigilar, según M. Ribes",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-30",
+        "url": "https://www.youtube.com/watch?v=WDI7IPOKZ8Q",
+        "char_count": 20702,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "ZzIQWG8rhKo",
+        "title": "#Consultorio | Grifols, ¿ha comenzado la recuperación? ¿Qué estrategia seguir?",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-30",
+        "url": "https://www.youtube.com/watch?v=ZzIQWG8rhKo",
+        "char_count": 24698,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "wFFCOCUi2EA",
+        "title": "#Consultorio | Los nombres en los que fijarse en ciberseguridad, según D. Galán",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-29",
+        "url": "https://www.youtube.com/watch?v=wFFCOCUi2EA",
+        "char_count": 22252,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "z656gF8be7w",
+        "title": "#Consultorio | Dos valores españoles que Javier Cabrera ve con buenos ojos para 2027",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-29",
+        "url": "https://www.youtube.com/watch?v=z656gF8be7w",
+        "char_count": 26335,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "9LVKkLIo6R0",
+        "title": "#Consultorio | Iturralde insiste en una crisis bancaria, pero recomienda este valor de otro sector",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-28",
+        "url": "https://www.youtube.com/watch?v=9LVKkLIo6R0",
+        "char_count": 21530,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "g_BI_5Qm-GA",
+        "title": "#Consultorio | De \"comprar y mantener\" a gestionar: Así ve E. Bolinches el mercado en 2027",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-28",
+        "url": "https://www.youtube.com/watch?v=g_BI_5Qm-GA",
+        "char_count": 26518,
+        "status": "Transcrito completo"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "sentimiento_general": "Cautela",
     "summary_snippet": "• Los mercados se mueven en un escenario de indefinición y transición técnica, con los principales índices probando resistencias clave tras evitar correcciones mayores.\n• Existe un claro contraste de relato mediático: mi...",
