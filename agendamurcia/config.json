@@ -266,7 +266,11 @@
    "Rumbo a Faraout": "Teatro",
    "Señora, Córrase": ["Teatro", "Comedia"],
    "Juicio": "Teatro",
-   "Chiara": "Música"
+   "Chiara": "Música",
+   "The Cañas con los Papas en sala Revólver": "Música",
+   "El Niño Delta en Sala Revólver": "Música",
+   "Distintos Kalopsia": "Danza",
+   "Chiara Oliver": "Música"
   },
   "excluir": [
    "Clinic de Navidad",
@@ -326,6 +330,7 @@
    "pasarela miguel caballero y puente nuevo": "Pasarela Miguel Caballero",
    "antiguo - thader - sala 13": "Neocine Thader - Sala 13",
    "teatro romea - salon de los espejos": "Teatro Romea",
+   "teatro romea - sala escenario": "Teatro Romea",
    "plaza circular.": "Plaza Circular",
    "plaza de la circular": "Plaza Circular",
    "plaza de la torrecilla": "Plaza de la Torrecilla",

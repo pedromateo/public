@@ -76,6 +76,23 @@ def _hours_compatible(a, b):
     return ha == hb or ha in hb or hb in ha
 
 
+def _is_tribute(e):
+    text = f"{norm(e.get('titulo'))} {norm(e.get('subtitulo'))}"
+    return bool(re.search(r"\b(tributos?|tributes?|homenajes?)\b", text))
+
+
+def _hours_close(a, b, max_min=30):
+    if _hours_compatible(a, b):
+        return True
+    ma = re.match(r"^(\d{1,2}):(\d{2})$", (a.get("horario") or "").strip())
+    mb = re.match(r"^(\d{1,2}):(\d{2})$", (b.get("horario") or "").strip())
+    if not (ma and mb):
+        return False
+    ta = int(ma.group(1)) * 60 + int(ma.group(2))
+    tb = int(mb.group(1)) * 60 + int(mb.group(2))
+    return abs(ta - tb) <= max_min
+
+
 def same_event(a, b):
     """Mismo evento: fechas que coinciden y mismo recinto (o cruce de teatros municipales en calle)."""
     if not overlap(a, b):
@@ -102,14 +119,15 @@ def same_event(a, b):
     if same_day and a.get("horario") and a["horario"] == b.get("horario"):
         return True
     ta, tb = tokens(a["titulo"]), tokens(b["titulo"])
-    if a["fecha_inicio"] == b["fecha_inicio"] and a.get("horario") and _hours_compatible(a, b):
+    if a["fecha_inicio"] == b["fecha_inicio"] and a.get("horario") and _hours_close(a, b):
         da, db = tokens(a.get("descripcion")), tokens(b.get("descripcion"))
-        if (len(ta) >= 3 and len(ta & db) / len(ta) >= 0.6) or (len(tb) >= 3 and len(tb & da) / len(tb) >= 0.6):
+        if (len(ta) >= 2 and len(ta & db) / len(ta) >= 0.6 and (len(ta) >= 3 or ta <= db)) or (
+            len(tb) >= 2 and len(tb & da) / len(tb) >= 0.6 and (len(tb) >= 3 or tb <= da)
+        ):
             return True
     if set(ACRONYMS["osrm"]) <= (ta & tb):
         return True
-    tributo_a = "tributo" in ta or "tribute" in ta or "homenaje" in norm(a.get("subtitulo"))
-    tributo_b = "tributo" in tb or "tribute" in tb or "homenaje" in norm(b.get("subtitulo"))
+    tributo_a, tributo_b = _is_tribute(a), _is_tribute(b)
     if same_day and ((tributo_a and tributo_b) or ((ta & tb) and ("tributo" in ta or "tributo" in tb))):
         return True
     # Eventos genéricos en "Murcia" con mismo emplazamiento en la descripción (p. ej. Paseo Alfonso X)
