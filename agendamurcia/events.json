@@ -2131,7 +2131,7 @@
       "enlace": "https://www.auditoriomurcia.org/agenda/the-book-of-mormon-el-musical-53196",
       "fuente": "auditoriomurcia.org",
       "fecha_orden": "2027-01-14",
-      "karma": 100,
+      "karma": 94,
       "categorias": [
         "Teatro",
         "Música"
@@ -3175,7 +3175,7 @@
       "enlace": "https://www.auditoriomurcia.org/agenda/orquesta-sinfonica-de-la-region-de-murcia-vi-53476",
       "fuente": "auditoriomurcia.org",
       "fecha_orden": "2027-01-28",
-      "karma": 88,
+      "karma": 73,
       "categorias": [
         "Música"
       ]
@@ -4020,7 +4020,7 @@
       "enlace": "https://www.auditoriomurcia.org/agenda/yuja-wang-53381",
       "fuente": "auditoriomurcia.org",
       "fecha_orden": "2027-02-09",
-      "karma": 100,
+      "karma": 90,
       "categorias": [
         "Música"
       ]
@@ -4166,6 +4166,26 @@
       ]
     },
     {
+      "titulo": "Metrika",
+      "subtitulo": "Concierto",
+      "descripcion": null,
+      "fecha_inicio": "2027-02-12",
+      "fecha_fin": "2027-02-12",
+      "fecha_texto": "2027-02-12",
+      "horario": "22:00",
+      "lugar": "Sala Mamba, Murcia",
+      "localidad": "Murcia",
+      "precio": "Anticipada:",
+      "enlace_entradas": "https://www.ticketmaster.es/event/125643007?brand=base_mb_es",
+      "enlace": "https://www.ticketmaster.es/event/125643007?brand=base_mb_es",
+      "fuente": "salamamba.com",
+      "fecha_orden": "2027-02-12",
+      "karma": 95,
+      "categorias": [
+        "Música"
+      ]
+    },
+    {
       "titulo": "Orfeón Ciudad de Murcia",
       "subtitulo": "Espectáculo",
       "descripcion": null,
@@ -4181,26 +4201,6 @@
       "fuente": "auditoriomurcia.org",
       "fecha_orden": "2027-02-12",
       "karma": 91,
-      "categorias": [
-        "Música"
-      ]
-    },
-    {
-      "titulo": "Metrika",
-      "subtitulo": "Concierto",
-      "descripcion": null,
-      "fecha_inicio": "2027-02-12",
-      "fecha_fin": "2027-02-12",
-      "fecha_texto": "2027-02-12",
-      "horario": "22:00",
-      "lugar": "Sala Mamba, Murcia",
-      "localidad": "Murcia",
-      "precio": "Anticipada:",
-      "enlace_entradas": "https://www.ticketmaster.es/event/125643007?brand=base_mb_es",
-      "enlace": "https://www.ticketmaster.es/event/125643007?brand=base_mb_es",
-      "fuente": "salamamba.com",
-      "fecha_orden": "2027-02-12",
-      "karma": 80,
       "categorias": [
         "Música"
       ]
@@ -5295,6 +5295,26 @@
       ]
     },
     {
+      "titulo": "Niños",
+      "subtitulo": "Microsonidos 27",
+      "descripcion": null,
+      "fecha_inicio": "2027-02-26",
+      "fecha_fin": "2027-02-26",
+      "fecha_texto": "2027-02-26",
+      "horario": "21:30",
+      "lugar": "La Yesería, Murcia",
+      "localidad": "Murcia",
+      "precio": "Desde 16 €",
+      "enlace_entradas": "https://compralaentrada.com/event/ninos-murcia-2027",
+      "enlace": "https://compralaentrada.com/event/ninos-murcia-2027",
+      "fuente": "compralaentrada.com",
+      "fecha_orden": "2027-02-26",
+      "karma": 87,
+      "categorias": [
+        "Música"
+      ]
+    },
+    {
       "titulo": "Hilos en el Aire.concha Méndez y Su Mundo",
       "subtitulo": "Teatro familiar: Sinespacio",
       "descripcion": null,
@@ -5332,26 +5352,6 @@
       "karma": 73,
       "categorias": [
         "Danza"
-      ]
-    },
-    {
-      "titulo": "Niños",
-      "subtitulo": "Microsonidos 27",
-      "descripcion": null,
-      "fecha_inicio": "2027-02-26",
-      "fecha_fin": "2027-02-26",
-      "fecha_texto": "2027-02-26",
-      "horario": "21:30",
-      "lugar": "La Yesería, Murcia",
-      "localidad": "Murcia",
-      "precio": "Desde 16 €",
-      "enlace_entradas": "https://compralaentrada.com/event/ninos-murcia-2027",
-      "enlace": "https://compralaentrada.com/event/ninos-murcia-2027",
-      "fuente": "compralaentrada.com",
-      "fecha_orden": "2027-02-26",
-      "karma": 72,
-      "categorias": [
-        "Música"
       ]
     },
     {
@@ -6548,6 +6548,26 @@
       ]
     },
     {
+      "titulo": "Anabel Lee",
+      "subtitulo": "Microsonidos 27",
+      "descripcion": null,
+      "fecha_inicio": "2027-03-13",
+      "fecha_fin": "2027-03-13",
+      "fecha_texto": "2027-03-13",
+      "horario": "21:30",
+      "lugar": "La Yesería, Murcia",
+      "localidad": "Murcia",
+      "precio": "Desde 16 €",
+      "enlace_entradas": "https://compralaentrada.com/event/anabel-lee-murcia-2027",
+      "enlace": "https://compralaentrada.com/event/anabel-lee-murcia-2027",
+      "fuente": "compralaentrada.com",
+      "fecha_orden": "2027-03-13",
+      "karma": 87,
+      "categorias": [
+        "Música"
+      ]
+    },
+    {
       "titulo": "Cepeda",
       "subtitulo": "Concierto",
       "descripcion": null,
@@ -6646,26 +6666,6 @@
       "karma": 73,
       "categorias": [
         "Teatro"
-      ]
-    },
-    {
-      "titulo": "Anabel Lee",
-      "subtitulo": "Microsonidos 27",
-      "descripcion": null,
-      "fecha_inicio": "2027-03-13",
-      "fecha_fin": "2027-03-13",
-      "fecha_texto": "2027-03-13",
-      "horario": "21:30",
-      "lugar": "La Yesería, Murcia",
-      "localidad": "Murcia",
-      "precio": "Desde 16 €",
-      "enlace_entradas": "https://compralaentrada.com/event/anabel-lee-murcia-2027",
-      "enlace": "https://compralaentrada.com/event/anabel-lee-murcia-2027",
-      "fuente": "compralaentrada.com",
-      "fecha_orden": "2027-03-13",
-      "karma": 72,
-      "categorias": [
-        "Música"
       ]
     },
     {
@@ -7447,10 +7447,10 @@
       "enlace": "https://murciaturistica.es/es/evento/certamen-internacional-de-tunas-costa-calida-M424174/",
       "fuente": "murciaturistica.es",
       "fecha_orden": "2027-04-01",
+      "karma": 37,
       "categorias": [
         "Fiestas"
-      ],
-      "karma": 37
+      ]
     },
     {
       "titulo": "MDA",
@@ -7917,6 +7917,26 @@
       ]
     },
     {
+      "titulo": "C Marí",
+      "subtitulo": "Concierto",
+      "descripcion": null,
+      "fecha_inicio": "2027-04-16",
+      "fecha_fin": "2027-04-16",
+      "fecha_texto": "2027-04-16",
+      "horario": "22:00",
+      "lugar": "Sala Mamba, Murcia",
+      "localidad": "Murcia",
+      "precio": "Anticipada:",
+      "enlace_entradas": "https://www.ticketmaster.es/event/1502775533?brand=base_mb_es",
+      "enlace": "https://www.ticketmaster.es/event/1502775533?brand=base_mb_es",
+      "fuente": "salamamba.com",
+      "fecha_orden": "2027-04-16",
+      "karma": 95,
+      "categorias": [
+        "Música"
+      ]
+    },
+    {
       "titulo": "Las Gratitudes",
       "subtitulo": "Delphine Vigan",
       "descripcion": null,
@@ -7972,26 +7992,6 @@
       "fuente": "compralaentrada.com",
       "fecha_orden": "2027-04-16",
       "karma": 84,
-      "categorias": [
-        "Música"
-      ]
-    },
-    {
-      "titulo": "C Marí",
-      "subtitulo": "Concierto",
-      "descripcion": null,
-      "fecha_inicio": "2027-04-16",
-      "fecha_fin": "2027-04-16",
-      "fecha_texto": "2027-04-16",
-      "horario": "22:00",
-      "lugar": "Sala Mamba, Murcia",
-      "localidad": "Murcia",
-      "precio": "Anticipada:",
-      "enlace_entradas": "https://www.ticketmaster.es/event/1502775533?brand=base_mb_es",
-      "enlace": "https://www.ticketmaster.es/event/1502775533?brand=base_mb_es",
-      "fuente": "salamamba.com",
-      "fecha_orden": "2027-04-16",
-      "karma": 80,
       "categorias": [
         "Música"
       ]
