@@ -1,5 +1,49 @@
 [
   {
+    "date": "2027-01-01",
+    "sentimiento_general": "Cautela",
+    "summary_snippet": "• Predominio de una postura marcadamente defensiva y de preservación de capital entre los analistas.\n• Se percibe un agotamiento palpable en la amplitud del mercado y una divergencia notable entre la resistencia técnica ...",
+    "top_stocks": [
+      "Banco Santander (2)",
+      "Técnicas Reunidas (2)",
+      "Grifols (1)",
+      "Cellnex Telecom (1)"
+    ],
+    "detail_url": "reports/html/report-2027-01-01.html",
+    "pdf_url": "reports/pdf/informe-2027-01-01.pdf",
+    "audio_url": "reports/audio/podcast-2027-01-01.mp3",
+    "videos_count": 3,
+    "fuentes_consultadas": [
+      {
+        "id": "kfa-rkW5Ug0",
+        "title": "Se avecina una crisis bancaria: la advertencia de A. Iturralde | Lo Mejor del Consultorio",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2027-01-01",
+        "url": "https://www.youtube.com/watch?v=kfa-rkW5Ug0",
+        "char_count": 5708,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "WDI7IPOKZ8Q",
+        "title": "#Consultorio | ¿Hora de entrar en farmacéuticas? Las europeas a vigilar, según M. Ribes",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-30",
+        "url": "https://www.youtube.com/watch?v=WDI7IPOKZ8Q",
+        "char_count": 20702,
+        "status": "Transcrito completo"
+      },
+      {
+        "id": "ZzIQWG8rhKo",
+        "title": "#Consultorio | Grifols, ¿ha comenzado la recuperación? ¿Qué estrategia seguir?",
+        "channel": "Capital Radio - Consultorios de Bolsa",
+        "date_formatted": "2026-12-30",
+        "url": "https://www.youtube.com/watch?v=ZzIQWG8rhKo",
+        "char_count": 24698,
+        "status": "Transcrito completo"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "sentimiento_general": "Cautela",
     "summary_snippet": "• El sentimiento general de los analistas en este cierre de año es de extrema cautela, priorizando la liquidez y la gestión activa frente al optimismo ciego.\n• Se advierte que el mercado se encuentra en un entorno técnic...",

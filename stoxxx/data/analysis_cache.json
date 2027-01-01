@@ -1,200 +1,133 @@
 {
-  "fecha_informe": "2026-12-30",
+  "fecha_informe": "2027-01-01",
   "sentimiento_general": "Cautela",
   "resumen_ejecutivo": {
     "lectura_tiempo": "3-5 minutos",
-    "sintesis_sentimiento": "• El sentimiento general de los analistas en este cierre de año es de extrema cautela, priorizando la liquidez y la gestión activa frente al optimismo ciego.\n• Se advierte que el mercado se encuentra en un entorno técnico frágil, donde la amplitud ha mermado y los índices en EE.UU. muestran debilidad tras perder soportes clave.\n• La renta variable europea se mantiene más soportada gracias al sector bancario, aunque los analistas insisten en que no es momento de inmovilismo ('comprar y mantener').",
-    "hacia_donde_apuntan": "• Los flujos de capital se inclinan hacia sectores defensivos, empresas con caja neta y activos líquidos, reduciendo la exposición a valores sobrecomprados.\n• En el radar para 2027 destacan las utilities, ciberseguridad selectiva y la monitorización estricta de la deuda pública y los tipos de interés.\n• Se descarta la operativa de 'comprar y olvidar' ante un ejercicio que exigirá surfear la volatilidad y vigilar de cerca los niveles de stop.",
+    "sintesis_sentimiento": "• Predominio de una postura marcadamente defensiva y de preservación de capital entre los analistas.\n• Se percibe un agotamiento palpable en la amplitud del mercado y una divergencia notable entre la resistencia técnica europea y la fragilidad mostrada por Wall Street.\n• La presión de las rentabilidades de la deuda soberana en EE.UU. por encima del 5% y el deterioro de la banca estadounidense condicionan negativamente las perspectivas de inicio de ejercicio, elevando el riesgo de recesión.",
+    "hacia_donde_apuntan": "• Incremento sustancial de la liquidez en carteras tácticas (hasta un 50% recomendado por firmas como la de M. Ribes).\n• Búsqueda selectiva de valor en compañías con balances saneados, caja neta y activos ocultos frente al exceso de complacencia en activos sobrecomprados.\n• Toma de beneficios y cierre de posiciones en valores que han alcanzado resistencias multianuales, evitando perseguir precios en techos de mercado.",
     "puntos_clave_consenso": [
-      "Consenso absoluto en mantener elevados niveles de liquidez (hasta un 50% en carteras tácticas) ante la incertidumbre macroeconómica y de tipos.",
-      "Vigilancia extrema sobre el sector bancario global, identificando posibles riesgos de morosidad y giros bajistas en EE.UU. que lastren a Europa.",
-      "Necesidad imperativa de operar con un método riguroso, disciplina y stops definidos, evitando dejarse llevar por el 'ruido' o el 'postureo' en redes sociales."
+      "Alerta máxima en el sector bancario: tanto M. Ribes como A. Iturralde advierten de que la banca ha perdido tracción y oculta riesgos estructurales severos.",
+      "Tensión en tipos de interés y deuda: rentabilidades de bonos a 10, 20 y 30 años en EE.UU. sobre el 5% estrangulan el crédito y amenazan con recesión.",
+      "Europa aguanta soportes mejor que Wall Street: índices como el DAX muestran solidez relativa mensual frente a un Nasdaq y S&P debilitados.",
+      "Gestión de riesgo inflexible: disciplina absoluta en el uso de stops y prohibición táctica de promediar a la baja sin confirmación técnica."
     ]
   },
   "sentimiento_macro": {
-    "situacion_global": "• Contexto macroeconómico dominado por la incertidumbre sobre la política monetaria de la Reserva Federal y la evolución de los bonos y la deuda pública.\n• El dólar se mantiene fuerte, tensionando las condiciones financieras globales y afectando a los activos denominados en esta divisa.\n• Persisten las dudas sobre la sostenibilidad del crecimiento económico y el fantasma de una potencial recesión de cara a 2027, lo que limita el apetito por el riesgo en Wall Street.",
+    "situacion_global": "• Tensión en la curva de tipos de EE.UU.: la subida de las TIR en los bonos a largo plazo por encima del 5% refleja un endurecimiento crediticio implacable que no ha sido descontado plenamente por la renta variable.\n• Fortaleza del dólar: la apreciación del billete verde actúa como amortiguador para carteras europeas indexadas a divisas, pero complica las condiciones financieras globales.\n• Riesgo latente de recesión: el debate central para 2027 se polariza entre una corrección severa si se confirma el aterrizaje brusco o una lateralidad prolongada en caso de estabilización monetaria.\n• Divergencia sectorial y amplitud rota: menos del 50% de las acciones globales mantienen sesgo alcista, con un sector tecnológico dividido y la banca dando señales de distribución.",
     "indices": [
       {
         "nombre": "IBEX 35",
         "tendencia": "Consolidación",
-        "soporte_clave": "18.568",
-        "resistencia_clave": "20.087",
-        "consenso_analistas": "• Soportado por la banca y los valores energéticos, jugueteando con la cota de los 19.500-20.000 puntos en un tramo final del año de escaso volumen y maquillaje de fin de ejercicio."
+        "soporte_clave": "11.400",
+        "resistencia_clave": "12.000",
+        "consenso_analistas": "Mantiene el tipo gracias al sesgo bancario y 'utilities', pero se enfrenta al riesgo inminente de un giro a la baja si el sector financiero rompe soportes clave como señalan A. Iturralde y G. Ortega."
       },
       {
         "nombre": "DAX",
         "tendencia": "Alcista",
-        "soporte_clave": "24.698",
-        "resistencia_clave": "27.001",
-        "consenso_analistas": "• El índice alemán muestra mayor fortaleza relativa frente a otros parqués europeos, respetando soportes y consolidando su estructura alcista principal."
+        "soporte_clave": "26.450",
+        "resistencia_clave": "27.200",
+        "consenso_analistas": "Comportamiento relativo excelente al cierre anual. G. Ortega destaca la confirmación con vela blanca mensual sobre soporte crítico, aunque A. Iturralde mantiene posiciones largas solo de forma táctica y estricta."
       },
       {
         "nombre": "S&P 500",
         "tendencia": "Consolidación",
-        "soporte_clave": "Mínimos de noviembre",
-        "resistencia_clave": "Media de 200 sesiones",
-        "consenso_analistas": "• Atacando resistencias y formando figuras de doble suelo tras las correcciones previas, aunque sin confirmar un liderazgo claro."
+        "soporte_clave": "5.850",
+        "resistencia_clave": "6.050",
+        "consenso_analistas": "Falta de tracción en la amplitud de mercado; M. Ribes descarta buscar refugio aquí tras las subidas previas mientras los bonos sigan drenando liquidez."
       },
       {
         "nombre": "Nasdaq 100",
-        "tendencia": "Alcista",
-        "soporte_clave": "24.910",
-        "resistencia_clave": "31.170",
-        "consenso_analistas": "• Ha mostrado resiliencia relativa haciendo mínimos crecientes frente a las caídas del S&P, activando figuras de suelo aunque con cautela en megacaps."
+        "tendencia": "Bajista",
+        "soporte_clave": "20.200",
+        "resistencia_clave": "21.100",
+        "consenso_analistas": "Pérdida de soportes relevantes y rotura con hueco bajista. G. Ortega señala debilidad estructural en el gráfico semanal, mientras M. Ribes constata debilidad en semiconductores."
       }
     ],
-    "coincidencias_estrategia": "• Coincidencia total en que el entorno exige una gestión activa, reduciendo el tamaño de las posiciones y protegiendo el capital con stops estrictos.",
-    "divergencias_estrategia": "• Divergencia matizada sobre el sector bancario: mientras algunos analistas ven debilidad y riesgos inminentes en EE.UU., otros valoran su función directora actual en Europa mientras no pierdan niveles críticos."
+    "coincidencias_estrategia": "Coincidencia plena entre M. Ribes y G. Ortega en no asumir riesgos innecesarios, vigilar el tramo largo de la deuda pública estadounidense y priorizar niveles técnicos sobre narrativas alcistas desmedidas.",
+    "divergencias_estrategia": "A. Iturralde anticipa un evento sistémico o crisis bancaria inminente que romperá soportes sin previo aviso, mientras que G. Ortega considera que mientras el índice bancario europeo mantenga la zona de 262 en gráfico semanal, la tendencia no ha claudicado."
   },
   "analisis_empresas": {
     "nacionales": [
       {
-        "nombre": "Repsol",
-        "ticker": "REP.MC",
-        "menciones": 3,
+        "nombre": "Banco Santander",
+        "ticker": "SAN.MC",
+        "menciones": 2,
         "analistas": [
-          "J. Cabrera",
-          "A. Iturralde",
-          "E. Bolinches"
+          "M. Ribes",
+          "A. Iturralde"
         ],
-        "nivel_consenso": "Divergencia",
-        "soporte": "25.58€",
-        "resistencia": "30.59€",
-        "recomendacion": "Mantener / Recoger beneficios",
-        "tesis": "• Valor muy vinculado al comportamiento del crudo.\n• Mientras unos advierten agotamiento y pautas de mínimos decrecientes compatibles con un canal bajista a medio plazo, otros señalan su papel como activo refugio en el Ibex."
+        "nivel_consenso": "Consenso Bajista",
+        "soporte": "10.00€",
+        "resistencia": "10.77€",
+        "recomendacion": "Evitar / Vender en rebotes",
+        "tesis": "M. Ribes recomienda stop estricto e innegociable en los 10€ por deterioro del crédito global y banca estadounidense en caída. A. Iturralde advierte de que el soporte de 9.80-10.00€ se terminará perforando y alerta de una trampa de liquidez en el sector."
+      },
+      {
+        "nombre": "Técnicas Reunidas",
+        "ticker": "TRE.MC",
+        "menciones": 2,
+        "analistas": [
+          "G. Ortega",
+          "M. Ribes"
+        ],
+        "nivel_consenso": "Consenso Neutral",
+        "soporte": "32.00€",
+        "resistencia": "38.00€ - 40.00€",
+        "recomendacion": "Cerrar posiciones / Tomar beneficios parciales",
+        "tesis": "G. Ortega subraya que la cotización ha alcanzado una resistencia multianual histórica que data de 2008, donde históricamente se han producido desplomes severos; procede recoger beneficios."
       },
       {
         "nombre": "Grifols",
         "ticker": "GRF.MC",
-        "menciones": 3,
-        "analistas": [
-          "G. Ortega",
-          "J. Cabrera",
-          "M. Ribes"
-        ],
-        "nivel_consenso": "Alto Consenso Alcista",
-        "soporte": "Zona de gap",
-        "resistencia": "11.51€",
-        "recomendacion": "Mantener / Tomar parciales",
-        "tesis": "• Ha ofrecido clara señal de compra para trading con velas de recuperación y reapertura de centros en Canadá.\n• Se recomienda tomar beneficios parciales al alcanzar la zona alta del gap."
-      },
-      {
-        "nombre": "Iberdrola",
-        "ticker": "IBE.MC",
-        "menciones": 2,
-        "analistas": [
-          "A. Iturralde",
-          "E. Bolinches"
-        ],
-        "nivel_consenso": "Alto Consenso Alcista",
-        "soporte": "22.76€",
-        "resistencia": "Máximos históricos",
-        "consenso_analistas": "• Valor refugio y pilar del sector utilities que está llamado a recoger el testigo de la banca, ideal para mantener en cartera a medio y largo plazo."
-      },
-      {
-        "nombre": "Mapfre",
-        "ticker": "MAP.MC",
-        "menciones": 2,
-        "analistas": [
-          "J. Cabrera",
-          "E. Bolinches"
-        ],
-        "nivel_consenso": "Consenso Neutral",
-        "soporte": "3.70€",
-        "resistencia": "4.12€",
-        "recomendacion": "Vender para compensar minusvalías fiscales",
-        "tesis": "• En zona de resistencias propensa a giro a la baja, ideal para aflorar pérdidas fiscales de cara al cierre de año sin recomprar el activo inmediatamente."
-      },
-      {
-        "nombre": "Merlin Properties",
-        "ticker": "MRL.MC",
-        "menciones": 2,
-        "analistas": [
-          "E. Bolinches",
-          "J. Cabrera"
-        ],
-        "nivel_consenso": "Alto Consenso Alcista",
-        "soporte": "10.88€",
-        "resistencia": "12.40€",
-        "recomendacion": "Mantener",
-        "tesis": "• Intentando construir una pauta de mínimos crecientes tras frenar la caída previa, por lo que no se aconseja vender para minusvalías."
-      },
-      {
-        "nombre": "Telefónica",
-        "ticker": "TEF.MC",
         "menciones": 1,
         "analistas": [
-          "J. Cabrera"
+          "G. Ortega"
         ],
-        "nivel_consenso": "Consenso Neutral",
-        "soporte": "3.60€",
-        "resistencia": "4.70€",
-        "recomendacion": "Mantener",
-        "tesis": "• Ha mostrado cierta remontada a final de año, a la espera de consolidar por encima de resistencias para confirmar continuidad alcista."
+        "nivel_consenso": "Alto Consenso Alcista",
+        "soporte": "9.50€",
+        "resistencia": "10.65€",
+        "recomendacion": "Mantener / Tomar parciales en resistencia",
+        "tesis": "G. Ortega identifica señal de compra técnica para 'trading' con 10 velas consecutivas de mínimos crecientes, situando el objetivo táctico en el cierre del gap en 10.65€."
       },
       {
-        "nombre": "Banco Santander",
-        "ticker": "SAN.MC",
-        "menciones": 1,
-        "analistas": [
-          "M. Ribes"
-        ],
-        "nivel_consenso": "Consenso Bajista",
-        "soporte": "10.00€",
-        "resistencia": "Niveles actuales",
-        "consenso_analistas": "• Se aconseja cautela máxima y stop estricto en la zona de los 10 euros ante la debilidad y el riesgo del sector bancario general."
-      },
-      {
-        "nombre": "ACS",
-        "ticker": "ACS.MC",
-        "menciones": 1,
-        "analistas": [
-          "D. Galán"
-        ],
-        "nivel_consenso": "Consenso Bajista",
-        "soporte": "77.00€",
-        "resistencia": "96.00€",
-        "recomendacion": "Mantener / Esperar mejora",
-        "tesis": "• Tremendamente débil y sin dar grandes sensaciones de fuerza tras perder su liderazgo previo en el mercado."
-      },
-      {
-        "nombre": "Cellnex",
+        "nombre": "Cellnex Telecom",
         "ticker": "CLNX.MC",
         "menciones": 1,
         "analistas": [
           "G. Ortega"
         ],
-        "nivel_consenso": "Consenso Neutral",
-        "soporte": "Canal bajista",
-        "resistencia": "Niveles previos",
-        "recomendacion": "Mantener con estrategia",
-        "tesis": "• Aspecto técnico constructivo tras romper canal bajista, vigilando estructuras de onda y posibles figuras de vuelta."
+        "nivel_consenso": "Alto Consenso Alcista",
+        "soporte": "27.50€",
+        "resistencia": "33.00€",
+        "recomendacion": "Mantener",
+        "tesis": "Estructura correctiva completada en ondas de Elliott con figura de vuelta en velas mensuales y ruptura de canal bajista que proyecta continuidad alcista."
       },
       {
-        "nombre": "Técnicas Reunidas",
-        "ticker": "TRE.MC",
+        "nombre": "Redeia",
+        "ticker": "RED.MC",
         "menciones": 1,
         "analistas": [
           "G. Ortega"
         ],
-        "nivel_consenso": "Consenso Neutral",
-        "soporte": "Niveles inferiores",
-        "resistencia": "38.40€",
-        "recomendacion": "Cerrar parcialmente",
-        "tesis": "• Cotizando en zona de resistencia multianual histórica, aconsejando asegurar beneficios de forma parcial."
+        "nivel_consenso": "Alto Consenso Alcista",
+        "soporte": "16.70€",
+        "resistencia": "18.50€",
+        "recomendacion": "Comprar en corrección",
+        "tesis": "Señal técnica de compra confirmada en gráfico mensual; se recomienda buscar entrada en retrocesos a la zona de 16.70€ con stop obligatorio por debajo de 15.00€."
       },
       {
-        "nombre": "Inmobiliaria Colonial",
-        "ticker": "COL.MC",
+        "nombre": "Metrovacesa",
+        "ticker": "MVC.MC",
         "menciones": 1,
         "analistas": [
-          "G. Ortega"
+          "M. Ribes"
         ],
-        "nivel_consenso": "Consenso Bajista",
-        "soporte": "Gap semanal",
-        "resistencia": "Mitad de rango",
-        "recomendacion": "Evitar",
-        "tesis": "• Atrapada en un lateral a mitad de rango y perjudicada por un entorno de tipos elevados."
+        "nivel_consenso": "Consenso Neutral",
+        "soporte": "9.50€",
+        "resistencia": "10.75€",
+        "recomendacion": "Mantener con stop",
+        "tesis": "Estructura lateral-alcista bien defendida; mantener con stop en 9.50€ y no entrar hasta ver superación clara de los 10.75€."
       },
       {
         "nombre": "Amadeus",
@@ -204,272 +137,77 @@
           "G. Ortega"
         ],
         "nivel_consenso": "Consenso Bajista",
-        "soporte": "Niveles inferiores",
-        "resistencia": "75.00€",
-        "recomendacion": "Cerrar",
-        "tesis": "• Freno en el techo de bandas y notable coste de oportunidad frente al comportamiento general del Ibex."
+        "soporte": "64.00€",
+        "resistencia": "75.00€ - 78.00€",
+        "recomendacion": "Cerrar posiciones / Evitar",
+        "tesis": "Valor estancado en un rango lateral desde 2018 que ha tocado la banda superior de resistencia; coste de oportunidad excesivo y riesgo de rechazo."
       },
       {
-        "nombre": "Red Eléctrica",
-        "ticker": "RED.MC",
+        "nombre": "Inmobiliaria Colonial",
+        "ticker": "COL.MC",
         "menciones": 1,
         "analistas": [
           "G. Ortega"
         ],
-        "nivel_consenso": "Alto Consenso Alcista",
-        "soporte": "16.70€",
-        "resistencia": "Subida libre",
-        "recomendacion": "Comprar en reacción",
-        "tesis": "• Señal de compra clara en velas mensuales, vigilando soportes inferiores para la caza en reacción."
-      },
-      {
-        "nombre": "Logista",
-        "ticker": "LOG.MC",
-        "menciones": 1,
-        "analistas": [
-          "D. Galán"
-        ],
-        "nivel_consenso": "Alto Consenso Alcista",
-        "soporte": "Media ascendente",
-        "resistencia": "Máximos anuales",
-        "consenso_analistas": "• Tendencia muy madura y alcista, aunque con riesgo de corrección por lo extendida del movimiento."
-      },
-      {
-        "nombre": "Endesa",
-        "ticker": "ELE.MC",
-        "menciones": 1,
-        "analistas": [
-          "D. Galán"
-        ],
-        "nivel_consenso": "Alto Consenso Alcista",
-        "soporte": "Niveles previos",
-        "resistencia": "Máximos",
-        "consenso_analistas": "• Líder dentro del sector utilities con una tendencia impecable pese a mostrarse algo pesada a corto plazo."
-      },
-      {
-        "nombre": "Cie Automotive",
-        "ticker": "CIE.MC",
-        "menciones": 1,
-        "analistas": [
-          "D. Galán"
-        ],
-        "nivel_consenso": "Alto Consenso Alcista",
-        "soporte": "Lejos de soportes",
-        "resistencia": "Máximos",
-        "consenso_analistas": "• Fuerte y alcista, aunque con timing poco propicio por encontrarse lejos de soportes."
-      },
-      {
-        "nombre": "Faes Farma",
-        "ticker": "FAE.MC",
-        "menciones": 1,
-        "analistas": [
-          "D. Galán"
-        ],
-        "nivel_consenso": "Alto Consenso Alcista",
-        "soporte": "Soporte cercano",
-        "resistencia": "5.20€",
-        "recomendacion": "Vigilar superación de 5.20€",
-        "consenso_analistas": "• Valor fuerte alcista con soporte cercano, candidato óptimo si supera la resistencia clave."
-      },
-      {
-        "nombre": "Dia",
-        "ticker": "DIA.MC",
-        "menciones": 1,
-        "analistas": [
-          "J. Cabrera"
-        ],
-        "nivel_consenso": "Consenso Neutral",
-        "soporte": "47.05€",
-        "resistencia": "48.96€",
-        "recomendacion": "Mantener en rango",
-        "tesis": "• Movimiento lateral tras un 2026 positivo, con cierto riesgo de coste de oportunidad."
-      },
-      {
-        "nombre": "Puig Brands",
-        "ticker": "PUIG.MC",
-        "menciones": 1,
-        "analistas": [
-          "J. Cabrera"
-        ],
-        "nivel_consenso": "Alto Consenso Alcista",
-        "soporte": "Niveles previos",
-        "resistencia": "Máximos",
-        "recomendacion": "Mantener / Vigilar 2027",
-        "tesis": "• Excelente comportamiento en el año con un alza cercana al 40%, apuntando a buenas perspectivas para el próximo ejercicio."
-      },
-      {
-        "nombre": "Enagás",
-        "ticker": "ENG.MC",
-        "menciones": 1,
-        "analistas": [
-          "J. Cabrera"
-        ],
-        "nivel_consenso": "Alto Consenso Alcista",
-        "soporte": "Niveles previos",
-        "resistencia": "44.77€",
-        "recomendacion": "Comprar en ruptura",
-        "tesis": "• Beneficiada por la ampliación de vida útil de las nucleares, con resistencia clave a vigilar a principios de año."
-      },
-      {
-        "nombre": "Metrovacesa",
-        "ticker": "MVC.MC",
-        "menciones": 1,
-        "analistas": [
-          "M. Ribes"
-        ],
-        "nivel_consenso": "Alto Consenso Alcista",
-        "soporte": "9.50€",
-        "resistencia": "10.60€",
-        "recomendacion": "Mantener",
-        "tesis": "• Valor en consolidación alcista, manteniendo estructura y con stop claro en soportes."
+        "nivel_consenso": "Consenso Bajista",
+        "soporte": "5.10€",
+        "resistencia": "5.90€",
+        "recomendacion": "Evitar",
+        "tesis": "Atrapada a mitad de un rango lateral y lastrada por la persistencia de tipos de interés restrictivos que frenan al sector socimi."
       }
     ],
     "internacionales": [
       {
-        "nombre": "Nvidia",
-        "ticker": "NVDA",
-        "menciones": 4,
+        "nombre": "Roche Holding",
+        "ticker": "ROG.SW",
+        "menciones": 1,
         "analistas": [
-          "M. Ribes",
-          "A. Iturralde",
-          "E. Bolinches"
-        ],
-        "nivel_consenso": "Consenso Neutral",
-        "soporte": "Niveles técnicos previos",
-        "resistencia": "Máximos históricos",
-        "recomendacion": "Cautela / Evitar sobreexposición",
-        "tesis": "• Pese a ser el estandarte de la inteligencia artificial, se advierte de riesgos latentes en el ecosistema y posibles burbujas en segunda línea."
-      },
-      {
-        "nombre": "Ferrari",
-        "ticker": "RACE",
-        "menciones": 3,
-        "analistas": [
-          "D. Galán",
-          "E. Bolinches"
+          "M. Ribes"
         ],
         "nivel_consenso": "Alto Consenso Alcista",
-        "soporte": "Soportes crecientes",
-        "resistencia": "419.00$",
+        "soporte": "390 CHF",
+        "resistencia": "Sin resistencias inmediatas",
+        "recomendacion": "Comprar con enfoque táctico",
+        "tesis": "Tendencia alcista impecable en un sector salud que actúa de refugio defensivo; entrada válida manteniendo stop de protección estricto en los 390 CHF."
+      },
+      {
+        "nombre": "Novo Nordisk",
+        "ticker": "NOVO-B.CO",
+        "menciones": 1,
+        "analistas": [
+          "M. Ribes"
+        ],
+        "nivel_consenso": "Alto Consenso Alcista",
+        "soporte": "Zona actual de consolidación",
+        "resistencia": "Máximos del rango lateral",
+        "recomendacion": "Comprar valor a largo plazo",
+        "tesis": "Tras una corrección considerable, ofrece una valoración atractiva para construir cartera a largo plazo asignando entre un 2% y un 2.5% del capital."
+      },
+      {
+        "nombre": "Zoom Video Communications",
+        "ticker": "ZM",
+        "menciones": 1,
+        "analistas": [
+          "M. Ribes"
+        ],
+        "nivel_consenso": "Alto Consenso Alcista",
+        "soporte": "Suelo de consolidación plurianual",
+        "resistencia": "Niveles pre-pandemia",
         "recomendacion": "Mantener",
-        "tesis": "• Excepción positiva dentro del sector automovilístico gracias al lujo, manteniendo estructura alcista de mínimos y máximos crecientes."
+        "tesis": "Compañía sin deuda con un 30% de su capitalización en caja neta y participación estratégica en Anthropic como activo oculto de alto potencial."
       },
       {
-        "nombre": "Fortinet",
-        "ticker": "FTNT",
-        "menciones": 2,
-        "analistas": [
-          "D. Galán"
-        ],
-        "nivel_consenso": "Alto Consenso Alcista",
-        "soporte": "119.48$",
-        "resistencia": "Subida libre",
-        "consenso_analistas": "• Gran aspecto técnico en subida libre dentro del sector de ciberseguridad, aunque con episodios de alta volatilidad."
-      },
-      {
-        "nombre": "Palo Alto Networks",
-        "ticker": "PANW",
-        "menciones": 2,
-        "analistas": [
-          "D. Galán"
-        ],
-        "nivel_consenso": "Alto Consenso Alcista",
-        "soporte": "404.58$",
-        "resistencia": "Máximos",
-        "recomendacion": "Comprar / Preferida en ciberseguridad",
-        "tesis": "• Demuestra mayor fortaleza y menor volatilidad que Fortinet, con estructura alcista clara y huecos de continuación."
-      },
-      {
-        "nombre": "Visa",
-        "ticker": "V",
-        "menciones": 2,
-        "analistas": [
-          "J. Cabrera"
-        ],
-        "nivel_consenso": "Alto Consenso Alcista",
-        "soporte": "Niveles inferiores",
-        "resistencia": "433.63$",
-        "recomendacion": "Mantener / Comprar",
-        "tesis": "• Tendencia alcista muy sólida a lo largo del año, superando resistencias con solvencia frente a Mastercard."
-      },
-      {
-        "nombre": "Mastercard",
-        "ticker": "MA",
-        "menciones": 2,
-        "analistas": [
-          "J. Cabrera"
-        ],
-        "nivel_consenso": "Consenso Neutral",
-        "soporte": "Niveles inferiores",
-        "resistencia": "678.00$",
-        "consenso_analistas": "• Presenta un comportamiento similar a Visa pero con menor claridad en la ruptura de resistencias recientes."
-      },
-      {
-        "nombre": "ASML Holding",
-        "ticker": "ASML",
-        "menciones": 2,
-        "analistas": [
-          "J. Cabrera"
-        ],
-        "nivel_consenso": "Consenso Neutral",
-        "soporte": "1185.00€",
-        "resistencia": "1346.00€",
-        "recomendacion": "Mantener o liquidar bajo soporte",
-        "tesis": "• Movimiento en stand by con dudas técnicas, recomendando liquidar si pierde los soportes clave."
-      },
-      {
-        "nombre": "Adobe",
-        "ticker": "ADBE",
-        "menciones": 2,
+        "nombre": "Palantir Technologies",
+        "ticker": "PLTR",
+        "menciones": 1,
         "analistas": [
           "M. Ribes"
         ],
-        "nivel_consenso": "Consenso Neutral",
-        "soporte": "Zonas de valor",
-        "resistencia": "Niveles previos",
-        "recomendacion": "Mantener para cartera a muy largo plazo",
-        "tesis": "• Castigada por la narrativa del software, ideal únicamente para asignaciones reducidas de cartera con visión de largo plazo."
-      },
-      {
-        "nombre": "Salesforce",
-        "ticker": "CRM",
-        "menciones": 2,
-        "analistas": [
-          "M. Ribes"
-        ],
-        "nivel_consenso": "Consenso Neutral",
-        "soporte": "Zonas de valor",
-        "resistencia": "Niveles previos",
-        "recomendacion": "Mantener para cartera",
-        "tesis": "• Movimientos laterales complejos condicionados por la narrativa sectorial, apta para construir cartera de forma muy selectiva."
-      },
-      {
-        "nombre": "Stellantis",
-        "ticker": "STLAM.MI",
-        "menciones": 2,
-        "analistas": [
-          "M. Ribes",
-          "J. Cabrera"
-        ],
-        "nivel_consenso": "Consenso Bajista",
-        "soporte": "2.56€",
-        "resistencia": "3.52€",
-        "recomendacion": "Evitar",
-        "tesis": "• Clara tendencia bajista y riesgo elevado de rebotes de gato muerto; se aconseja evitar en favor de compañías más fuertes."
-      },
-      {
-        "nombre": "STMicroelectronics",
-        "ticker": "STMPA.PA",
-        "menciones": 2,
-        "analistas": [
-          "E. Bolinches",
-          "M. José"
-        ],
-        "nivel_consenso": "Consenso Bajista",
-        "soporte": "Zona actual",
-        "resistencia": "44.65€",
-        "recomendacion": "Vender en rebote / Evitar",
-        "tesis": "• Valor muy volátil en zona de nadie tras fuerte corrección, aconsejando buscar alternativas indexadas para el largo plazo."
+        "nivel_consenso": "Divergencia",
+        "soporte": "180$",
+        "resistencia": "Triple techo en zona de máximos",
+        "recomendacion": "Comprar solo en corrección",
+        "tesis": "Negocio favorecido por la inversión en ciberseguridad e IA, pero cotizando en una triple resistencia técnica; se desaconseja comprar en máximos y se exige stop en 180$."
       },
       {
         "nombre": "Bayer",
@@ -479,284 +217,23 @@
           "M. Ribes"
         ],
         "nivel_consenso": "Consenso Neutral",
-        "soporte": "Mínimos históricos",
-        "resistencia": "Zonas de recuperación",
-        "recomendacion": "Descartar entrada táctica",
-        "tesis": "• Ejemplo clásico de reestructuración con altísima penalización histórica; mejor esperar mayor claridad y precisión."
+        "soporte": "Mínimos de 2024",
+        "resistencia": "Mínimos de 2018",
+        "recomendacion": "Evitar compras en resistencia",
+        "tesis": "Proceso de reestructuración tras perder un 82% desde 2015; aunque lo peor ha pasado, se encuentra chocando contra resistencia técnica relevante."
       },
       {
-        "nombre": "Roche",
-        "ticker": "ROG.SW",
+        "nombre": "Energy Fuels",
+        "ticker": "UUUU",
         "menciones": 1,
         "analistas": [
           "M. Ribes"
         ],
-        "nivel_consenso": "Alto Consenso Alcista",
-        "soporte": "3.90€",
-        "resistencia": "Sin resistencia cercana",
-        "recomendacion": "Comprar fuerza a corto plazo",
-        "tesis": "• Aspecto alcista en sector defensivo, apto para movimientos tácticos vigilando estrictamente el stop."
-      },
-      {
-        "nombre": "Novo Nordisk",
-        "ticker": "NOVOB.CO",
-        "menciones": 1,
-        "analistas": [
-          "M. Ribes"
-        ],
-        "nivel_consenso": "Alto Consenso Alcista",
-        "soporte": "Zonas de valor",
-        "resistencia": "Máximos",
-        "recomendacion": "Comprar valor infravalorado",
-        "tesis": "• Compañía sólida para diversificar en cartera en escenarios de corrección."
-      },
-      {
-        "nombre": "Zoom Video",
-        "ticker": "ZM",
-        "menciones": 1,
-        "analistas": [
-          "M. Ribes"
-        ],
-        "nivel_consenso": "Alto Consenso Alcista",
-        "soporte": "Niveles previos",
-        "resistencia": "Máximos",
-        "recomendacion": "Mantener",
-        "tesis": "• Negocio muy estable, sin deuda, con alta posición en caja neta y valor oculto en Anthropic."
-      },
-      {
-        "nombre": "Palantir",
-        "ticker": "PLTR",
-        "menciones": 1,
-        "analistas": [
-          "M. Ribes"
-        ],
-        "nivel_consenso": "Consenso Neutral",
-        "soporte": "1.80$",
-        "resistencia": "Zona de máximos",
-        "recomendacion": "Precaución en resistencia",
-        "tesis": "• Valor con fuerte hype y recuperación notable, pero comprar en resistencia exige ceñir stops o tomar posiciones fraccionadas."
-      },
-      {
-        "nombre": "Ralph Lauren",
-        "ticker": "RL",
-        "menciones": 1,
-        "analistas": [
-          "M. Ribes"
-        ],
-        "nivel_consenso": "Alto Consenso Alcista",
-        "soporte": "Niveles previos",
-        "resistencia": "Máximos históricos",
-        "recomendacion": "Mantener",
-        "tesis": "• Cotizando muy cerca de máximos, sin argumentos técnicos para deshacer posición salvo revisar dimensionamiento."
-      },
-      {
-        "nombre": "Micron Technology",
-        "ticker": "MU",
-        "menciones": 1,
-        "analistas": [
-          "D. Galán"
-        ],
-        "nivel_consenso": "Consenso Neutral",
-        "soporte": "518.00$",
-        "resistencia": "Media de 200 sesiones",
-        "recomendacion": "Mantener con vigilancia",
-        "tesis": "• Ha rebotado sin perder niveles Fibo clave, pero su alta volatilidad y la media de 200 sesiones exigen prudencia."
-      },
-      {
-        "nombre": "EPR Properties",
-        "ticker": "EPR",
-        "menciones": 1,
-        "analistas": [
-          "D. Galán"
-        ],
-        "nivel_consenso": "Alto Consenso Alcista",
-        "soporte": "57.33$",
-        "resistencia": "63.29$",
-        "recomendacion": "Mantener",
-        "tesis": "• Fuerte y alcista con apoyo en la media de 200, idóneo para mantener en cartera."
-      },
-      {
-        "nombre": "BYD",
-        "ticker": "1211.HK",
-        "menciones": 1,
-        "analistas": [
-          "D. Galán"
-        ],
         "nivel_consenso": "Consenso Bajista",
-        "soporte": "Niveles inferiores",
-        "resistencia": "Máximos previos",
-        "recomendacion": "Evitar",
-        "tesis": "• Terrible debilidad en línea con el comportamiento general de la bolsa china frente a alternativas más robustas."
-      },
-      {
-        "nombre": "Ampere",
-        "ticker": "AMPE",
-        "menciones": 2,
-        "analistas": [
-          "D. Galán",
-          "E. Bolinches"
-        ],
-        "nivel_consenso": "Alto Consenso Alcista",
-        "soporte": "4.75€",
-        "resistencia": "5.78€",
-        "recomendacion": "Mantener / Evitar persecución",
-        "tesis": "• Fuerte impulso con incremento de volumen y objetivo cumplido por ruptura de rectángulo, aunque con timing avanzado."
-      },
-      {
-        "nombre": "SpaceX",
-        "ticker": "SPACE",
-        "menciones": 1,
-        "analistas": [
-          "J. Cabrera"
-        ],
-        "nivel_consenso": "Consenso Neutral",
-        "soporte": "Soportes previos",
-        "resistencia": "158.90$",
-        "recomendacion": "Vigilar resistencia",
-        "tesis": "• Tendencia positiva reciente pero muy cerca de sobrecompra y con moderación en el volumen."
-      },
-      {
-        "nombre": "Uber",
-        "ticker": "UBER",
-        "menciones": 1,
-        "analistas": [
-          "J. Cabrera"
-        ],
-        "nivel_consenso": "Consenso Bajista",
-        "soporte": "57.72$",
-        "resistencia": "Niveles superiores",
-        "recomendacion": "Abandonar o buscar alternativas",
-        "tesis": "• Estructura bajista continuada y pérdida de medias móviles que denotan debilidad y coste de oportunidad."
-      },
-      {
-        "nombre": "SAP",
-        "ticker": "SAP.DE",
-        "menciones": 1,
-        "analistas": [
-          "J. Cabrera"
-        ],
-        "nivel_consenso": "Alto Consenso Alcista",
-        "soporte": "280.97€",
-        "resistencia": "192.47€",
-        "recomendacion": "Mantener / Vigilar ruptura",
-        "tesis": "• Optimismo técnico tras dejar suelo y situarse por encima de medias móviles en busca de nuevos tramos."
-      },
-      {
-        "nombre": "Jen Digital",
-        "ticker": "GEN",
-        "menciones": 1,
-        "analistas": [
-          "J. Cabrera"
-        ],
-        "nivel_consenso": "Alto Consenso Alcista",
-        "soporte": "Niveles inferiores",
-        "resistencia": "31.43$",
-        "recomendacion": "Comprar / Mantener",
-        "tesis": "• Gráfico favorable con ruptura solvente de resistencias y medias orientadas al alza."
-      },
-      {
-        "nombre": "DiaSorin",
-        "ticker": "DIA.MI",
-        "menciones": 1,
-        "analistas": [
-          "J. Cabrera"
-        ],
-        "nivel_consenso": "Consenso Neutral",
-        "soporte": "76.05€",
-        "resistencia": "79.75€",
-        "recomendacion": "Precaución",
-        "tesis": "• Comportamiento errático en zona de resistencia que podría derivar en movimiento lateral."
-      },
-      {
-        "nombre": "Intel",
-        "ticker": "INTC",
-        "menciones": 1,
-        "analistas": [
-          "J. Cabrera"
-        ],
-        "nivel_consenso": "Consenso Bajista",
-        "soporte": "Niveles inferiores",
-        "resistencia": "90.00$",
-        "recomendacion": "Esperar catalizadores",
-        "tesis": "• Negocio fundamental sin despegar con claridad a pesar de impulsos coyunturales, exigiendo catalizadores externos."
-      },
-      {
-        "nombre": "Campari",
-        "ticker": "CPR.MI",
-        "menciones": 1,
-        "analistas": [
-          "A. Iturralde"
-        ],
-        "nivel_consenso": "Consenso Neutral",
-        "soporte": "Mínimos previos",
-        "resistencia": "8.50€",
-        "recomendacion": "Mantener rebote",
-        "tesis": "• Movimiento lateral de suelo tras caída fuerte, con expectativas de un rebote lento propio del sector de bebidas."
-      },
-      {
-        "nombre": "Safran",
-        "ticker": "SAF.PA",
-        "menciones": 1,
-        "analistas": [
-          "A. Iturralde"
-        ],
-        "nivel_consenso": "Consenso Neutral",
-        "soporte": "262.00€",
-        "resistencia": "340.00€",
-        "recomendacion": "Escaramuzas tácticas",
-        "tesis": "• Lateralidad prolongada tras fuerte tendencia previa; apto solo para especulación rápida a corto plazo."
-      },
-      {
-        "nombre": "Siemens Healthineers",
-        "ticker": "SHL.DE",
-        "menciones": 1,
-        "analistas": [
-          "A. Iturralde"
-        ],
-        "nivel_consenso": "Consenso Bajista",
-        "soporte": "Niveles inferiores",
-        "resistencia": "48.00€",
-        "recomendacion": "Evitar",
-        "tesis": "• Cotizando muy por debajo de sus máximos históricos plurianuales y enfrentándose a zonas de resistencia clave."
-      },
-      {
-        "nombre": "Rocket Lab",
-        "ticker": "RKLB",
-        "menciones": 1,
-        "analistas": [
-          "A. Iturralde"
-        ],
-        "nivel_consenso": "Consenso Bajista",
-        "soporte": "4.24$",
-        "resistencia": "Zonas previas",
-        "recomendacion": "Evitar / Perfil especulativo extremo",
-        "tesis": "• Fuerte volatilidad tras subidas colosales y posteriores recortes profundos, desprovisto de criterio técnico sólido."
-      },
-      {
-        "nombre": "Aena",
-        "ticker": "AENA.MC",
-        "menciones": 1,
-        "analistas": [
-          "A. Iturralde"
-        ],
-        "nivel_consenso": "Consenso Neutral",
-        "soporte": "27.50€",
-        "resistencia": "30.50€",
-        "recomendacion": "Mantener",
-        "tesis": "• Comportamiento independiente y poco volátil, con sesgo estadístico favorable a romper al alza su estrecho lateral."
-      },
-      {
-        "nombre": "Rheinmetall",
-        "ticker": "RHMG.DE",
-        "menciones": 1,
-        "analistas": [
-          "E. Bolinches"
-        ],
-        "nivel_consenso": "Alto Consenso Alcista",
-        "soporte": "Niveles previos",
-        "resistencia": "915.00€",
-        "recomendacion": "Mantener",
-        "tesis": "• En pleno proceso correctivo pero formando suelo técnico con expectativas claras de alcanzar los 915 euros."
+        "soporte": "5.00$",
+        "resistencia": "Directriz bajista principal",
+        "recomendacion": "Vender",
+        "tesis": "Estructura técnica muy deteriorada con caídas previas del 82%; asumir un stop del 27% en 5$ para defender un 4% de ganancia carece de lógica operativa."
       }
     ]
   },
@@ -764,92 +241,112 @@
     {
       "locutor": "Voz 1",
       "genero": "masculino",
-      "texto": "¡Hola a todos, y bienvenidos a este repaso definitivo de los mercados financieros! Hoy analizamos las claves operativas, el quórum y los patrones detectados en los principales consultorios bursátiles de los últimos días."
+      "texto": "¡Hola a todos y bienvenidos a este balance estratégico de mercado! Cerramos el ejercicio y miramos de frente al arranque bursátil con la radiografía técnica más exhaustiva de los principales consultorios financieros."
     },
     {
       "locutor": "Voz 2",
       "genero": "femenino",
-      "texto": "Efectivamente. Han sido jornadas de máxima intensidad en los parqués, marcadas por la cautela institucional, el cierre de ejercicio y la mirada puesta en los niveles clave que definirán el inicio del nuevo año."
+      "texto": "Efectivamente. Han sido sesiones marcadas por una tensión silenciosa en las salas de negociación. Si algo resuena con fuerza unánime entre los expertos, es la palabra cautela. No es momento de euforias, sino de vigilar la trinchera."
     },
     {
       "locutor": "Voz 1",
       "genero": "masculino",
-      "texto": "Comenzando por el contexto macroeconómico, la tónica general de los analistas es de máxima prudencia. Se destaca el impacto de la fortaleza del dólar, la tensión en los rendimientos de la deuda pública y los bonos a largo plazo."
+      "texto": "Así es. Empecemos por la fotografía macroeconómica, porque el verdadero motor del nerviosismo viene del mercado de bonos en Estados Unidos. La rentabilidad en los plazos de 10, 20 y 30 años se ha instalado por encima del 5%, algo que no veíamos con tanta crudeza en mucho tiempo."
     },
     {
       "locutor": "Voz 2",
       "genero": "femenino",
-      "texto": "Así es. Expertos como A. Iturralde y M. Ribes coinciden en advertir sobre los riesgos subyacentes en el sector bancario de Estados Unidos, señalando que la complacencia actual contrasta con la realidad de los flujos de capital."
+      "texto": "Un dato demoledor. Lo destacaba G. Ortega con muchísima claridad: ese repunte en el tramo largo de la curva de deuda endurece drásticamente las condiciones de financiación. O la Reserva Federal interviene con liquidez, o el fantasma de una recesión severa dejará de ser una amenaza teórica."
     },
     {
       "locutor": "Voz 1",
       "genero": "masculino",
-      "texto": "Y si pasamos a revisar los principales índices, el IBEX 35 aguanta el tipo en la zona de los 19.500 puntos, sostenido por la banca y los valores energéticos en este tramo final de año."
+      "texto": "Y a eso se suma la rotura de la amplitud del mercado. M. Ribes señalaba en Capital Radio que apenas el 47% de las acciones globales mantienen su tendencia alcista. Cuando la mayoría del mercado no acompaña, los índices se vuelven especialmente vulnerables."
     },
     {
       "locutor": "Voz 2",
       "genero": "femenino",
-      "texto": "Por su parte, el DAX alemán muestra una notable fortaleza relativa, respetando sus soportes clave y consolidando una estructura alcista muy sólida frente a las dudas de Wall Street."
+      "texto": "Vayamos al repaso por índices, porque la divergencia entre Europa y Estados Unidos es fascinante. G. Ortega remarcaba que el DAX alemán ha cerrado el mes con una vela blanca contundente, defendiendo sin pestañear el soporte de los 26.450 puntos."
     },
     {
       "locutor": "Voz 1",
       "genero": "masculino",
-      "texto": "En cuanto a los índices norteamericanos, el S&P 500 y el Nasdaq 100 intentan consolidar figuras de suelo tras las correcciones recientes, aunque analistas como D. Galán insisten en vigilar de cerca los soportes de muy corto plazo."
+      "texto": "Exacto, Europa resiste mejor el tipo, pero Wall Street muestra signos inequívocos de fatiga. El Nasdaq 100 rompió soportes relevantes con huecos bajistas, y el S&P 500 no termina de convencer tras haber corregido y vuelto a zonas de vértigo sin suficiente apoyo de volumen."
     },
     {
       "locutor": "Voz 2",
       "genero": "femenino",
-      "texto": "Pasando al análisis detallado de empresas nacionales, uno de los valores más comentados ha sido Repsol. Mientras J. Cabrera valora su papel como activo refugio, E. Bolinches advierte sobre pautas de máximos decrecientes vinculadas al comportamiento del crudo."
+      "texto": "Y en el IBEX 35, la clave absoluta radica en el sector bancario. Mientras los bancos no claudiquen, el selectivo español conserva la compostura; pero si perforan niveles, el ajuste será inmediato."
     },
     {
       "locutor": "Voz 1",
       "genero": "masculino",
-      "texto": "Grifols también ha acaparado grandes titulares. G. Ortega y J. Cabrera destacan su reciente señal de compra para trading, sugiriendo tomar beneficios parciales al alcanzar la parte alta del gap en torno a los 10.65 euros."
+      "texto": "Y hablando de banca, ahí tenemos el gran debate de los consultorios. La advertencia lanzada por A. Iturralde ha sido tajante. Sostiene que se está gestando un problema grave en el sistema financiero global, alertando de que los recortes silenciosos en las entidades no son casualidad."
     },
     {
       "locutor": "Voz 2",
       "genero": "femenino",
-      "texto": "En el sector eléctrico, Iberdrola se consolida como un valor refugio clave. E. Bolinches y A. Iturralde señalan que las utilities están llamadas a recoger el testigo alcista de la banca, siendo un mantener claro a largo plazo."
+      "texto": "Pone el foco directo en Banco Santander. Para A. Iturralde, la zona entre los 9.80 y los 10 euros difícilmente aguantará si no hay pánico vendedor previo. Considera que estamos ante una fase de distribución y descarta comprar caídas."
     },
     {
       "locutor": "Voz 1",
       "genero": "masculino",
-      "texto": "También se ha analizado con lupa la fiscalidad de carteras, recomendando por parte de E. Bolinches y J. Cabrera la venta de valores como Mapfre en resistencia para compensar minusvalías, evitando tocar posiciones ganadoras en Merlin Properties."
+      "texto": "Coincide plenamente en la prudencia M. Ribes, quien recordaba que la banca regional y mediana en Estados Unidos ya está en clara tendencia bajista. Para quienes mantengan Santander en cartera, su recomendación es fijar un stop inapelable en los 10 euros redondos."
     },
     {
       "locutor": "Voz 2",
       "genero": "femenino",
-      "texto": "Saltando a los mercados internacionales y al sector tecnológico, las megacaps de IA como Nvidia generan división: prudencia y alertas de sobrecompra frente al valor oculto en otras compañías."
+      "texto": "Pasemos a otros nombres propios de la bolsa española. Técnicas Reunidas ha tocado una cota histórica. G. Ortega advertía que cotiza en la zona de los 38 a 40 euros, una resistencia multianual que viene desde 2008. Su consejo es cristalino: tomar beneficios y cerrar al menos de forma parcial."
     },
     {
       "locutor": "Voz 1",
       "genero": "masculino",
-      "texto": "Dentro de la ciberseguridad, D. Galán destaca la fortaleza de Palo Alto Networks por encima de Fortinet, consolidando estructuras alcistas muy limpias y menor volatilidad."
+      "texto": "En el lado positivo, Grifols ha ofrecido una señal de compra para trading. Tras encadenar diez sesiones de mínimos crecientes, el propio G. Ortega sitúa el límite del rebote en el hueco de los 10.65 euros, donde conviene ejecutar una toma parcial de ganancias."
     },
     {
       "locutor": "Voz 2",
       "genero": "femenino",
-      "texto": "Y en el sector de automoción de lujo, Ferrari se mantiene como una opción muy superior al resto de fabricantes tradicionales, respetando soportes y mostrando una pauta impecable."
+      "texto": "También en Cellnex Telecom se aprecian patrones constructivos. G. Ortega señalaba una estructura correctiva de Elliott superada y velas mensuales que invitan al optimismo, al igual que en Redeia, donde ve señal alcista pero sugiere esperar un retroceso a los 16.70 euros para incorporarse."
     },
     {
       "locutor": "Voz 1",
       "genero": "masculino",
-      "texto": "En el ámbito farmacéutico internacional, M. Ribes descarta entradas precipitadas en Bayer, prefiriendo opciones con mejor momento técnico como Roche o el valor defensivo de Novo Nordisk."
+      "texto": "Por contra, valores como Amadeus e Inmobiliaria Colonial salen mal parados en el análisis técnico. Amadeus choca con el techo de su canal desde 2018 y Colonial sigue atrapada en un lateral condicionado por los costes de financiación."
     },
     {
       "locutor": "Voz 2",
       "genero": "femenino",
-      "texto": "Para terminar, el consejo operativo de nuestros expertos para encarar 2027 es cristalino: destinar hasta un 50% de liquidez a la cartera, huir del 'comprar y mantener' sin criterio y operar con métodos y stops innegociables."
+      "texto": "Cruzando las fronteras, el sector salud y farmacéutico concentra el interés defensivo. M. Ribes analizaba el caso de Roche, destacando su impecable tendencia alcista con un nivel de protección muy claro en los 390 francos suizos."
     },
     {
       "locutor": "Voz 1",
       "genero": "masculino",
-      "texto": "Una lección magistral de disciplina bursátil que debemos aplicar desde la primera sesión del año. Gracias por acompañarnos en este recorrido y felices inversiones a todos."
+      "texto": "Sin embargo, en Bayer pide abstenerse. Tras desplomarse más de un 80% desde la compra de Monsanto, el rebote ha llegado a la resistencia de los mínimos de 2018. M. Ribes prefiere sembrar a largo plazo en Novo Nordisk, asignando un peso comedido del 2% al 2.5% de la cartera."
     },
     {
       "locutor": "Voz 2",
       "genero": "femenino",
-      "texto": "¡Hasta la próxima, y que disfruten de una excelente entrada de año en los mercados!"
+      "texto": "Muy llamativa también la tesis de M. Ribes sobre Zoom Video. A pesar del desencanto del mercado con el software post-pandemia, destaca que capitaliza con un 30% en caja neta, carece de deuda y cuenta con la participación en Anthropic como activo oculto de inteligencia artificial."
+    },
+    {
+      "locutor": "Voz 1",
+      "genero": "masculino",
+      "texto": "En cambio, con Palantir pide mucha cautela. El valor está pegado a un triple techo relevante; comprar en resistencia exige asumir un stop del 16% hasta los 180 dólares, algo poco aconsejable salvo que se espere un apoyo técnico intermedio."
+    },
+    {
+      "locutor": "Voz 2",
+      "genero": "femenino",
+      "texto": "Y un aviso a navegantes que dejaba M. Ribes para valores especulativos como Energy Fuels: no tiene sentido arriesgar un stop del 27% en los 5 dólares para proteger una ganancia exigua del 4%. Hay que revisar la psicología y el tamaño de la posición."
+    },
+    {
+      "locutor": "Voz 1",
+      "genero": "masculino",
+      "texto": "Para terminar, el quórum entre M. Ribes, G. Ortega y A. Iturralde converge en una regla de oro: liquidez elevada, disciplina quirúrgica y no tener prisa por operar. Como bien decía M. Ribes, a veces preservar el capital es la inversión más rentable de todas."
+    },
+    {
+      "locutor": "Voz 2",
+      "genero": "femenino",
+      "texto": "Protejan siempre su cartera con órdenes de stop rigurosas, eviten el ruido de las redes sociales y planifiquen sus entradas con frialdad. ¡Muchos éxitos en sus operaciones y hasta el próximo análisis!"
     }
   ]
 }
